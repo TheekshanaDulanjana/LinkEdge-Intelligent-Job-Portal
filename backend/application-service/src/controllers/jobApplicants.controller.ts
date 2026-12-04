@@ -233,6 +233,7 @@ export async function rejectCandidate(req: any, res: Response) {
           job_description:  application.job.description,
           job_requirements: application.job.requirements,
           reason_title:     reasonTitle,
+          cv_text:          (application as any).cvTextSnapshot || undefined,
         },
         { timeout: 20000 },
       );
@@ -242,7 +243,17 @@ export async function rejectCandidate(req: any, res: Response) {
       res.status(503).json({ success: false, message: 'Could not verify the reason against the candidate data right now. Please try again.' });
       return;
     }
-    if (check?.has_resume && !check.reason_supported) {
+    // No readable CV means no data to support any reason: refuse rather than reject on an unverifiable ground.
+    if (!check?.has_resume) {
+      res.status(422).json({
+        success: false,
+        code: 'NO_READABLE_CV',
+        message: 'There is no readable CV data to support a rejection reason. Review this application manually.',
+        supportedReasons: [],
+      });
+      return;
+    }
+    if (!check.reason_supported) {
       res.status(422).json({
         success: false,
         code: 'REASON_NOT_SUPPORTED',

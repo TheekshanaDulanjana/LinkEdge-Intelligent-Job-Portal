@@ -1,0 +1,30 @@
+{
+  "n": 300,
+  "qualified_share": 0.5,
+  "job_required_skills_parsed": [
+    "Python",
+    "SQL",
+    "Docker",
+    "Git"
+  ],
+  "naive_keyword": {
+    "tp": 150,
+    "fp": 124,
+    "fn": 0,
+    "tn": 26,
+    "precision": 0.547,
+    "recall": 1.0,
+    "f1": 0.708,
+    "accuracy": 0.587
+  },
+  "skillsync_ats": {
+    "tp": 150,
+    "fp": 0,
+    "fn": 0,
+    "tn": 150,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0
+  }
+}

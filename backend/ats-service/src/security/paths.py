@@ -12,6 +12,7 @@ def _roots():
     backend = Path(__file__).resolve().parents[3]
     return [
         (backend / "auth-service" / "uploads").resolve(),
+        (backend / "application-service" / "uploads").resolve(),   # CVs submitted with applications
         (backend / "uploads").resolve(),
         Path("/app/uploads"),
         Path("uploads").resolve(),

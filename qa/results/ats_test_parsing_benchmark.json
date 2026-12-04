@@ -1,0 +1,12 @@
+{
+  "file": "tests\\test_parsing_benchmark.py",
+  "passed": 1,
+  "total": 1,
+  "results": [
+    {
+      "test": "test_parsing_accuracy_floor",
+      "status": "PASS",
+      "ms": 158
+    }
+  ]
+}

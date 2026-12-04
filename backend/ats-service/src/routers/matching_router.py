@@ -386,6 +386,9 @@ class RejectionExplanationRequest(BaseModel):
     job_description:    str = Field(max_length=30000)
     job_requirements:   str = Field(max_length=30000)
     reason_title:       str = Field(max_length=200)
+    # CV text submitted with the application. When present the decision is checked against
+    # exactly this CV (the one that was scored), not whatever is on the profile.
+    cv_text:            Optional[str] = Field(default=None, max_length=150000)
 
 
 @router.post("/rejection-explanation")
@@ -396,7 +399,10 @@ async def rejection_explanation(request: RejectionExplanationRequest):
     match score, so the explanation is always consistent with the score the
     candidate was given. No LLM is called.
     """
-    resume_id, parsed_resume = _get_parsed_resume(request.candidate_id)
+    if request.cv_text:
+        resume_id, parsed_resume = None, _parsed_from_text(request.cv_text)
+    else:
+        resume_id, parsed_resume = _get_parsed_resume(request.candidate_id)
 
     if not parsed_resume:
         fallback = (
@@ -406,7 +412,7 @@ async def rejection_explanation(request: RejectionExplanationRequest):
         )
         return {"has_resume": False, "overall_score": None, "explanation": fallback}
 
-    cached = _get_cached_score(resume_id, request.job_id)
+    cached = _get_cached_score(resume_id, request.job_id) if resume_id else None
     if cached:
         breakdown      = cached["breakdown"]
         overall_score = cached["overall_score"]
@@ -415,7 +421,8 @@ async def rejection_explanation(request: RejectionExplanationRequest):
             request.job_title, request.job_description, request.job_requirements
         )
         result = ats_engine.calculate(parsed_resume, job_reqs)
-        _cache_score(resume_id, request.job_id, result)
+        if resume_id:
+            _cache_score(resume_id, request.job_id, result)
         breakdown      = result.breakdown.dict()
         overall_score = result.overall_score
 

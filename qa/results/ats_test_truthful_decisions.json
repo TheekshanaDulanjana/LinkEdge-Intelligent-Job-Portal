@@ -1,0 +1,77 @@
+{
+  "file": "tests\\test_truthful_decisions.py",
+  "passed": 14,
+  "total": 14,
+  "results": [
+    {
+      "test": "test_audit_declares_excluded_attributes",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_audit_record_tamper_evident",
+      "status": "PASS",
+      "ms": 1
+    },
+    {
+      "test": "test_eligibility_and_reasons_never_disagree",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_eligibility_ignores_score_and_irrelevant_fields",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_eligibility_matches_requirements_exactly",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_explanation_never_echoes_unsupported_reason",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_explanation_uses_only_breakdown_facts",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_false_education_reason_rejected",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_false_experience_reason_rejected",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_false_technical_reason_rejected",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_non_merit_reasons_never_valid_for_score_rejection",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_strong_candidate_has_no_data_reasons",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_true_reasons_accepted_with_evidence",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_unknown_reason_rejected",
+      "status": "PASS",
+      "ms": 0
+    }
+  ]
+}

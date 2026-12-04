@@ -1,0 +1,96 @@
+{
+  "passed": 14,
+  "total": 15,
+  "results": [
+    {
+      "req": "R-00",
+      "check": "all three users can log in",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "req": "R-00",
+      "check": "both applications accepted (201)",
+      "status": "PASS",
+      "detail": "201/201"
+    },
+    {
+      "req": "R-07",
+      "check": "no applicant was auto-rejected",
+      "status": "PASS",
+      "detail": "{'252ee4e8-948b-49fc-995b-44a913eec6c1': 'PENDING', '85723011-75f2-4807-b2f2-7969a6f4e996': 'PENDING'}"
+    },
+    {
+      "req": "R-07",
+      "check": "weak CV flagged NOT_ELIGIBLE",
+      "status": "SKIPPED",
+      "detail": "AI service not running in QA stack; screening falls back to manual (see DEF-040)"
+    },
+    {
+      "req": "R-08",
+      "check": "generic status route refuses REJECTED",
+      "status": "PASS",
+      "detail": "400"
+    },
+    {
+      "req": "R-08",
+      "check": "strong candidate cannot be rejected for missing skills (422)",
+      "status": "PASS",
+      "detail": "422 {\"success\":false,\"code\":\"REASON_NOT_SUPPORTED\",\"message\":\"The ATS data does not support this reason for this candidate.\""
+    },
+    {
+      "req": "R-05",
+      "check": "non-merit reason refused",
+      "status": "PASS",
+      "detail": "422"
+    },
+    {
+      "req": "R-08",
+      "check": "weak candidate rejection with supported reason accepted (200)",
+      "status": "PASS",
+      "detail": "200 {\"success\":true,\"data\":{\"id\":\"85723011-75f2-4807-b2f2-7969a6f4e996\",\"jobId\":\"91664192-4166-4398-b5fb-54bf18be10a1\",\"seekerId\":\"e20b9707-3568-421b-ad2e-f90a50fe3"
+    },
+    {
+      "req": "R-06",
+      "check": "audit hash returned",
+      "status": "PASS",
+      "detail": "6b9f738cac912e6256359754ba0151a62590acea0677dd35add45aedf0b95c76"
+    },
+    {
+      "req": "R-06",
+      "check": "audit record found and intact",
+      "status": "PASS",
+      "detail": "{'found': True, 'intact': True}"
+    },
+    {
+      "req": "R-00",
+      "check": "duplicate application refused (409)",
+      "status": "PASS",
+      "detail": "409"
+    },
+    {
+      "req": "R-09",
+      "check": "seeker can request human review",
+      "status": "PASS",
+      "detail": "200 {\"success\":true,\"message\":\"A person at the company has been asked to review your application.\"}"
+    },
+    {
+      "req": "R-09",
+      "check": "seeker can export own data",
+      "status": "PASS",
+      "detail": "200"
+    },
+    {
+      "req": "R-09",
+      "check": "export contains only the caller's data",
+      "status": "PASS",
+      "detail": "200"
+    },
+    {
+      "req": "R-09",
+      "check": "another seeker cannot request review of someone else's application",
+      "status": "PASS",
+      "detail": "404"
+    }
+  ]
+}
