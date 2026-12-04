@@ -1,3 +1,4 @@
+from src.security.untrusted import scan as _scan, wrap as _wrap, UNTRUSTED_RULE
 from typing import List
 from pydantic import BaseModel
 from src.models.state import CVAnalysisState
@@ -40,7 +41,8 @@ def parsing_agent(state: CVAnalysisState) -> CVAnalysisState:
 Read the CV text below carefully and extract structured information.
 
 CV TEXT:
-{state["cv_text"]}
+{UNTRUSTED_RULE}
+{_wrap("cv", state["cv_text"])}
 
 Rules:
 - candidate_name: the person's full name (empty string if not found).

@@ -187,7 +187,7 @@ export default function JobsPage() {
                   className="col-span-full py-24 text-center text-slate-500 bg-white/60 backdrop-blur-sm border-2 border-dashed border-sky-100 rounded-3xl shadow-sm"
                 >
                   <p className="text-base font-semibold text-slate-700">No vacancies found matching your search.</p>
-                  <p className="text-xs text-slate-400 mt-1">Try adjusting your filters or search keywords.</p>
+                  <p className="text-xs text-slate-500 mt-1">Try adjusting your filters or search keywords.</p>
                 </motion.div>
               )}
             </motion.div>

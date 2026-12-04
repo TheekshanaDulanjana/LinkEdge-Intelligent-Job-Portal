@@ -1,6 +1,7 @@
 'use client';
 
 import { assetUrl } from '@/lib/assetUrl';
+import { buildJobPostingJsonLd, jsonLdScript } from '@/lib/jobPostingSchema';
 import { useEffect, useState } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { jobApi, applicationApi } from '@/lib/api';
@@ -162,6 +163,18 @@ export default function JobDetailPage() {
 
   return (
     <div className="min-h-screen bg-slate-50/60 py-12 px-4 sm:px-6 lg:px-8 font-sans text-slate-800">
+      {/* schema.org JobPosting (Google for Jobs); only for open, non-expired jobs */}
+      {job.status === 'ACTIVE' && !isPast && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: jsonLdScript(buildJobPostingJsonLd(
+              { ...job, company: job.company ? { companyName: job.company.companyName, logoUrl: job.company.logoUrl ? assetUrl(job.company.logoUrl) : undefined } : undefined },
+              typeof window !== 'undefined' ? window.location.origin : '',
+            )),
+          }}
+        />
+      )}
       <motion.div 
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}

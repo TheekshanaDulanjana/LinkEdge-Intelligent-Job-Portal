@@ -18,6 +18,8 @@ class StartSessionResponse(BaseModel):
     questions: List[str]
     level: str = ""
     message: str
+    # Per question: competency + standard reference (O*NET / ESCO id, framework, or FALLBACK)
+    references: List[dict] = []
 
 
 class SubmitAnswersRequest(BaseModel):
@@ -32,6 +34,8 @@ class QuestionEvaluation(BaseModel):
     score: float
     feedback: str
     model_answer: str = ""
+    competency: str = ""
+    source_ref: str = ""
 
 
 class SubmitAnswersResponse(BaseModel):

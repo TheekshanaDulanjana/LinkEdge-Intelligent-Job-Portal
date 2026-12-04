@@ -60,10 +60,21 @@ def generate_rejection_explanation(
             f"you to apply for roles better aligned with your academic background."
         )
 
+    # No free-text echo of an unsupported reason: state only what the data shows.
+    parts = []
+    if missing:
+        parts.append("required skills not evidenced in your profile: " + ", ".join(missing[:4]))
+    if exp_gap < 0:
+        parts.append(f"about {abs(exp_gap):.1f} year(s) less experience than the role requires")
+    if edu_match in ("below", "below_one_level"):
+        parts.append("education level below the role requirement")
+    if parts:
+        return (
+            f"After review of your application for the {job_title} position, our "
+            f"evaluation found: " + "; ".join(parts) + ". We encourage you to apply again "
+            f"as your profile develops."
+        )
     return (
-        f"After careful review of your application for the {job_title} position, "
-        f"we found that your current profile does not fully align with our "
-        f"requirements in relation to: {reason_title.lower()}. We encourage you "
-        f"to apply for future opportunities that may be a better fit for your "
-        f"experience and skills."
+        f"Thank you for applying for the {job_title} position. Your profile was "
+        f"evaluated against the role requirements."
     )

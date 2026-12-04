@@ -1,0 +1,2038 @@
+{
+  "total_skills": 415,
+  "mapped": 195,
+  "unmapped_count": 220,
+  "coverage_pct": 47.0,
+  "standard_entries_loaded": 22713,
+  "mapping": {
+    "Python": {
+      "standard_id": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+      "standard_label": "Python (computer programming)",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "JavaScript": {
+      "standard_id": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+      "standard_label": "JavaScript",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "TypeScript": {
+      "standard_id": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+      "standard_label": "TypeScript",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Java": {
+      "standard_id": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+      "standard_label": "Java (computer programming)",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "C#": {
+      "standard_id": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+      "standard_label": "C#",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "C++": {
+      "standard_id": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+      "standard_label": "C++",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "C": {
+      "standard_id": "onet:2.E.7.b:c",
+      "standard_label": "C",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Go": {
+      "standard_id": "onet:2.E.7.b:go",
+      "standard_label": "Go",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Ruby": {
+      "standard_id": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+      "standard_label": "Ruby (computer programming)",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "PHP": {
+      "standard_id": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+      "standard_label": "PHP",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Swift": {
+      "standard_id": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+      "standard_label": "Swift (computer programming)",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Kotlin": {
+      "standard_id": "onet:2.E.7.b:kotlin",
+      "standard_label": "Kotlin",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Scala": {
+      "standard_id": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+      "standard_label": "Scala",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "R": {
+      "standard_id": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+      "standard_label": "R",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "MATLAB": {
+      "standard_id": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+      "standard_label": "MATLAB",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Perl": {
+      "standard_id": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+      "standard_label": "Perl",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "PowerShell": {
+      "standard_id": "onet:2.E.7.b:microsoft powershell",
+      "standard_label": "Microsoft PowerShell",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "SQL": {
+      "standard_id": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+      "standard_label": "SQL",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "CSS": {
+      "standard_id": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+      "standard_label": "CSS",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "SASS": {
+      "standard_id": "http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5",
+      "standard_label": "Sass",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Lua": {
+      "standard_id": "onet:2.E.7.e:lua",
+      "standard_label": "Lua",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Object or component oriented development software",
+      "matched_by": "canonical"
+    },
+    "Haskell": {
+      "standard_id": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+      "standard_label": "Haskell",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "React": {
+      "standard_id": "onet:2.E.7.h:react",
+      "standard_label": "React",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Web platform development software",
+      "matched_by": "canonical"
+    },
+    "React Native": {
+      "standard_id": "onet:2.E.7.h:react native",
+      "standard_label": "React Native",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Web platform development software",
+      "matched_by": "canonical"
+    },
+    "Vue.js": {
+      "standard_id": "onet:2.E.7.h:vue.js",
+      "standard_label": "Vue.js",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Web platform development software",
+      "matched_by": "canonical"
+    },
+    "Angular": {
+      "standard_id": "http://data.europa.eu/esco/skill/1ffac4ac-fda7-407d-8ed1-ca8f4a8dc146",
+      "standard_label": "Angular",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "jQuery": {
+      "standard_id": "onet:2.E.7.e:jquery",
+      "standard_label": "jQuery",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Object or component oriented development software",
+      "matched_by": "canonical"
+    },
+    "Bootstrap": {
+      "standard_id": "onet:2.E.7.h:bootstrap",
+      "standard_label": "Bootstrap",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Web platform development software",
+      "matched_by": "canonical"
+    },
+    "Webpack": {
+      "standard_id": "onet:2.E.7.h:webpack",
+      "standard_label": "webpack",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Web platform development software",
+      "matched_by": "canonical"
+    },
+    "Node.js": {
+      "standard_id": "onet:2.E.7.h:node.js",
+      "standard_label": "Node.js",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Web platform development software",
+      "matched_by": "canonical"
+    },
+    "Django": {
+      "standard_id": "onet:2.E.7.h:django",
+      "standard_label": "Django",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Web platform development software",
+      "matched_by": "canonical"
+    },
+    "Flask": {
+      "standard_id": "onet:2.E.7.b:flask",
+      "standard_label": "Flask",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Spring Boot": {
+      "standard_id": "onet:2.E.10.a:spring boot",
+      "standard_label": "Spring Boot",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Application server software",
+      "matched_by": "canonical"
+    },
+    "Ruby on Rails": {
+      "standard_id": "onet:2.E.7.h:ruby on rails",
+      "standard_label": "Ruby on Rails",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Web platform development software",
+      "matched_by": "canonical"
+    },
+    "ASP.NET": {
+      "standard_id": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+      "standard_label": "ASP.NET",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "GraphQL": {
+      "standard_id": "onet:2.E.6.f:graphql",
+      "standard_label": "GraphQL",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "PostgreSQL": {
+      "standard_id": "http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996",
+      "standard_label": "PostgreSQL",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "MySQL": {
+      "standard_id": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f",
+      "standard_label": "MySQL",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "MongoDB": {
+      "standard_id": "onet:2.E.6.d:mongodb",
+      "standard_label": "MongoDB",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "Redis": {
+      "standard_id": "onet:2.E.6.d:redis",
+      "standard_label": "Redis",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "SQL Server": {
+      "standard_id": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+      "standard_label": "SQL Server",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "SQLite": {
+      "standard_id": "onet:2.E.6.d:sqlite",
+      "standard_label": "SQLite",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "Elasticsearch": {
+      "standard_id": "onet:2.E.6.d:elasticsearch",
+      "standard_label": "Elasticsearch",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "Cassandra": {
+      "standard_id": "onet:2.E.6.d:apache cassandra",
+      "standard_label": "Apache Cassandra",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "DynamoDB": {
+      "standard_id": "onet:2.E.6.d:amazon dynamodb",
+      "standard_label": "Amazon DynamoDB",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "Neo4j": {
+      "standard_id": "onet:2.E.6.f:neo4j",
+      "standard_label": "Neo4j",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "MariaDB": {
+      "standard_id": "onet:2.E.6.d:mariadb",
+      "standard_label": "MariaDB",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "AWS": {
+      "standard_id": "onet:2.E.6.f:amazon web services aws software",
+      "standard_label": "Amazon Web Services AWS software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "Azure": {
+      "standard_id": "onet:2.E.7.b:microsoft azure software",
+      "standard_label": "Microsoft Azure software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Docker": {
+      "standard_id": "onet:2.E.10.a:docker",
+      "standard_label": "Docker",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Application server software",
+      "matched_by": "canonical"
+    },
+    "Kubernetes": {
+      "standard_id": "onet:2.E.10.a:kubernetes",
+      "standard_label": "Kubernetes",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Application server software",
+      "matched_by": "canonical"
+    },
+    "Terraform": {
+      "standard_id": "onet:2.E.7.a:ibm terraform",
+      "standard_label": "IBM Terraform",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Configuration management software",
+      "matched_by": "canonical"
+    },
+    "Ansible": {
+      "standard_id": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+      "standard_label": "Ansible",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Jenkins": {
+      "standard_id": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+      "standard_label": "Jenkins (tools for software configuration management)",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Linux": {
+      "standard_id": "onet:2.E.13.c:linux",
+      "standard_label": "Linux",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Operating system software",
+      "matched_by": "canonical"
+    },
+    "Git": {
+      "standard_id": "onet:2.E.5.c:git",
+      "standard_label": "Git",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "File versioning software",
+      "matched_by": "canonical"
+    },
+    "GitHub": {
+      "standard_id": "onet:2.E.10.a:github",
+      "standard_label": "GitHub",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Application server software",
+      "matched_by": "canonical"
+    },
+    "GitLab": {
+      "standard_id": "onet:2.E.10.a:gitlab",
+      "standard_label": "GitLab",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Application server software",
+      "matched_by": "canonical"
+    },
+    "Bitbucket": {
+      "standard_id": "onet:2.E.10.a:atlassian bitbucket",
+      "standard_label": "Atlassian Bitbucket",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Application server software",
+      "matched_by": "canonical"
+    },
+    "Prometheus": {
+      "standard_id": "onet:2.E.6.f:prometheus",
+      "standard_label": "Prometheus",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "Android": {
+      "standard_id": "http://data.europa.eu/esco/skill/d8829a1d-dbde-435b-b921-29d6462f35c9",
+      "standard_label": "Android (mobile operating systems)",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "iOS": {
+      "standard_id": "http://data.europa.eu/esco/skill/ce26e71f-2d47-474e-89b6-7920931ac4fc",
+      "standard_label": "iOS",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Machine Learning": {
+      "standard_id": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43",
+      "standard_label": "machine learning",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Deep Learning": {
+      "standard_id": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+      "standard_label": "deep learning",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "TensorFlow": {
+      "standard_id": "onet:2.E.9.d:tensorflow",
+      "standard_label": "TensorFlow",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Analytical or scientific software",
+      "matched_by": "canonical"
+    },
+    "PyTorch": {
+      "standard_id": "onet:2.E.6.f:pytorch",
+      "standard_label": "PyTorch",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "scikit-learn": {
+      "standard_id": "onet:2.E.7.b:scikit-learn",
+      "standard_label": "Scikit-learn",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Pandas": {
+      "standard_id": "onet:2.E.6.f:pandas",
+      "standard_label": "pandas",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "NumPy": {
+      "standard_id": "onet:2.E.6.f:numpy",
+      "standard_label": "NumPy",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "Jupyter": {
+      "standard_id": "onet:2.E.7.e:jupyter software",
+      "standard_label": "Jupyter software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Object or component oriented development software",
+      "matched_by": "canonical"
+    },
+    "Computer Vision": {
+      "standard_id": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669",
+      "standard_label": "computer vision",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Data Science": {
+      "standard_id": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+      "standard_label": "data science",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Apache Spark": {
+      "standard_id": "onet:2.E.6.m:apache spark",
+      "standard_label": "Apache Spark",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Business intelligence and data analysis software",
+      "matched_by": "canonical"
+    },
+    "Hadoop": {
+      "standard_id": "http://data.europa.eu/esco/skill/e46291c7-52b9-4174-bd59-178884861038",
+      "standard_label": "Hadoop",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Tableau": {
+      "standard_id": "onet:2.E.6.m:tableau",
+      "standard_label": "Tableau",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Business intelligence and data analysis software",
+      "matched_by": "canonical"
+    },
+    "Power BI": {
+      "standard_id": "onet:2.E.6.m:microsoft power bi",
+      "standard_label": "Microsoft Power BI",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Business intelligence and data analysis software",
+      "matched_by": "canonical"
+    },
+    "Airflow": {
+      "standard_id": "onet:2.E.1.o:apache airflow",
+      "standard_label": "Apache Airflow",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Procedure management software",
+      "matched_by": "canonical"
+    },
+    "MLflow": {
+      "standard_id": "onet:2.E.9.d:mlflow",
+      "standard_label": "Mlflow",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Analytical or scientific software",
+      "matched_by": "canonical"
+    },
+    "LangChain": {
+      "standard_id": "onet:2.E.7.e:langchain",
+      "standard_label": "LangChain",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Object or component oriented development software",
+      "matched_by": "canonical"
+    },
+    "Jest": {
+      "standard_id": "onet:2.E.7.f:jest",
+      "standard_label": "Jest",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "Selenium": {
+      "standard_id": "onet:2.E.7.f:selenium",
+      "standard_label": "Selenium",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "JUnit": {
+      "standard_id": "onet:2.E.7.f:junit",
+      "standard_label": "JUnit",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "Playwright": {
+      "standard_id": "onet:2.E.7.f:microsoft playwright",
+      "standard_label": "Microsoft Playwright",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "Unit Testing": {
+      "standard_id": "onet:2.E.7.f:unit testing software",
+      "standard_label": "Unit testing software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "Apache Kafka": {
+      "standard_id": "onet:2.E.7.b:apache kafka",
+      "standard_label": "Apache Kafka",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "RabbitMQ": {
+      "standard_id": "onet:2.E.7.e:rabbitmq",
+      "standard_label": "RabbitMQ",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Object or component oriented development software",
+      "matched_by": "canonical"
+    },
+    "DevOps": {
+      "standard_id": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+      "standard_label": "DevOps",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "System Design": {
+      "standard_id": "http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9",
+      "standard_label": "system design",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Penetration Testing": {
+      "standard_id": "onet:2.E.14.d:penetration testing software",
+      "standard_label": "Penetration testing software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Transaction security and virus protection software",
+      "matched_by": "canonical"
+    },
+    "Jira": {
+      "standard_id": "onet:2.E.5.a:atlassian jira",
+      "standard_label": "Atlassian JIRA",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Content workflow software",
+      "matched_by": "canonical"
+    },
+    "Figma": {
+      "standard_id": "onet:2.E.7.d:figma",
+      "standard_label": "Figma",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Graphical user interface development software",
+      "matched_by": "canonical"
+    },
+    "Postman": {
+      "standard_id": "onet:2.E.13.c:postman",
+      "standard_label": "Postman",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Operating system software",
+      "matched_by": "canonical"
+    },
+    "Adobe XD": {
+      "standard_id": "onet:2.E.4.b:adobe xd",
+      "standard_label": "Adobe XD",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Graphics or photo imaging software",
+      "matched_by": "canonical"
+    },
+    "Adobe Photoshop": {
+      "standard_id": "http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0",
+      "standard_label": "Adobe Photoshop",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Adobe Illustrator": {
+      "standard_id": "http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326",
+      "standard_label": "Adobe Illustrator",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "After Effects": {
+      "standard_id": "onet:2.E.4.c:adobe after effects",
+      "standard_label": "Adobe After Effects",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Video creation and editing software",
+      "matched_by": "canonical"
+    },
+    "InVision": {
+      "standard_id": "onet:2.E.1.p:invision software",
+      "standard_label": "InVision software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Process mapping and design software",
+      "matched_by": "canonical"
+    },
+    "Information Architecture": {
+      "standard_id": "http://data.europa.eu/esco/skill/1bba98a7-92b9-450b-9235-e0c905f8f3c4",
+      "standard_label": "information architecture",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Design Thinking": {
+      "standard_id": "http://data.europa.eu/esco/skill/df64a7cc-2e96-4304-95d3-56fe0ac2dd39",
+      "standard_label": "design thinking",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Objective-C": {
+      "standard_id": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+      "standard_label": "Objective-C",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Groovy": {
+      "standard_id": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+      "standard_label": "Groovy",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Julia": {
+      "standard_id": "onet:2.E.7.b:julia",
+      "standard_label": "Julia",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Visual Basic": {
+      "standard_id": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+      "standard_label": "Visual Basic",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "COBOL": {
+      "standard_id": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+      "standard_label": "COBOL",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Assembly": {
+      "standard_id": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+      "standard_label": "Assembly (computer programming)",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Solidity": {
+      "standard_id": "http://data.europa.eu/esco/skill/605399ce-4736-4b41-b41e-92ecf2139454",
+      "standard_label": "Solidity",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Snowflake": {
+      "standard_id": "onet:2.E.6.g:snowflake",
+      "standard_label": "Snowflake",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data mining software",
+      "matched_by": "canonical"
+    },
+    "BigQuery": {
+      "standard_id": "onet:2.E.6.f:bigquery",
+      "standard_label": "BigQuery",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "Amazon Redshift": {
+      "standard_id": "onet:2.E.6.f:amazon redshift",
+      "standard_label": "Amazon Redshift",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "NoSQL": {
+      "standard_id": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+      "standard_label": "NoSQL",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Database Design": {
+      "standard_id": "onet:2.E.6.d:database design software",
+      "standard_label": "Database design software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "Vector Database": {
+      "standard_id": "onet:2.E.6.d:vector database software",
+      "standard_label": "Vector database software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base management system software",
+      "matched_by": "canonical"
+    },
+    "Data Warehousing": {
+      "standard_id": "onet:2.E.5.b:data warehousing software",
+      "standard_label": "Data warehousing software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Document management software",
+      "matched_by": "canonical"
+    },
+    "AWS CloudFormation": {
+      "standard_id": "onet:2.E.11.e:amazon web services aws cloudformation",
+      "standard_label": "Amazon Web Services AWS CloudFormation",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Cloud-based management software",
+      "matched_by": "canonical"
+    },
+    "Azure DevOps": {
+      "standard_id": "onet:2.E.7.b:microsoft azure devops services",
+      "standard_label": "Microsoft Azure DevOps Services",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Oracle Cloud": {
+      "standard_id": "onet:2.E.11.e:oracle cloud software",
+      "standard_label": "Oracle Cloud software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Cloud-based management software",
+      "matched_by": "canonical"
+    },
+    "Windows Server": {
+      "standard_id": "onet:2.E.10.a:microsoft windows server",
+      "standard_label": "Microsoft Windows Server",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Application server software",
+      "matched_by": "canonical"
+    },
+    "Keras": {
+      "standard_id": "onet:2.E.13.c:keras",
+      "standard_label": "Keras",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Operating system software",
+      "matched_by": "canonical"
+    },
+    "XGBoost": {
+      "standard_id": "onet:2.E.7.b:xgboost",
+      "standard_label": "XGBoost",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Statistics": {
+      "standard_id": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+      "standard_label": "statistics",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Data Analysis": {
+      "standard_id": "onet:2.E.9.d:data analysis software",
+      "standard_label": "Data analysis software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Analytical or scientific software",
+      "matched_by": "canonical"
+    },
+    "Data Visualization": {
+      "standard_id": "onet:2.E.9.d:data visualization software",
+      "standard_label": "Data visualization software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Analytical or scientific software",
+      "matched_by": "canonical"
+    },
+    "Google Analytics": {
+      "standard_id": "onet:2.E.6.g:google analytics",
+      "standard_label": "Google Analytics",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data mining software",
+      "matched_by": "canonical"
+    },
+    "Excel": {
+      "standard_id": "onet:2.E.4.i:microsoft excel",
+      "standard_label": "Microsoft Excel",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Spreadsheet software",
+      "matched_by": "canonical"
+    },
+    "SAS": {
+      "standard_id": "onet:2.E.9.d:sas",
+      "standard_label": "SAS",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Analytical or scientific software",
+      "matched_by": "canonical"
+    },
+    "Qlik": {
+      "standard_id": "onet:2.E.6.m:qlik software",
+      "standard_label": "Qlik software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Business intelligence and data analysis software",
+      "matched_by": "canonical"
+    },
+    "Test Automation": {
+      "standard_id": "onet:2.E.9.d:test automation software",
+      "standard_label": "Test automation software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Analytical or scientific software",
+      "matched_by": "canonical"
+    },
+    "Appium": {
+      "standard_id": "onet:2.E.7.f:appium",
+      "standard_label": "Appium",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "TestNG": {
+      "standard_id": "onet:2.E.7.f:testng",
+      "standard_label": "TestNG",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "SonarQube": {
+      "standard_id": "onet:2.E.7.f:sonarqube",
+      "standard_label": "SonarQube",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "Version Control": {
+      "standard_id": "onet:2.E.5.c:version control software",
+      "standard_label": "Version control software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "File versioning software",
+      "matched_by": "canonical"
+    },
+    "Confluence": {
+      "standard_id": "onet:2.E.1.e:atlassian confluence",
+      "standard_label": "Atlassian Confluence",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Project management software",
+      "matched_by": "canonical"
+    },
+    "Asana": {
+      "standard_id": "onet:2.E.16.i:asana",
+      "standard_label": "Asana",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Cloud-based data access and sharing software",
+      "matched_by": "canonical"
+    },
+    "Slack": {
+      "standard_id": "onet:2.E.16.i:slack",
+      "standard_label": "Slack",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Cloud-based data access and sharing software",
+      "matched_by": "canonical"
+    },
+    "Microsoft Teams": {
+      "standard_id": "onet:2.E.1.e:microsoft teams",
+      "standard_label": "Microsoft Teams",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Project management software",
+      "matched_by": "canonical"
+    },
+    "Microsoft Office": {
+      "standard_id": "onet:2.E.1.k:microsoft office software",
+      "standard_label": "Microsoft Office software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Office suite software",
+      "matched_by": "canonical"
+    },
+    "Google Workspace": {
+      "standard_id": "onet:2.E.1.k:google workspace software",
+      "standard_label": "Google Workspace software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Office suite software",
+      "matched_by": "canonical"
+    },
+    "IntelliJ IDEA": {
+      "standard_id": "onet:2.E.7.b:jetbrains intellij idea",
+      "standard_label": "JetBrains IntelliJ IDEA",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Development environment software",
+      "matched_by": "canonical"
+    },
+    "Salesforce": {
+      "standard_id": "onet:2.E.6.c:salesforce software",
+      "standard_label": "Salesforce software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Customer relationship management CRM software",
+      "matched_by": "canonical"
+    },
+    "HubSpot": {
+      "standard_id": "onet:2.E.1.l:hubspot software",
+      "standard_label": "HubSpot software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Sales and marketing software",
+      "matched_by": "canonical"
+    },
+    "SAP": {
+      "standard_id": "onet:2.E.2.b:sap software",
+      "standard_label": "SAP software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Enterprise resource planning ERP software",
+      "matched_by": "canonical"
+    },
+    "ServiceNow": {
+      "standard_id": "onet:2.E.6.f:servicenow",
+      "standard_label": "ServiceNow",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "WordPress": {
+      "standard_id": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+      "standard_label": "WordPress",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Shopify": {
+      "standard_id": "onet:2.E.9.j:shopify software",
+      "standard_label": "Shopify software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Point of sale POS software",
+      "matched_by": "canonical"
+    },
+    "Power Automate": {
+      "standard_id": "onet:2.E.7.c:microsoft power automate",
+      "standard_label": "Microsoft Power Automate",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Enterprise application integration software",
+      "matched_by": "canonical"
+    },
+    "Adobe Creative Suite": {
+      "standard_id": "http://data.europa.eu/esco/skill/719d8699-a221-4b5a-8fc3-68a8645cbe03",
+      "standard_label": "adobe creative suite",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Adobe Premiere Pro": {
+      "standard_id": "onet:2.E.4.c:adobe premiere pro",
+      "standard_label": "Adobe Premiere Pro",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Video creation and editing software",
+      "matched_by": "canonical"
+    },
+    "DaVinci Resolve": {
+      "standard_id": "onet:2.E.4.c:davinci resolve",
+      "standard_label": "DaVinci Resolve",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Video creation and editing software",
+      "matched_by": "canonical"
+    },
+    "Adobe InDesign": {
+      "standard_id": "onet:2.E.4.k:adobe indesign",
+      "standard_label": "Adobe InDesign",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Desktop publishing software",
+      "matched_by": "canonical"
+    },
+    "Canva": {
+      "standard_id": "onet:2.E.4.b:canva",
+      "standard_label": "Canva",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Graphics or photo imaging software",
+      "matched_by": "canonical"
+    },
+    "Blender": {
+      "standard_id": "onet:2.E.4.b:blender",
+      "standard_label": "Blender",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Graphics or photo imaging software",
+      "matched_by": "canonical"
+    },
+    "Graphic Design": {
+      "standard_id": "http://data.europa.eu/esco/skill/7fb699d9-182a-430e-b7a0-6d8ed05c284b",
+      "standard_label": "graphic design",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Video Editing": {
+      "standard_id": "onet:2.E.4.c:video editing software",
+      "standard_label": "Video editing software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Video creation and editing software",
+      "matched_by": "canonical"
+    },
+    "Photography": {
+      "standard_id": "http://data.europa.eu/esco/skill/38509fa4-7c06-4a4b-9622-f521f03c37b8",
+      "standard_label": "photography",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Typography": {
+      "standard_id": "http://data.europa.eu/esco/skill/080a3bf6-c8e8-481e-b97e-8fbc964ebab7",
+      "standard_label": "typography",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Usability Testing": {
+      "standard_id": "onet:2.E.7.f:usability testing software",
+      "standard_label": "Usability testing software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Program testing software",
+      "matched_by": "canonical"
+    },
+    "Project Management": {
+      "standard_id": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+      "standard_label": "project management",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Business Analysis": {
+      "standard_id": "http://data.europa.eu/esco/skill/633a3637-2c6b-40ae-ac38-289eb2a62aa6",
+      "standard_label": "business analysis",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Risk Management": {
+      "standard_id": "http://data.europa.eu/esco/skill/6eff134b-e34f-4d6e-a6e8-5e47cf2228d0",
+      "standard_label": "risk management",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Budgeting": {
+      "standard_id": "onet:2.E.2.a:budgeting software",
+      "standard_label": "Budgeting software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Accounting software",
+      "matched_by": "canonical"
+    },
+    "Financial Analysis": {
+      "standard_id": "http://data.europa.eu/esco/skill/99571e68-801f-49af-a897-5f75996642e1",
+      "standard_label": "financial analysis",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Accounting": {
+      "standard_id": "http://data.europa.eu/esco/skill/ecc18804-a466-40d9-98b4-fba5cd67dd4b",
+      "standard_label": "accounting",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Auditing": {
+      "standard_id": "onet:2.E.2.d:auditing software",
+      "standard_label": "Auditing software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Financial analysis software",
+      "matched_by": "canonical"
+    },
+    "Payroll": {
+      "standard_id": "onet:2.E.2.e:payroll software",
+      "standard_label": "Payroll software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Time accounting software",
+      "matched_by": "canonical"
+    },
+    "Customer Service": {
+      "standard_id": "http://data.europa.eu/esco/skill/15a33d76-4640-438d-ae64-fdc0c1d3eebc",
+      "standard_label": "customer service",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Sales": {
+      "standard_id": "onet:2.E.9.j:sales software",
+      "standard_label": "Sales software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Point of sale POS software",
+      "matched_by": "canonical"
+    },
+    "Data Entry": {
+      "standard_id": "onet:2.E.6.f:data entry software",
+      "standard_label": "Data entry software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Data base user interface and query software",
+      "matched_by": "canonical"
+    },
+    "Operations Management": {
+      "standard_id": "http://data.europa.eu/esco/skill/2d140a3a-45a6-4248-80dd-b3760ebc9cc6",
+      "standard_label": "operations management",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Market Research": {
+      "standard_id": "http://data.europa.eu/esco/skill/8770350e-746f-4adb-9556-18ca68104be6",
+      "standard_label": "market research",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Public Relations": {
+      "standard_id": "http://data.europa.eu/esco/skill/5330b70e-16f5-43a7-a6de-18fd6a4bd063",
+      "standard_label": "public relations",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Event Management": {
+      "standard_id": "onet:2.E.1.e:event management software",
+      "standard_label": "Event Management Software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Project management software",
+      "matched_by": "canonical"
+    },
+    "AutoCAD": {
+      "standard_id": "onet:2.E.9.c:autodesk autocad",
+      "standard_label": "Autodesk AutoCAD",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "Computer aided design CAD software",
+      "matched_by": "canonical"
+    },
+    "Embedded Systems": {
+      "standard_id": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d",
+      "standard_label": "embedded systems",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Robotics": {
+      "standard_id": "http://data.europa.eu/esco/skill/e87ec79a-c9ff-46f5-84fa-7a0f394cdf40",
+      "standard_label": "robotics",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Civil Engineering": {
+      "standard_id": "http://data.europa.eu/esco/skill/82887396-e5bf-4306-af51-3fe8d82790b2",
+      "standard_label": "civil engineering",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Electrical Engineering": {
+      "standard_id": "http://data.europa.eu/esco/skill/3e40c7d0-0e36-4b33-bc33-0aa87eda0561",
+      "standard_label": "electrical engineering",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "cross-sector",
+      "matched_by": "canonical"
+    },
+    "Blockchain": {
+      "standard_id": "http://data.europa.eu/esco/skill/afa14e38-5973-4cce-a077-f796c1ced2cc",
+      "standard_label": "blockchain",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "sector-specific",
+      "matched_by": "canonical"
+    },
+    "Redux": {
+      "standard_id": "onet:2.E.7.h:react redux",
+      "standard_label": "React Redux",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "",
+      "matched_by": "alias-reviewed:react redux"
+    },
+    "REST API": {
+      "standard_id": "onet:2.E.7.h:restful api",
+      "standard_label": "RESTful API",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "",
+      "matched_by": "alias-reviewed:restful api"
+    },
+    "GCP": {
+      "standard_id": "onet:2.E.11.e:google cloud software",
+      "standard_label": "Google Cloud software",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "",
+      "matched_by": "alias-reviewed:google cloud"
+    },
+    "NLP": {
+      "standard_id": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a",
+      "standard_label": "natural language processing",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:NLP"
+    },
+    "HuggingFace": {
+      "standard_id": "onet:2.E.7.b:hugging face",
+      "standard_label": "Hugging Face",
+      "source": "O*NET",
+      "version": "31.0",
+      "category": "",
+      "matched_by": "alias-reviewed:hugging face"
+    },
+    "Cybersecurity": {
+      "standard_id": "http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44",
+      "standard_label": "cyber security",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:Cybersecurity"
+    },
+    "Interaction Design": {
+      "standard_id": "http://data.europa.eu/esco/skill/de0be6e8-644c-4cc9-9c8d-925dd98dda56",
+      "standard_label": "software interaction design",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:Interaction Design"
+    },
+    "Cloud Computing": {
+      "standard_id": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+      "standard_label": "cloud technologies",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:Cloud Computing"
+    },
+    "Identity & Access Management": {
+      "standard_id": "http://data.europa.eu/esco/skill/33efa504-2f26-424d-b662-cee77e6e9c93",
+      "standard_label": "digital identity management",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:iam"
+    },
+    "Change Management": {
+      "standard_id": "http://data.europa.eu/esco/skill/3c03ee71-4a23-448f-b79e-81fd75d27dca",
+      "standard_label": "apply change management",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:Change Management"
+    },
+    "UML": {
+      "standard_id": "http://data.europa.eu/esco/skill/7193cb6d-8334-494f-86e5-21e6d03a47c3",
+      "standard_label": "unified modelling language",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:UML"
+    },
+    "Vendor Management": {
+      "standard_id": "http://data.europa.eu/esco/skill/fe1ec582-d63b-466c-9149-e7fc4fe93e22",
+      "standard_label": "supplier management",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:supplier management"
+    },
+    "SEO": {
+      "standard_id": "http://data.europa.eu/esco/skill/eda4d727-4374-49af-ace4-118c7c906835",
+      "standard_label": "search engine optimisation",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:search engine optimization"
+    },
+    "Social Media Marketing": {
+      "standard_id": "http://data.europa.eu/esco/skill/5303169c-75d6-4751-9136-a4b88343388c",
+      "standard_label": "social media management",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:social media management"
+    },
+    "HR Management": {
+      "standard_id": "http://data.europa.eu/esco/skill/e437eba1-3e22-41f2-8703-741e94785cba",
+      "standard_label": "human resource management",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:HR Management"
+    },
+    "IoT": {
+      "standard_id": "http://data.europa.eu/esco/skill/f049d050-12da-4e40-813a-2b5eb6df6b51",
+      "standard_label": "Internet of Things",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:IoT"
+    },
+    "PLC": {
+      "standard_id": "http://data.europa.eu/esco/skill/6468e5fb-f3be-4025-87be-4b6556755c61",
+      "standard_label": "programmable logic controller",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:PLC"
+    },
+    "GIS": {
+      "standard_id": "http://data.europa.eu/esco/skill/377861af-f966-4c87-a2db-7e99904312b9",
+      "standard_label": "geographic information systems",
+      "source": "ESCO",
+      "version": "v1.2.1",
+      "category": "",
+      "matched_by": "alias-reviewed:GIS"
+    }
+  },
+  "needs_review_alias_only": {
+    "Shell": {
+      "alias": "bash",
+      "standard_id": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "standard_label": "computer programming",
+      "source": "ESCO"
+    },
+    "Oracle DB": {
+      "alias": "oracle",
+      "standard_id": "onet:2.E.6.f:oracle software",
+      "standard_label": "Oracle software",
+      "source": "O*NET"
+    },
+    "CI/CD": {
+      "alias": "continuous integration",
+      "standard_id": "onet:2.E.5.c:continuous integration software",
+      "standard_label": "Continuous integration software",
+      "source": "O*NET"
+    },
+    "OpenCV": {
+      "alias": "OpenCV",
+      "standard_id": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+      "standard_label": "computer programming",
+      "source": "ESCO"
+    },
+    "Agile": {
+      "alias": "Agile",
+      "standard_id": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+      "standard_label": "ICT project management methodologies",
+      "source": "ESCO"
+    },
+    "Scrum": {
+      "alias": "Scrum",
+      "standard_id": "http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9",
+      "standard_label": "ICT project management methodologies",
+      "source": "ESCO"
+    },
+    "OWASP": {
+      "alias": "OWASP",
+      "standard_id": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+      "standard_label": "web application security threats",
+      "source": "ESCO"
+    },
+    "SSL/TLS": {
+      "alias": "ssl",
+      "standard_id": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
+      "standard_label": "ICT encryption",
+      "source": "ESCO"
+    },
+    "User Research": {
+      "alias": "usability testing",
+      "standard_id": "http://data.europa.eu/esco/skill/95ee5e38-5c1e-4cd2-a21d-6921390025a9",
+      "standard_label": "usability engineering",
+      "source": "ESCO"
+    },
+    "UI Design": {
+      "alias": "user interface design",
+      "standard_id": "onet:2.E.7.f:user interface design software",
+      "standard_label": "User interface design software",
+      "source": "O*NET"
+    },
+    "Motion Design": {
+      "alias": "motion graphics",
+      "standard_id": "http://data.europa.eu/esco/skill/8afe68ff-b261-4fa8-ab25-bb30b0e5c292",
+      "standard_label": "motion graphics",
+      "source": "ESCO"
+    },
+    ".NET": {
+      "alias": ".NET",
+      "standard_id": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+      "standard_label": "Visual Basic",
+      "source": "ESCO"
+    },
+    "Networking": {
+      "alias": "dns",
+      "standard_id": "http://data.europa.eu/esco/skill/071233c4-ad2b-4f50-b79f-768d2231163e",
+      "standard_label": "domain name service",
+      "source": "ESCO"
+    },
+    "Manual Testing": {
+      "alias": "functional testing",
+      "standard_id": "onet:2.E.7.f:functional testing software",
+      "standard_label": "Functional testing software",
+      "source": "O*NET"
+    },
+    "API Testing": {
+      "alias": "rest assured",
+      "standard_id": "onet:2.E.7.f:rest assured",
+      "standard_label": "REST Assured",
+      "source": "O*NET"
+    },
+    "Performance Testing": {
+      "alias": "load testing",
+      "standard_id": "onet:2.E.7.f:load testing software",
+      "standard_label": "Load testing software",
+      "source": "O*NET"
+    },
+    "Mocha": {
+      "alias": "Mocha",
+      "standard_id": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+      "standard_label": "JavaScript",
+      "source": "ESCO"
+    },
+    "Bug Tracking": {
+      "alias": "defect tracking",
+      "standard_id": "onet:2.E.7.f:defect tracking software",
+      "standard_label": "Defect tracking software",
+      "source": "O*NET"
+    },
+    "Apache Pulsar": {
+      "alias": "pulsar",
+      "standard_id": "onet:2.E.9.d:pulsar software",
+      "standard_label": "Pulsar software",
+      "source": "O*NET"
+    },
+    "Network Security": {
+      "alias": "firewall",
+      "standard_id": "onet:2.E.14.c:firewall software",
+      "standard_label": "Firewall software",
+      "source": "O*NET"
+    },
+    "Cryptography": {
+      "alias": "encryption",
+      "standard_id": "onet:2.E.14.d:encryption software",
+      "standard_label": "Encryption software",
+      "source": "O*NET"
+    },
+    "Vulnerability Assessment": {
+      "alias": "nessus",
+      "standard_id": "http://data.europa.eu/esco/skill/2891f0dc-4426-4a9a-8fbb-db4fb0a66f91",
+      "standard_label": "Nessus",
+      "source": "ESCO"
+    },
+    "Compliance": {
+      "alias": "gdpr",
+      "standard_id": "http://data.europa.eu/esco/skill/d3e9b00a-0891-4fa8-836d-8240ec3d2758",
+      "standard_label": "GDPR",
+      "source": "ESCO"
+    },
+    "Trello": {
+      "alias": "Trello",
+      "standard_id": "http://data.europa.eu/esco/skill/fdf15b35-9028-4acb-bfd2-43f00a015cd9",
+      "standard_label": "use personal organization software",
+      "source": "ESCO"
+    },
+    "Visual Studio Code": {
+      "alias": "visual studio",
+      "standard_id": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+      "standard_label": "Visual Basic",
+      "source": "ESCO"
+    },
+    "Process Improvement": {
+      "alias": "kaizen",
+      "standard_id": "http://data.europa.eu/esco/skill/8af372fa-7b85-4bab-ab20-3f2eb980c400",
+      "standard_label": "total quality control",
+      "source": "ESCO"
+    },
+    "Taxation": {
+      "alias": "tax planning",
+      "standard_id": "onet:2.E.2.c:tax planning software",
+      "standard_label": "Tax planning software",
+      "source": "O*NET"
+    },
+    "Supply Chain": {
+      "alias": "logistics",
+      "standard_id": "http://data.europa.eu/esco/skill/e843973c-23dd-416a-8a9c-9e89512542fb",
+      "standard_label": "logistics",
+      "source": "ESCO"
+    },
+    "Quality Management": {
+      "alias": "Quality Management",
+      "standard_id": "http://data.europa.eu/esco/skill/1177c6f5-09c5-4c35-873c-afd22d170ad3",
+      "standard_label": "quality assurance procedures",
+      "source": "ESCO"
+    },
+    "Healthcare": {
+      "alias": "medical records",
+      "standard_id": "onet:2.E.9.i:medical records software",
+      "standard_label": "Medical records software",
+      "source": "O*NET"
+    },
+    "SEM": {
+      "alias": "SEM",
+      "standard_id": "http://data.europa.eu/esco/skill/eda4d727-4374-49af-ace4-118c7c906835",
+      "standard_label": "search engine optimisation",
+      "source": "ESCO"
+    },
+    "Email Marketing": {
+      "alias": "mailchimp",
+      "standard_id": "onet:2.E.16.a:mailchimp",
+      "standard_label": "MailChimp",
+      "source": "O*NET"
+    },
+    "Recruitment": {
+      "alias": "candidate screening",
+      "standard_id": "onet:2.E.1.c:candidate screening software",
+      "standard_label": "Candidate screening software",
+      "source": "O*NET"
+    },
+    "Training & Development": {
+      "alias": "e-learning",
+      "standard_id": "http://data.europa.eu/esco/skill/5f5e9350-1d13-4391-b9e1-07f6b2047fc5",
+      "standard_label": "e-learning",
+      "source": "ESCO"
+    },
+    "Teaching": {
+      "alias": "tutoring",
+      "standard_id": "http://data.europa.eu/esco/skill/699e7c26-6502-4e78-a823-3656ff5a5b8b",
+      "standard_label": "instruct others",
+      "source": "ESCO"
+    },
+    "Circuit Design": {
+      "alias": "kicad",
+      "standard_id": "onet:2.E.9.c:kicad",
+      "standard_label": "KiCad",
+      "source": "O*NET"
+    },
+    "Mechanical Design": {
+      "alias": "thermodynamics",
+      "standard_id": "http://data.europa.eu/esco/skill/857e8624-4db0-4725-a758-5914bd8cc350",
+      "standard_label": "thermodynamics",
+      "source": "ESCO"
+    },
+    "Game Development": {
+      "alias": "unity",
+      "standard_id": "http://data.europa.eu/esco/skill/d1a86399-24d8-415f-98b9-e8cbb6b04a26",
+      "standard_label": "Unity (digital game creation systems)",
+      "source": "ESCO"
+    },
+    "AR/VR": {
+      "alias": "augmented reality",
+      "standard_id": "http://data.europa.eu/esco/skill/abdc7ac8-151f-40c6-bc1a-1e9b4b073290",
+      "standard_label": "augmented reality",
+      "source": "ESCO"
+    }
+  },
+  "unmapped": [
+    ".NET",
+    "A/B Testing",
+    "API Testing",
+    "AR/VR",
+    "AWS CloudFront",
+    "AWS DynamoDB",
+    "AWS EC2",
+    "AWS ECS",
+    "AWS EKS",
+    "AWS Lambda",
+    "AWS RDS",
+    "AWS S3",
+    "AWS SNS",
+    "Accessibility",
+    "Actix",
+    "Adobe Lightroom",
+    "Agile",
+    "Alpine.js",
+    "Amazon SQS",
+    "Ant Design",
+    "Apache",
+    "Apache Flink",
+    "Apache Pulsar",
+    "Application Security",
+    "ArgoCD",
+    "Astro",
+    "Azure Functions",
+    "Azure Service Bus",
+    "Babel",
+    "Brand Management",
+    "Bug Tracking",
+    "BullMQ",
+    "CI/CD",
+    "CQRS",
+    "Celery",
+    "Chakra UI",
+    "CircleCI",
+    "Circuit Design",
+    "ClickHouse",
+    "Clojure",
+    "Cloudflare",
+    "CockroachDB",
+    "CodeIgniter",
+    "Compensation & Benefits",
+    "Compliance",
+    "Content Marketing",
+    "Cryptography",
+    "Cucumber",
+    "Cypress",
+    "D3.js",
+    "Dart",
+    "Datadog",
+    "Design Systems",
+    "Digital Marketing",
+    "DigitalOcean",
+    "Django REST",
+    "Domain Driven",
+    "ELK Stack",
+    "Electron",
+    "Elixir",
+    "Email Marketing",
+    "Entity Framework",
+    "Ethical Hacking",
+    "Event Driven",
+    "Expo",
+    "Express",
+    "F#",
+    "FastAPI",
+    "Feature Engineering",
+    "Fiber",
+    "Final Cut Pro",
+    "Firebase",
+    "Firebase Auth",
+    "Firebase Cloud Messaging",
+    "Flutter",
+    "Framer",
+    "Functional Programming",
+    "Game Development",
+    "Gatsby",
+    "Generative AI",
+    "Gin",
+    "GitHub Actions",
+    "GitLab CI",
+    "Google Cloud Run",
+    "Grafana",
+    "HTML",
+    "HTMX",
+    "Healthcare",
+    "Helm",
+    "Heroku",
+    "Hibernate",
+    "Hono",
+    "Incident Response",
+    "InfluxDB",
+    "Infrastructure as Code",
+    "Insomnia",
+    "Ionic",
+    "Istio",
+    "JWT",
+    "Jetpack Compose",
+    "Kanban",
+    "LangGraph",
+    "Laravel",
+    "Load Balancing",
+    "Looker",
+    "MLOps",
+    "Magento",
+    "Manual Testing",
+    "Material UI",
+    "Matplotlib",
+    "Mechanical Design",
+    "Microservices",
+    "Miro",
+    "Mobile App Development",
+    "Mocha",
+    "Monorepo",
+    "Motion Design",
+    "Negotiation",
+    "NestJS",
+    "Netlify",
+    "Network Security",
+    "Networking",
+    "New Relic",
+    "Next.js",
+    "Nginx",
+    "Notion",
+    "Nuxt.js",
+    "OAuth",
+    "OKRs",
+    "OOP",
+    "OWASP",
+    "Odoo",
+    "OpenAI API",
+    "OpenAPI",
+    "OpenCV",
+    "OpenTelemetry",
+    "Oracle DB",
+    "PWA",
+    "Pair Programming",
+    "Performance Testing",
+    "Personas",
+    "Prisma",
+    "Process Improvement",
+    "Product Design",
+    "Product Management",
+    "Prompt Engineering",
+    "Prototyping",
+    "Pulumi",
+    "Pytest",
+    "Quality Assurance",
+    "Quality Management",
+    "RAG",
+    "REST Design",
+    "React Query",
+    "React Testing Library",
+    "Recruitment",
+    "Redis Streams",
+    "Reinforcement Learning",
+    "Remix",
+    "Responsive Design",
+    "Rust",
+    "SAFe",
+    "SDLC",
+    "SEM",
+    "SOLID",
+    "SPSS",
+    "SQLAlchemy",
+    "SSL/TLS",
+    "Scrum",
+    "Seaborn",
+    "Sentry",
+    "Sequelize",
+    "Serverless",
+    "Shell",
+    "Site Reliability",
+    "Sketch",
+    "Software Architecture",
+    "Stakeholder Management",
+    "Storybook",
+    "Strapi",
+    "Styled Components",
+    "Supabase",
+    "Supply Chain",
+    "Svelte",
+    "Swagger",
+    "SwiftUI",
+    "Symfony",
+    "Tailwind CSS",
+    "Taxation",
+    "Teaching",
+    "Technical Documentation",
+    "Technical Writing",
+    "Test Planning",
+    "Three.js",
+    "Time Series",
+    "Training & Development",
+    "Translation",
+    "Trello",
+    "TypeORM",
+    "UI Design",
+    "UX Design",
+    "User Research",
+    "VBA",
+    "Vault",
+    "Vercel",
+    "Visual Studio Code",
+    "Vite",
+    "Vitest",
+    "Vulnerability Assessment",
+    "WebAssembly",
+    "WebSocket",
+    "Webflow",
+    "Wireframing",
+    "Xamarin",
+    "Zapier",
+    "Zeplin",
+    "dbt",
+    "gRPC",
+    "shadcn/ui",
+    "tRPC"
+  ],
+  "generated": "2026-12-04",
+  "sources": [
+    [
+      "ESCO",
+      "v1.2.1"
+    ],
+    [
+      "O*NET",
+      "31.0"
+    ]
+  ]
+}

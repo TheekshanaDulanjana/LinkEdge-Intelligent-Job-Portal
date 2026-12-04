@@ -1,0 +1,37 @@
+{
+  "note": "Provenance of the published standards used to reference the skill taxonomy. Raw datasets are not committed; re-download from the URLs below.",
+  "sources": [
+    {
+      "name": "ESCO (European Skills, Competences, Qualifications and Occupations)",
+      "publisher": "European Commission",
+      "version": "v1.2.1 (classification, English, CSV)",
+      "url": "https://esco.ec.europa.eu/en/use-esco/download",
+      "licence": "Reuse permitted under Commission Decision 2011/833/EU; use must be acknowledged; modified/adapted versions must be indicated",
+      "downloaded_on": "2026-12-04",
+      "files": "data/esco/ (skills_en.csv used)",
+      "role": "Primary standard for general/professional skills and ICT concepts"
+    },
+    {
+      "name": "O*NET Database - software/technology examples (software_skills.csv, formerly Technology Skills)",
+      "publisher": "U.S. Department of Labor, Employment and Training Administration (O*NET Resource Center)",
+      "version": "31.0",
+      "url": "https://www.onetcenter.org/database.html",
+      "licence": "Creative Commons (CC BY 4.0); attribution required",
+      "downloaded_on": "2026-12-04",
+      "files": "data/onet/db_31_0_csv/software_skills.csv",
+      "role": "Secondary standard for named software, tools, frameworks and platforms"
+    },
+    {
+      "name": "Lightcast Open Skills",
+      "publisher": "Lightcast",
+      "version": "",
+      "url": "https://lightcast.io/open-skills",
+      "licence": "free with attribution (confirm in the Lightcast terms before use)",
+      "downloaded_on": "",
+      "files": "data/lightcast/ (API access requested 2026-12-04; pending approval)",
+      "role": "Planned third layer; loader already supports CSV/JSON export"
+    }
+  ],
+  "method": "Each canonical skill in SKILL_TAXONOMY is mapped by exact normalised match of its canonical name to a preferred label in ESCO, then O*NET, then Lightcast (first match wins). Alias-only matches are not accepted automatically (listed under needs_review_alias_only). Skills with no match are reported as custom. See scripts/taxonomy_coverage.py.",
+  "custom_layer": "SKILL_TAXONOMY in src/taxonomy/skill_taxonomy.py provides aliases and matching rules; it does not replace the standards. Unmapped skills are custom and documented in data/taxonomy_coverage_report.md."
+}

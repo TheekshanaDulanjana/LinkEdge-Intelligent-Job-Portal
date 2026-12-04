@@ -279,7 +279,7 @@ export default function HeroSection({ content }: { content: HeroContent }) {
                   <h4 className="text-black font-semibold text-base">
                     {content.pathsTitle}
                   </h4>
-                  <span className="text-xs text-gray-400 font-medium">{content.pathsSubtitle}</span>
+                  <span className="text-xs text-gray-600 font-medium">{content.pathsSubtitle}</span>
                 </div>
 
                 <div className="flex flex-wrap gap-2">

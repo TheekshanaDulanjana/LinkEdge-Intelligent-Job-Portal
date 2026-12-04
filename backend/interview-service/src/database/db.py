@@ -28,3 +28,5 @@ def create_tables():
     with engine.begin() as conn:
         conn.execute(text("ALTER TABLE interview_questions ADD COLUMN IF NOT EXISTS model_answer TEXT"))
         conn.execute(text("ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS level VARCHAR"))
+        conn.execute(text("ALTER TABLE interview_questions ADD COLUMN IF NOT EXISTS competency VARCHAR"))
+        conn.execute(text("ALTER TABLE interview_questions ADD COLUMN IF NOT EXISTS source_ref VARCHAR"))

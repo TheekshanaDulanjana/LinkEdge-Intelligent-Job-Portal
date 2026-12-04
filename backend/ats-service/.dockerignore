@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+**/__pycache__/
+# Raw standard datasets are large and only needed to regenerate data/skill_standard_map.json
+data/esco/
+data/onet/
+data/lightcast/

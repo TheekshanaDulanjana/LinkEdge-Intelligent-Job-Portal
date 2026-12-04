@@ -1,0 +1,1596 @@
+{
+  "note": "Project categories are hand-made. For each standard-mapped skill this lists the category/parent given by the standard (ESCO broader concepts; O*NET software category).",
+  "skills": {
+    "Python": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "JavaScript": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming",
+        "web programming"
+      ]
+    },
+    "TypeScript": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "Java": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "C#": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "C++": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "C": {
+      "project_category": "Programming Languages",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Go": {
+      "project_category": "Programming Languages",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Ruby": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "PHP": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming",
+        "web programming"
+      ]
+    },
+    "Swift": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "Kotlin": {
+      "project_category": "Programming Languages",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Scala": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis"
+      ]
+    },
+    "R": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "statistical analysis system software"
+      ]
+    },
+    "MATLAB": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "Perl": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "PowerShell": {
+      "project_category": "Programming Languages",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "SQL": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "query languages"
+      ]
+    },
+    "CSS": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration",
+        "style sheet languages"
+      ]
+    },
+    "SASS": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration",
+        "style sheet languages"
+      ]
+    },
+    "Lua": {
+      "project_category": "Programming Languages",
+      "source": "O*NET",
+      "standard_categories": [
+        "Object or component oriented development software"
+      ]
+    },
+    "Haskell": {
+      "project_category": "Programming Languages",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "React": {
+      "project_category": "Frontend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Web platform development software"
+      ]
+    },
+    "React Native": {
+      "project_category": "Frontend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Web platform development software"
+      ]
+    },
+    "Vue.js": {
+      "project_category": "Frontend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Web platform development software"
+      ]
+    },
+    "Angular": {
+      "project_category": "Frontend Frameworks",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis"
+      ]
+    },
+    "jQuery": {
+      "project_category": "Frontend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Object or component oriented development software"
+      ]
+    },
+    "Bootstrap": {
+      "project_category": "Frontend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Web platform development software"
+      ]
+    },
+    "Webpack": {
+      "project_category": "Frontend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Web platform development software"
+      ]
+    },
+    "Node.js": {
+      "project_category": "Backend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Web platform development software"
+      ]
+    },
+    "Django": {
+      "project_category": "Backend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Web platform development software"
+      ]
+    },
+    "Flask": {
+      "project_category": "Backend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Spring Boot": {
+      "project_category": "Backend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Application server software"
+      ]
+    },
+    "Ruby on Rails": {
+      "project_category": "Backend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Web platform development software"
+      ]
+    },
+    "ASP.NET": {
+      "project_category": "Backend Frameworks",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "GraphQL": {
+      "project_category": "Backend Frameworks",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "PostgreSQL": {
+      "project_category": "Databases",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration",
+        "database management systems"
+      ]
+    },
+    "MySQL": {
+      "project_category": "Databases",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration",
+        "database management systems"
+      ]
+    },
+    "MongoDB": {
+      "project_category": "Databases",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "Redis": {
+      "project_category": "Databases",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "SQL Server": {
+      "project_category": "Databases",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration",
+        "database management systems"
+      ]
+    },
+    "SQLite": {
+      "project_category": "Databases",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "Elasticsearch": {
+      "project_category": "Databases",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "Cassandra": {
+      "project_category": "Databases",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "DynamoDB": {
+      "project_category": "Databases",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "Neo4j": {
+      "project_category": "Databases",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "MariaDB": {
+      "project_category": "Databases",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "AWS": {
+      "project_category": "Cloud Platforms",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "Azure": {
+      "project_category": "Cloud Platforms",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Docker": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "Application server software"
+      ]
+    },
+    "Kubernetes": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "Application server software"
+      ]
+    },
+    "Terraform": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "Configuration management software"
+      ]
+    },
+    "Ansible": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "tools for software configuration management"
+      ]
+    },
+    "Jenkins": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "tools for software configuration management"
+      ]
+    },
+    "Linux": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "Operating system software"
+      ]
+    },
+    "Git": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "File versioning software"
+      ]
+    },
+    "GitHub": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "Application server software"
+      ]
+    },
+    "GitLab": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "Application server software"
+      ]
+    },
+    "Bitbucket": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "Application server software"
+      ]
+    },
+    "Prometheus": {
+      "project_category": "DevOps & Infrastructure",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "Android": {
+      "project_category": "Mobile Development",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "mobile operating systems"
+      ]
+    },
+    "iOS": {
+      "project_category": "Mobile Development",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "mobile operating systems"
+      ]
+    },
+    "Machine Learning": {
+      "project_category": "Data Science & ML",
+      "source": "ESCO",
+      "standard_categories": [
+        "information and communication technologies not elsewhere classified",
+        "principles of artificial intelligence"
+      ]
+    },
+    "Deep Learning": {
+      "project_category": "Data Science & ML",
+      "source": "ESCO",
+      "standard_categories": [
+        "information and communication technologies not elsewhere classified",
+        "principles of artificial intelligence"
+      ]
+    },
+    "TensorFlow": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Analytical or scientific software"
+      ]
+    },
+    "PyTorch": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "scikit-learn": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Pandas": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "NumPy": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "Jupyter": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Object or component oriented development software"
+      ]
+    },
+    "Computer Vision": {
+      "project_category": "Data Science & ML",
+      "source": "ESCO",
+      "standard_categories": [
+        "information and communication technologies not elsewhere classified"
+      ]
+    },
+    "Data Science": {
+      "project_category": "Data Science & ML",
+      "source": "ESCO",
+      "standard_categories": [
+        "inter-disciplinary programmes and qualifications involving information and communication technologies (icts)"
+      ]
+    },
+    "Apache Spark": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Business intelligence and data analysis software"
+      ]
+    },
+    "Hadoop": {
+      "project_category": "Data Science & ML",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "software frameworks"
+      ]
+    },
+    "Tableau": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Business intelligence and data analysis software"
+      ]
+    },
+    "Power BI": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Business intelligence and data analysis software"
+      ]
+    },
+    "Airflow": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Procedure management software"
+      ]
+    },
+    "MLflow": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Analytical or scientific software"
+      ]
+    },
+    "LangChain": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": [
+        "Object or component oriented development software"
+      ]
+    },
+    "Jest": {
+      "project_category": "Testing",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "Selenium": {
+      "project_category": "Testing",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "JUnit": {
+      "project_category": "Testing",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "Playwright": {
+      "project_category": "Testing",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "Unit Testing": {
+      "project_category": "Testing",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "Apache Kafka": {
+      "project_category": "Messaging & Queues",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "RabbitMQ": {
+      "project_category": "Messaging & Queues",
+      "source": "O*NET",
+      "standard_categories": [
+        "Object or component oriented development software"
+      ]
+    },
+    "DevOps": {
+      "project_category": "Architecture & Methodologies",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "ICT project management methodologies"
+      ]
+    },
+    "System Design": {
+      "project_category": "Architecture & Methodologies",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis"
+      ]
+    },
+    "Penetration Testing": {
+      "project_category": "Security",
+      "source": "O*NET",
+      "standard_categories": [
+        "Transaction security and virus protection software"
+      ]
+    },
+    "Jira": {
+      "project_category": "Tools",
+      "source": "O*NET",
+      "standard_categories": [
+        "Content workflow software"
+      ]
+    },
+    "Figma": {
+      "project_category": "Tools",
+      "source": "O*NET",
+      "standard_categories": [
+        "Graphical user interface development software"
+      ]
+    },
+    "Postman": {
+      "project_category": "Tools",
+      "source": "O*NET",
+      "standard_categories": [
+        "Operating system software"
+      ]
+    },
+    "Adobe XD": {
+      "project_category": "Design & UX",
+      "source": "O*NET",
+      "standard_categories": [
+        "Graphics or photo imaging software"
+      ]
+    },
+    "Adobe Photoshop": {
+      "project_category": "Design & UX",
+      "source": "ESCO",
+      "standard_categories": [
+        "computer use",
+        "graphics editor software"
+      ]
+    },
+    "Adobe Illustrator": {
+      "project_category": "Design & UX",
+      "source": "ESCO",
+      "standard_categories": [
+        "computer use",
+        "graphics editor software"
+      ]
+    },
+    "After Effects": {
+      "project_category": "Design & UX",
+      "source": "O*NET",
+      "standard_categories": [
+        "Video creation and editing software"
+      ]
+    },
+    "InVision": {
+      "project_category": "Design & UX",
+      "source": "O*NET",
+      "standard_categories": [
+        "Process mapping and design software"
+      ]
+    },
+    "Information Architecture": {
+      "project_category": "Design & UX",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration"
+      ]
+    },
+    "Design Thinking": {
+      "project_category": "Design & UX",
+      "source": "ESCO",
+      "standard_categories": [
+        "marketing and advertising"
+      ]
+    },
+    "Objective-C": {
+      "project_category": "Programming Languages extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "Groovy": {
+      "project_category": "Programming Languages extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "Julia": {
+      "project_category": "Programming Languages extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Visual Basic": {
+      "project_category": "Programming Languages extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "COBOL": {
+      "project_category": "Programming Languages extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "Assembly": {
+      "project_category": "Programming Languages extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "computer programming"
+      ]
+    },
+    "Solidity": {
+      "project_category": "Programming Languages extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis"
+      ]
+    },
+    "Snowflake": {
+      "project_category": "Databases extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data mining software"
+      ]
+    },
+    "BigQuery": {
+      "project_category": "Databases extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "Amazon Redshift": {
+      "project_category": "Databases extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "NoSQL": {
+      "project_category": "Databases extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration",
+        "database management systems"
+      ]
+    },
+    "Database Design": {
+      "project_category": "Databases extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "Vector Database": {
+      "project_category": "Databases extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base management system software"
+      ]
+    },
+    "Data Warehousing": {
+      "project_category": "Databases extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Document management software"
+      ]
+    },
+    "AWS CloudFormation": {
+      "project_category": "Cloud Platforms extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Cloud-based management software"
+      ]
+    },
+    "Azure DevOps": {
+      "project_category": "Cloud Platforms extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Oracle Cloud": {
+      "project_category": "Cloud Platforms extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Cloud-based management software"
+      ]
+    },
+    "Windows Server": {
+      "project_category": "DevOps & Infrastructure extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Application server software"
+      ]
+    },
+    "Keras": {
+      "project_category": "Data Science & ML extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Operating system software"
+      ]
+    },
+    "XGBoost": {
+      "project_category": "Data Science & ML extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Statistics": {
+      "project_category": "Data Science & ML extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "statistics"
+      ]
+    },
+    "Data Analysis": {
+      "project_category": "Data Science & ML extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Analytical or scientific software"
+      ]
+    },
+    "Data Visualization": {
+      "project_category": "Data Science & ML extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Analytical or scientific software"
+      ]
+    },
+    "Google Analytics": {
+      "project_category": "Data Science & ML extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data mining software"
+      ]
+    },
+    "Excel": {
+      "project_category": "Data Science & ML extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Spreadsheet software"
+      ]
+    },
+    "SAS": {
+      "project_category": "Data Science & ML extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Analytical or scientific software"
+      ]
+    },
+    "Qlik": {
+      "project_category": "Data Science & ML extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Business intelligence and data analysis software"
+      ]
+    },
+    "Test Automation": {
+      "project_category": "Testing extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Analytical or scientific software"
+      ]
+    },
+    "Appium": {
+      "project_category": "Testing extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "TestNG": {
+      "project_category": "Testing extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "SonarQube": {
+      "project_category": "Testing extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "Version Control": {
+      "project_category": "Architecture & Methodologies extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "File versioning software"
+      ]
+    },
+    "Confluence": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Project management software"
+      ]
+    },
+    "Asana": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Cloud-based data access and sharing software"
+      ]
+    },
+    "Slack": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Cloud-based data access and sharing software"
+      ]
+    },
+    "Microsoft Teams": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Project management software"
+      ]
+    },
+    "Microsoft Office": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Office suite software"
+      ]
+    },
+    "Google Workspace": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Office suite software"
+      ]
+    },
+    "IntelliJ IDEA": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Development environment software"
+      ]
+    },
+    "Salesforce": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Customer relationship management CRM software"
+      ]
+    },
+    "HubSpot": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Sales and marketing software"
+      ]
+    },
+    "SAP": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Enterprise resource planning ERP software"
+      ]
+    },
+    "ServiceNow": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "WordPress": {
+      "project_category": "Tools extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis",
+        "WebCMS"
+      ]
+    },
+    "Shopify": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Point of sale POS software"
+      ]
+    },
+    "Power Automate": {
+      "project_category": "Tools extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Enterprise application integration software"
+      ]
+    },
+    "Adobe Creative Suite": {
+      "project_category": "Design & UX extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "software and applications development and analysis"
+      ]
+    },
+    "Adobe Premiere Pro": {
+      "project_category": "Design & UX extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Video creation and editing software"
+      ]
+    },
+    "DaVinci Resolve": {
+      "project_category": "Design & UX extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Video creation and editing software"
+      ]
+    },
+    "Adobe InDesign": {
+      "project_category": "Design & UX extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Desktop publishing software"
+      ]
+    },
+    "Canva": {
+      "project_category": "Design & UX extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Graphics or photo imaging software"
+      ]
+    },
+    "Blender": {
+      "project_category": "Design & UX extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Graphics or photo imaging software"
+      ]
+    },
+    "Graphic Design": {
+      "project_category": "Design & UX extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "audio-visual techniques and media production"
+      ]
+    },
+    "Video Editing": {
+      "project_category": "Design & UX extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Video creation and editing software"
+      ]
+    },
+    "Photography": {
+      "project_category": "Design & UX extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "audio-visual techniques and media production",
+        "reprography"
+      ]
+    },
+    "Typography": {
+      "project_category": "Design & UX extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "literature and linguistics"
+      ]
+    },
+    "Usability Testing": {
+      "project_category": "Design & UX extended",
+      "source": "O*NET",
+      "standard_categories": [
+        "Program testing software"
+      ]
+    },
+    "Project Management": {
+      "project_category": "Product & Project Management",
+      "source": "ESCO",
+      "standard_categories": [
+        "management and administration"
+      ]
+    },
+    "Business Analysis": {
+      "project_category": "Product & Project Management",
+      "source": "ESCO",
+      "standard_categories": [
+        "management and administration"
+      ]
+    },
+    "Risk Management": {
+      "project_category": "Product & Project Management",
+      "source": "ESCO",
+      "standard_categories": [
+        "management and administration"
+      ]
+    },
+    "Budgeting": {
+      "project_category": "Product & Project Management",
+      "source": "O*NET",
+      "standard_categories": [
+        "Accounting software"
+      ]
+    },
+    "Financial Analysis": {
+      "project_category": "Business, Finance & Operations",
+      "source": "ESCO",
+      "standard_categories": [
+        "finance, banking and insurance"
+      ]
+    },
+    "Accounting": {
+      "project_category": "Business, Finance & Operations",
+      "source": "ESCO",
+      "standard_categories": [
+        "accounting and taxation"
+      ]
+    },
+    "Auditing": {
+      "project_category": "Business, Finance & Operations",
+      "source": "O*NET",
+      "standard_categories": [
+        "Financial analysis software"
+      ]
+    },
+    "Payroll": {
+      "project_category": "Business, Finance & Operations",
+      "source": "O*NET",
+      "standard_categories": [
+        "Time accounting software"
+      ]
+    },
+    "Customer Service": {
+      "project_category": "Business, Finance & Operations",
+      "source": "ESCO",
+      "standard_categories": [
+        "work skills"
+      ]
+    },
+    "Sales": {
+      "project_category": "Business, Finance & Operations",
+      "source": "O*NET",
+      "standard_categories": [
+        "Point of sale POS software"
+      ]
+    },
+    "Data Entry": {
+      "project_category": "Business, Finance & Operations",
+      "source": "O*NET",
+      "standard_categories": [
+        "Data base user interface and query software"
+      ]
+    },
+    "Operations Management": {
+      "project_category": "Business, Finance & Operations",
+      "source": "ESCO",
+      "standard_categories": [
+        "management and administration"
+      ]
+    },
+    "Market Research": {
+      "project_category": "Marketing & Content",
+      "source": "ESCO",
+      "standard_categories": [
+        "marketing and advertising"
+      ]
+    },
+    "Public Relations": {
+      "project_category": "Marketing & Content",
+      "source": "ESCO",
+      "standard_categories": [
+        "marketing and advertising"
+      ]
+    },
+    "Event Management": {
+      "project_category": "Marketing & Content",
+      "source": "O*NET",
+      "standard_categories": [
+        "Project management software"
+      ]
+    },
+    "AutoCAD": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "O*NET",
+      "standard_categories": [
+        "Computer aided design CAD software"
+      ]
+    },
+    "Embedded Systems": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "ESCO",
+      "standard_categories": [
+        "electronics and automation",
+        "ICT infrastructure"
+      ]
+    },
+    "Robotics": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "ESCO",
+      "standard_categories": [
+        "electronics and automation"
+      ]
+    },
+    "Civil Engineering": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "ESCO",
+      "standard_categories": [
+        "building and civil engineering"
+      ]
+    },
+    "Electrical Engineering": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "ESCO",
+      "standard_categories": [
+        "electricity and energy"
+      ]
+    },
+    "Blockchain": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "ESCO",
+      "standard_categories": [
+        "information and communication technologies not elsewhere classified"
+      ]
+    },
+    "Redux": {
+      "project_category": "Frontend Frameworks",
+      "source": "O*NET",
+      "standard_categories": []
+    },
+    "REST API": {
+      "project_category": "Backend Frameworks",
+      "source": "O*NET",
+      "standard_categories": []
+    },
+    "GCP": {
+      "project_category": "Cloud Platforms",
+      "source": "O*NET",
+      "standard_categories": []
+    },
+    "NLP": {
+      "project_category": "Data Science & ML",
+      "source": "ESCO",
+      "standard_categories": [
+        "language acquisition"
+      ]
+    },
+    "HuggingFace": {
+      "project_category": "Data Science & ML",
+      "source": "O*NET",
+      "standard_categories": []
+    },
+    "Cybersecurity": {
+      "project_category": "Security",
+      "source": "ESCO",
+      "standard_categories": [
+        "military and defence"
+      ]
+    },
+    "Interaction Design": {
+      "project_category": "Design & UX",
+      "source": "ESCO",
+      "standard_categories": [
+        "computer use"
+      ]
+    },
+    "Cloud Computing": {
+      "project_category": "Cloud Platforms extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration"
+      ]
+    },
+    "Identity & Access Management": {
+      "project_category": "Security extended",
+      "source": "ESCO",
+      "standard_categories": [
+        "database and network design and administration"
+      ]
+    },
+    "Change Management": {
+      "project_category": "Product & Project Management",
+      "source": "ESCO",
+      "standard_categories": [
+        "management skills",
+        "adapt to change"
+      ]
+    },
+    "UML": {
+      "project_category": "Product & Project Management",
+      "source": "ESCO",
+      "standard_categories": [
+        "computer use",
+        "software architecture models"
+      ]
+    },
+    "Vendor Management": {
+      "project_category": "Product & Project Management",
+      "source": "ESCO",
+      "standard_categories": [
+        "management and administration"
+      ]
+    },
+    "SEO": {
+      "project_category": "Marketing & Content",
+      "source": "ESCO",
+      "standard_categories": [
+        "marketing and advertising",
+        "evaluate data, information and digital content"
+      ]
+    },
+    "Social Media Marketing": {
+      "project_category": "Marketing & Content",
+      "source": "ESCO",
+      "standard_categories": [
+        "management and administration"
+      ]
+    },
+    "HR Management": {
+      "project_category": "Human Resources & Education",
+      "source": "ESCO",
+      "standard_categories": [
+        "management and administration"
+      ]
+    },
+    "IoT": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "ESCO",
+      "standard_categories": [
+        "computer use"
+      ]
+    },
+    "PLC": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "ESCO",
+      "standard_categories": [
+        "electronics and automation"
+      ]
+    },
+    "GIS": {
+      "project_category": "Engineering & Manufacturing",
+      "source": "ESCO",
+      "standard_categories": [
+        "earth sciences"
+      ]
+    }
+  },
+  "project_category_to_standard_categories": {
+    "Programming Languages": {
+      "software and applications development and analysis": 15,
+      "computer programming": 12,
+      "Development environment software": 4,
+      "web programming": 2,
+      "database and network design and administration": 2,
+      "style sheet languages": 2,
+      "statistical analysis system software": 1,
+      "query languages": 1
+    },
+    "Frontend Frameworks": {
+      "Web platform development software": 5,
+      "software and applications development and analysis": 1,
+      "Object or component oriented development software": 1
+    },
+    "Backend Frameworks": {
+      "Web platform development software": 3,
+      "Development environment software": 1,
+      "Application server software": 1,
+      "software and applications development and analysis": 1,
+      "computer programming": 1,
+      "Data base user interface and query software": 1
+    },
+    "Databases": {
+      "Data base management system software": 7,
+      "database and network design and administration": 3,
+      "database management systems": 3,
+      "Data base user interface and query software": 1
+    },
+    "Cloud Platforms": {
+      "Data base user interface and query software": 1,
+      "Development environment software": 1
+    },
+    "DevOps & Infrastructure": {
+      "Application server software": 5,
+      "software and applications development and analysis": 2,
+      "tools for software configuration management": 2,
+      "Configuration management software": 1,
+      "Operating system software": 1,
+      "File versioning software": 1,
+      "Data base user interface and query software": 1
+    },
+    "Mobile Development": {
+      "software and applications development and analysis": 2,
+      "mobile operating systems": 2
+    },
+    "Data Science & ML": {
+      "information and communication technologies not elsewhere classified": 3,
+      "Data base user interface and query software": 3,
+      "Business intelligence and data analysis software": 3,
+      "principles of artificial intelligence": 2,
+      "Analytical or scientific software": 2,
+      "Object or component oriented development software": 2,
+      "Development environment software": 1,
+      "inter-disciplinary programmes and qualifications involving information and communication technologies (icts)": 1
+    },
+    "Testing": {
+      "Program testing software": 5
+    },
+    "Messaging & Queues": {
+      "Development environment software": 1,
+      "Object or component oriented development software": 1
+    },
+    "Architecture & Methodologies": {
+      "software and applications development and analysis": 2,
+      "ICT project management methodologies": 1
+    },
+    "Security": {
+      "Transaction security and virus protection software": 1,
+      "military and defence": 1
+    },
+    "Tools": {
+      "Content workflow software": 1,
+      "Graphical user interface development software": 1,
+      "Operating system software": 1
+    },
+    "Design & UX": {
+      "computer use": 3,
+      "graphics editor software": 2,
+      "Graphics or photo imaging software": 1,
+      "Video creation and editing software": 1,
+      "Process mapping and design software": 1,
+      "database and network design and administration": 1,
+      "marketing and advertising": 1
+    },
+    "Programming Languages extended": {
+      "software and applications development and analysis": 6,
+      "computer programming": 5,
+      "Development environment software": 1
+    },
+    "Databases extended": {
+      "Data base user interface and query software": 2,
+      "Data base management system software": 2,
+      "Data mining software": 1,
+      "database and network design and administration": 1,
+      "database management systems": 1,
+      "Document management software": 1
+    },
+    "Cloud Platforms extended": {
+      "Cloud-based management software": 2,
+      "Development environment software": 1,
+      "database and network design and administration": 1
+    },
+    "DevOps & Infrastructure extended": {
+      "Application server software": 1
+    },
+    "Data Science & ML extended": {
+      "Analytical or scientific software": 3,
+      "Operating system software": 1,
+      "Development environment software": 1,
+      "statistics": 1,
+      "Data mining software": 1,
+      "Spreadsheet software": 1,
+      "Business intelligence and data analysis software": 1
+    },
+    "Testing extended": {
+      "Program testing software": 3,
+      "Analytical or scientific software": 1
+    },
+    "Architecture & Methodologies extended": {
+      "File versioning software": 1
+    },
+    "Tools extended": {
+      "Project management software": 2,
+      "Cloud-based data access and sharing software": 2,
+      "Office suite software": 2,
+      "Development environment software": 1,
+      "Customer relationship management CRM software": 1,
+      "Sales and marketing software": 1,
+      "Enterprise resource planning ERP software": 1,
+      "Data base user interface and query software": 1
+    },
+    "Design & UX extended": {
+      "Video creation and editing software": 3,
+      "Graphics or photo imaging software": 2,
+      "audio-visual techniques and media production": 2,
+      "software and applications development and analysis": 1,
+      "Desktop publishing software": 1,
+      "reprography": 1,
+      "literature and linguistics": 1,
+      "Program testing software": 1
+    },
+    "Product & Project Management": {
+      "management and administration": 4,
+      "Accounting software": 1,
+      "management skills": 1,
+      "adapt to change": 1,
+      "computer use": 1,
+      "software architecture models": 1
+    },
+    "Business, Finance & Operations": {
+      "finance, banking and insurance": 1,
+      "accounting and taxation": 1,
+      "Financial analysis software": 1,
+      "Time accounting software": 1,
+      "work skills": 1,
+      "Point of sale POS software": 1,
+      "Data base user interface and query software": 1,
+      "management and administration": 1
+    },
+    "Marketing & Content": {
+      "marketing and advertising": 3,
+      "Project management software": 1,
+      "evaluate data, information and digital content": 1,
+      "management and administration": 1
+    },
+    "Engineering & Manufacturing": {
+      "electronics and automation": 3,
+      "Computer aided design CAD software": 1,
+      "ICT infrastructure": 1,
+      "building and civil engineering": 1,
+      "electricity and energy": 1,
+      "information and communication technologies not elsewhere classified": 1,
+      "computer use": 1,
+      "earth sciences": 1
+    },
+    "Security extended": {
+      "database and network design and administration": 1
+    },
+    "Human Resources & Education": {
+      "management and administration": 1
+    }
+  },
+  "skills_without_standard_category": [
+    "GCP",
+    "HuggingFace",
+    "REST API",
+    "Redux"
+  ]
+}

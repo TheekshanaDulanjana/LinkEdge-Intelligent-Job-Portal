@@ -72,6 +72,18 @@ class ATSEngine:
         "keyword":       0.10,
     }
 
+    @staticmethod
+    def _standard_refs(skills: list) -> dict:
+        """Standard reference (source, id, version) for each skill that has one."""
+        from src.taxonomy.standard_skills import get_standard_ref
+        refs = {}
+        for s in skills:
+            ref = get_standard_ref(s)
+            if ref:
+                refs[s] = {"source": ref["source"], "id": ref["standard_id"],
+                           "label": ref["standard_label"], "version": ref["version"]}
+        return refs
+
     def calculate(
         self,
         candidate: ParsedResume,
@@ -114,6 +126,8 @@ class ATSEngine:
             keyword_score       = round(kw_score,    1),
             matched_skills      = matched,
             missing_skills      = missing,
+            standard_refs       = self._standard_refs(matched + missing),
+            taxonomy_note       = "Skills referenced to ESCO (c) European Commission and O*NET (CC BY 4.0); skills without a reference are project-custom.",
             experience_gap      = round(exp_gap, 1),
             education_match     = edu_match,
             explanation = {
@@ -131,6 +145,9 @@ class ATSEngine:
                 "keyword":       f"TF-IDF cosine similarity: {kw_score:.0f}%",
             },
         )
+
+        from src.matching.decision_audit import eligibility as _elig
+        breakdown.eligibility = _elig(breakdown.dict())
 
         return ATSResult(
             overall_score = overall,

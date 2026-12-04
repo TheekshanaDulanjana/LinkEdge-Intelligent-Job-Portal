@@ -5,6 +5,13 @@ import random
 from difflib import SequenceMatcher
 import google.generativeai as genai
 from src.models.state import InterviewState
+from src.security.untrusted import scan as _scan, wrap as _wrap, UNTRUSTED_RULE
+from src.agents.references import (
+    build_references, reference_block, verify_source, FRAMEWORK_CORE, FRAMEWORK_SITUATIONAL,
+)
+from src.agents.rubric import (
+    BLUEPRINT, COMPETENCY_LABEL, core_questions, rubric_prompt_block, score_from_rating,
+)
 
 genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
@@ -96,10 +103,15 @@ def _fallback_bank(title: str, level: str, skills: list) -> list:
     return bank
 
 
+def _item_text(item) -> str:
+    return str(item.get("question", "") if isinstance(item, dict) else item).strip()
+
+
 def question_generator_node(state: InterviewState) -> InterviewState:
     """
-    Node 1 - 7 level-aware, preference-aware, JD-aware questions that are
-    guaranteed not to repeat earlier sessions for the same seeker + job.
+    Node 1 - 7 questions grounded in published standards (O*NET tasks, ESCO skill definitions),
+    structured by a fixed blueprint (rubric.BLUEPRINT). Every question carries its competency and the
+    reference it was derived from (question_meta); slots 5-6 are fixed core behavioural questions.
     """
     print(">> [Interview Node 1] Generating questions...")
     level = state.get("candidate_level") or "junior"
@@ -111,8 +123,14 @@ def question_generator_node(state: InterviewState) -> InterviewState:
     skills = ", ".join(state.get("job_skills") or [])[:300]
     avoid = "\n".join(f"- {q}" for q in previous[:40]) or "(none - first interview)"
 
+    ref = build_references(state["job_title"], state.get("job_skills") or [])
+    allowed = set(ref["refs"]) | {FRAMEWORK_CORE, FRAMEWORK_SITUATIONAL}
+    blueprint_text = "\n".join(
+        f"Q{i}: {COMPETENCY_LABEL[BLUEPRINT[i]]}" for i in range(1, NUM_QUESTIONS + 1))
+
     prompt = f"""You are a senior interviewer at a real company hiring for the role below.
-Write exactly {NUM_QUESTIONS} realistic interview questions of the kind actually asked in industry interviews.
+Write exactly {NUM_QUESTIONS} structured interview questions. Questions must be derived from the
+REFERENCE MATERIAL (published standards), not invented.
 
 ROLE: {state["job_title"]}
 JOB DESCRIPTION: {state["job_description"][:900]}
@@ -120,36 +138,51 @@ REQUIREMENTS: {state["job_requirements"][:700]}
 RESPONSIBILITIES: {resp or "n/a"}
 KEY SKILLS: {skills or "n/a"}
 
+REFERENCE MATERIAL (cite the id in square brackets for each question):
+{reference_block(ref)}
+Framework ids you may cite for non-content questions: {FRAMEWORK_SITUATIONAL} (situational), {FRAMEWORK_CORE} (behavioural / motivation).
+
 CANDIDATE (derived from their CV and profile):
 Level: {LEVEL_GUIDE.get(level, LEVEL_GUIDE["junior"])}
-{state.get("candidate_profile", "")[:1200]}
+{UNTRUSTED_RULE}
+{_wrap("cv_profile", state.get("candidate_profile", "")[:1200])}
+
+STRUCTURE (one question per slot, in this order and competency):
+{blueprint_text}
 
 RULES
 - Calibrate difficulty strictly to the candidate level above.
-- Q1-2 technical, specific to the listed skills/requirements (name real tools/concepts, no generic wording).
-- Q3-4 practical problem-solving scenarios drawn from the responsibilities.
-- Q5-6 behavioural (STAR style). Q7 motivation/fit; if the candidate has a work-style or interest preference, tie it in naturally.
-- Where the CV shows relevant experience, one question may probe it; do not quote private details verbatim.
-- Spread scenarios around these themes for variety: {", ".join(angles)}.
+- Technical questions (Q1-2): test the knowledge or skill defined in an ESCO skill reference or O*NET task; name real tools/concepts.
+- Problem-solving questions (Q3-4): situational format ("What would you do if...") built from an O*NET task statement.
+- Behavioural questions (Q5-6): "Tell me about a time..." (STAR style). Q7: motivation and fit for this role.
+- Questions must stay specific to THIS job (its description, requirements, responsibilities and key skills) and
+  to THIS candidate. Use the reference material as the standard basis for what is asked, but word each question
+  for this job's context and tools, not generically.
+- Where the CV shows relevant experience, one of Q1-4 should probe it (do not quote private details verbatim).
+  If the candidate has a work-style or interest preference, tie it into Q7 naturally.
+- Each question cites exactly one id from the REFERENCE MATERIAL or the framework ids above; never invent an id.
+- Spread scenarios around these themes: {", ".join(angles)}.
 - Variation seed {seed}: produce a fresh set. NEVER reuse or lightly reword any of these earlier questions:
 {avoid}
 - Each question is one or two sentences, open-ended, speakable aloud.
 
-Return ONLY JSON: {{"questions": ["...", ...{NUM_QUESTIONS} items]}}"""
+Return ONLY JSON: {{"questions": [{{"question": "...", "type": "technical|situational|behavioural|motivation", "source": "id"}}, ...{NUM_QUESTIONS} items]}}"""
 
-    questions: list = []
+    items: list = []     # (text, source)
     err = None
     for attempt in range(2):
         try:
-            model = get_model(max_tokens=1800, temperature=0.9 + 0.05 * attempt)
+            model = get_model(max_tokens=2200, temperature=0.9 + 0.05 * attempt)
             data = json.loads(clean_json(model.generate_content(prompt).text))
-            cand = [str(q).strip() for q in data.get("questions", []) if str(q).strip()]
-            fresh = []
-            for q in cand:
-                if not is_repeat(q, previous + fresh):
-                    fresh.append(q)
-            questions = fresh
-            if len(questions) >= NUM_QUESTIONS:
+            fresh: list = []
+            for it in data.get("questions", []):
+                q = _item_text(it)
+                if not q or is_repeat(q, previous + [x[0] for x in fresh]):
+                    continue
+                src = verify_source(it.get("source", "") if isinstance(it, dict) else "", allowed)
+                fresh.append((q, src))
+            items = fresh
+            if len(items) >= NUM_QUESTIONS:
                 break
             prompt += f"\nIMPORTANT: your last attempt had repeats or too few questions. Return {NUM_QUESTIONS} NEW ones."
         except Exception as e:  # noqa: BLE001
@@ -157,25 +190,41 @@ Return ONLY JSON: {{"questions": ["...", ...{NUM_QUESTIONS} items]}}"""
             print(f"   Question generation error: {e}")
 
     step = "questions_generated"
-    if len(questions) < NUM_QUESTIONS:
-        # top up from a randomised fallback bank, skipping anything already used
+    if len(items) < NUM_QUESTIONS:
+        # top up from a randomised fallback bank; these are NOT standard-referenced and are marked so
         bank = _fallback_bank(state["job_title"], level, state.get("job_skills") or [])
         random.shuffle(bank)
+        used = previous + [x[0] for x in items]
         for q in bank:
-            if len(questions) >= NUM_QUESTIONS:
+            if len(items) >= NUM_QUESTIONS:
                 break
-            if not is_repeat(q, previous + questions):
-                questions.append(q)
+            if not is_repeat(q, used):
+                items.append((q, "FALLBACK:generic-bank"))
+                used.append(q)
         step = "questions_generated_fallback"
-        # last resort: allow repeats rather than fail
-        for q in bank:
-            if len(questions) >= NUM_QUESTIONS:
+        for q in bank:   # last resort: allow repeats rather than fail
+            if len(items) >= NUM_QUESTIONS:
                 break
-            if q not in questions:
-                questions.append(q)
+            if q not in [x[0] for x in items]:
+                items.append((q, "FALLBACK:generic-bank"))
 
-    print(f"   Generated {len(questions)} questions (level={level})")
-    out = {**state, "questions": questions[:NUM_QUESTIONS], "current_step": step}
+    items = items[:NUM_QUESTIONS]
+    # Structured-interview core: slots 5-6 are fixed behavioural questions, identical for every
+    # candidate of the same job/level/attempt (Campion et al., 1997: same questions for all).
+    if len(items) >= NUM_QUESTIONS:
+        attempt_no = len(previous) // NUM_QUESTIONS
+        for off, cq in enumerate(core_questions(state["job_title"], level, attempt_no, 2)):
+            items[4 + off] = (cq, FRAMEWORK_CORE)
+
+    questions = [q for q, _ in items]
+    meta = [{"order": i + 1, "competency": BLUEPRINT.get(i + 1, ""), "source": s}
+            for i, (_, s) in enumerate(items)]
+    if ref["occupation"]:
+        for m in meta:
+            m["occupation"] = f"{ref['occupation']['title']} ({ref['occupation']['code']})"
+
+    print(f"   Generated {len(questions)} questions (level={level}, sources={[m['source'] for m in meta]})")
+    out = {**state, "questions": questions, "question_meta": meta, "current_step": step}
     if err:
         out["error"] = f"Used fallback questions: {err}"
     return out
@@ -208,9 +257,12 @@ def evaluator_node(state: InterviewState) -> InterviewState:
     level = state.get("candidate_level") or "junior"
 
     qa_pairs = ""
+    sec_flags = {}  # question index -> injection categories found in the answer
     for i, (q, a) in enumerate(zip(questions, answers), 1):
         answer_text = a.strip() if a and a.strip() and a.strip() != "[No answer captured]" else "[No answer provided]"
-        qa_pairs += f"\nQ{i}: {q}\nA{i}: {answer_text}\n"
+        qa_pairs += f"\nQ{i}: {q}\nA{i}: {_wrap(f'answer_{i}', answer_text)}\n"
+        if _scan(answer_text):
+            sec_flags[i - 1] = [f["category"] for f in _scan(answer_text)]
 
     prompt = f"""You are an experienced interviewer evaluating a candidate.
 
@@ -218,11 +270,14 @@ JOB: {state["job_title"]}
 Requirements: {state["job_requirements"][:600]}
 Key skills: {", ".join(state.get("job_skills") or [])[:300]}
 Candidate level: {level}
+{UNTRUSTED_RULE}
 Candidate background:
-{state.get("candidate_profile", "")[:800]}
+{_wrap("cv_profile", state.get("candidate_profile", "")[:800])}
 
 INTERVIEW TRANSCRIPT:
 {qa_pairs}
+
+{rubric_prompt_block()}
 
 For EVERY question return an evaluation and a MODEL ANSWER: the answer a strong {level}-level
 candidate would give in a real interview (first person, 70-120 words, concrete, STAR structure for
@@ -231,7 +286,7 @@ Return ONLY valid JSON, no markdown:
 
 {{
   "evaluations": [
-    {{"question": "exact question", "answer": "exact answer", "score": 75.0,
+    {{"question": "exact question", "answer": "exact answer", "competency": "technical_knowledge", "rating": 4, "score": 75.0,
       "feedback": "specific constructive feedback referencing what was said or missing",
       "model_answer": "the best answer"}}
   ],
@@ -255,11 +310,24 @@ No answer = max 10. Be calibrated to the {level} level. Exactly {len(questions)}
                 sc = max(0.0, min(100.0, float(ev.get("score", 0))))
             except (TypeError, ValueError):
                 sc = 0.0
+            # score is derived from the BARS rating (anchored), not free-form
+            sc = score_from_rating(ev.get("rating"), sc)
             if not a or not a.strip() or a.strip() == "[No answer captured]":
                 sc = min(sc, 10.0)
+            comp = COMPETENCY_LABEL.get(BLUEPRINT.get(i + 1, ""), "")
+            try:
+                r_int = int(round(float(ev.get("rating"))))
+            except (TypeError, ValueError):
+                r_int = None
+            if r_int is not None and 1 <= r_int <= 5:
+                tag = f"[{comp} | BARS {r_int}/5] " if comp else f"[BARS {r_int}/5] "
+            else:
+                tag = f"[{comp}] " if comp else ""
+            flag = sec_flags.get(i)
+            note = (" [Integrity flag: the answer contains text that tries to instruct the scorer (" + ", ".join(flag) + "); a person should review this score.]") if flag else ""
             norm.append({
                 "question": q, "answer": a, "score": sc,
-                "feedback": str(ev.get("feedback", "")).strip() or "No feedback generated.",
+                "feedback": tag + (str(ev.get("feedback", "")).strip() or "No feedback generated.") + note,
                 "model_answer": str(ev.get("model_answer", "")).strip(),
             })
         total = round(sum(e["score"] for e in norm) / len(norm), 1) if norm else 0.0

@@ -152,11 +152,15 @@ def start_interview(
     db.flush()  # Get the session ID before adding questions
 
     # Save each question as a row
+    meta = final_state.get("question_meta") or []
     for i, q_text in enumerate(questions):
+        m = meta[i] if i < len(meta) else {}
         question = InterviewQuestion(
             session_id=session.id,
             order_num=i + 1,
             question_text=q_text,
+            competency=m.get("competency", ""),
+            source_ref=m.get("source", ""),
         )
         db.add(question)
 
@@ -169,6 +173,7 @@ def start_interview(
         session_id=session.id,
         questions=questions,
         level=ctx["level"],
+        references=meta,
         message=f"Interview started. Answer all {len(questions)} questions.",
     )
 
@@ -288,8 +293,10 @@ def submit_answers(
                 score=ev.get("score", 0.0),
                 feedback=ev.get("feedback", ""),
                 model_answer=ev.get("model_answer", ""),
+                competency=(questions_db[i].competency or "") if i < len(questions_db) else "",
+                source_ref=(questions_db[i].source_ref or "") if i < len(questions_db) else "",
             )
-            for ev in evaluations
+            for i, ev in enumerate(evaluations)
         ],
     )
 
@@ -337,6 +344,8 @@ def get_session_results(
                 score=q.score or 0.0,
                 feedback=q.feedback or "",
                 model_answer=q.model_answer or "",
+                competency=q.competency or "",
+                source_ref=q.source_ref or "",
             )
             for q in questions
         ],

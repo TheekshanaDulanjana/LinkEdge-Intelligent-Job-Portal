@@ -25,6 +25,7 @@ class InterviewState(TypedDict):
 
     # Agent outputs
     questions: List[str]            # Generated interview questions
+    question_meta: List[dict]       # Per question: competency + standard reference (source id)
     evaluations: List[QuestionResult]
     total_score: float
     overall_feedback: str

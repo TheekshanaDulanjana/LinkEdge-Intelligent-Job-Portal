@@ -76,6 +76,7 @@ export function paging(q: any, defLimit = 20, maxLimit = 100) {
 export const applySchema = z.object({
   jobId: uuid,
   coverLetter: optionalText(3000, 'Cover letter'),
+  aiNoticeAccepted: z.union([z.boolean(), z.enum(['true', 'false']).transform(v => v === 'true')]).optional(),
 });
 
 export const scheduleInterviewSchema = z.object({

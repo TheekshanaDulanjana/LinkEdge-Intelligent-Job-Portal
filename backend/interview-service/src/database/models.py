@@ -37,5 +37,8 @@ class InterviewQuestion(Base):
     score = Column(Float, nullable=True)
     feedback = Column(Text, nullable=True)
     model_answer = Column(Text, nullable=True)
+    # Structured-interview metadata: competency measured + standard reference the question derives from
+    competency = Column(String, nullable=True)
+    source_ref = Column(String, nullable=True)
 
     session = relationship("InterviewSession", back_populates="questions")

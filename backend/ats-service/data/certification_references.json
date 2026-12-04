@@ -1,0 +1,257 @@
+{
+  "note": "Issuer-level references (official certification pages). Not per-certificate permalinks.",
+  "total": 61,
+  "referenced": 61,
+  "unreferenced": [],
+  "certifications": {
+    "AWS Advanced Networking Specialty": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "AWS Certified Data Analytics": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "AWS Certified DevOps Engineer": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "AWS Certified Developer": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "AWS Certified Machine Learning Specialty": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "AWS Certified Security Specialty": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "AWS Certified Solutions Architect": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "AWS Certified SysOps Administrator": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "AWS Cloud Practitioner": {
+      "issuer": "Amazon Web Services",
+      "url": "https://aws.amazon.com/certification/"
+    },
+    "Azure Administrator (AZ-104)": {
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/"
+    },
+    "Azure DevOps Engineer (AZ-400)": {
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/"
+    },
+    "Azure Developer (AZ-204)": {
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/"
+    },
+    "Azure Fundamentals (AZ-900)": {
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/"
+    },
+    "Azure Solutions Architect (AZ-305)": {
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/"
+    },
+    "CEH – Certified Ethical Hacker": {
+      "issuer": "EC-Council",
+      "url": "https://www.eccouncil.org/train-certify/"
+    },
+    "CISM": {
+      "issuer": "ISACA",
+      "url": "https://www.isaca.org/credentialing"
+    },
+    "CISSP": {
+      "issuer": "ISC2",
+      "url": "https://www.isc2.org/certifications"
+    },
+    "CKA – Certified Kubernetes Administrator": {
+      "issuer": "CNCF / Linux Foundation",
+      "url": "https://training.linuxfoundation.org/certification/"
+    },
+    "CKAD – Certified Kubernetes Application Developer": {
+      "issuer": "CNCF / Linux Foundation",
+      "url": "https://training.linuxfoundation.org/certification/"
+    },
+    "CKS – Certified Kubernetes Security Specialist": {
+      "issuer": "CNCF / Linux Foundation",
+      "url": "https://training.linuxfoundation.org/certification/"
+    },
+    "Certified Scrum Product Owner (CSPO)": {
+      "issuer": "Scrum Alliance",
+      "url": "https://www.scrumalliance.org/get-certified"
+    },
+    "Certified ScrumMaster (CSM)": {
+      "issuer": "Scrum Alliance",
+      "url": "https://www.scrumalliance.org/get-certified"
+    },
+    "Cisco CCIE": {
+      "issuer": "Cisco",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/index.html"
+    },
+    "Cisco CCNA": {
+      "issuer": "Cisco",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/index.html"
+    },
+    "Cisco CCNP": {
+      "issuer": "Cisco",
+      "url": "https://www.cisco.com/site/us/en/learn/training-certifications/index.html"
+    },
+    "CompTIA A+": {
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/certifications"
+    },
+    "CompTIA CASP+": {
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/certifications"
+    },
+    "CompTIA Cloud+": {
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/certifications"
+    },
+    "CompTIA CySA+": {
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/certifications"
+    },
+    "CompTIA Linux+": {
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/certifications"
+    },
+    "CompTIA Network+": {
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/certifications"
+    },
+    "CompTIA PenTest+": {
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/certifications"
+    },
+    "CompTIA Security+": {
+      "issuer": "CompTIA",
+      "url": "https://www.comptia.org/certifications"
+    },
+    "Databricks Certified": {
+      "issuer": "Databricks",
+      "url": "https://www.databricks.com/learn/certification"
+    },
+    "Google Analytics Certification": {
+      "issuer": "Google",
+      "url": "https://skillshop.withgoogle.com/"
+    },
+    "Google Associate Cloud Engineer": {
+      "issuer": "Google",
+      "url": "https://cloud.google.com/learn/certification"
+    },
+    "Google Cloud Certified": {
+      "issuer": "Google",
+      "url": "https://cloud.google.com/learn/certification"
+    },
+    "Google Professional Cloud Architect": {
+      "issuer": "Google",
+      "url": "https://cloud.google.com/learn/certification"
+    },
+    "Google Professional Cloud Developer": {
+      "issuer": "Google",
+      "url": "https://cloud.google.com/learn/certification"
+    },
+    "Google Professional Data Engineer": {
+      "issuer": "Google",
+      "url": "https://cloud.google.com/learn/certification"
+    },
+    "HashiCorp Certified: Terraform Associate": {
+      "issuer": "HashiCorp",
+      "url": "https://www.hashicorp.com/certification"
+    },
+    "ITIL Certification": {
+      "issuer": "PeopleCert (AXELOS)",
+      "url": "https://www.peoplecert.org/"
+    },
+    "LPIC Linux Professional": {
+      "issuer": "Linux Professional Institute",
+      "url": "https://www.lpi.org/our-certifications/"
+    },
+    "Lean Six Sigma": {
+      "issuer": "ASQ (American Society for Quality)",
+      "url": "https://asq.org/cert",
+      "note": "Six Sigma bodies vary (ASQ, IASSC); generic reference"
+    },
+    "MCSA": {
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/",
+      "note": "Retired by Microsoft (2021); keep for legacy CVs"
+    },
+    "MCSE": {
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/",
+      "note": "Retired by Microsoft (2021); keep for legacy CVs"
+    },
+    "Microsoft Certified": {
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/browse/"
+    },
+    "OSCP": {
+      "issuer": "OffSec",
+      "url": "https://www.offsec.com/courses-and-certifications/"
+    },
+    "Oracle Certified Associate": {
+      "issuer": "Oracle",
+      "url": "https://education.oracle.com/certification"
+    },
+    "Oracle Certified Professional": {
+      "issuer": "Oracle",
+      "url": "https://education.oracle.com/certification"
+    },
+    "PMI-ACP Agile Certified Practitioner": {
+      "issuer": "Project Management Institute",
+      "url": "https://www.pmi.org/certifications"
+    },
+    "PMP – Project Management Professional": {
+      "issuer": "Project Management Institute",
+      "url": "https://www.pmi.org/certifications"
+    },
+    "PRINCE2": {
+      "issuer": "PeopleCert (AXELOS)",
+      "url": "https://www.peoplecert.org/"
+    },
+    "RHCE – Red Hat Certified Engineer": {
+      "issuer": "Red Hat",
+      "url": "https://www.redhat.com/en/services/certification"
+    },
+    "RHCSA – Red Hat Certified System Administrator": {
+      "issuer": "Red Hat",
+      "url": "https://www.redhat.com/en/services/certification"
+    },
+    "SAFe Agilist": {
+      "issuer": "Scaled Agile, Inc.",
+      "url": "https://scaledagile.com/get-safe-certified/"
+    },
+    "Salesforce Certified": {
+      "issuer": "Salesforce",
+      "url": "https://trailhead.salesforce.com/credentials"
+    },
+    "Salesforce Certified Administrator": {
+      "issuer": "Salesforce",
+      "url": "https://trailhead.salesforce.com/credentials"
+    },
+    "Salesforce Certified Developer": {
+      "issuer": "Salesforce",
+      "url": "https://trailhead.salesforce.com/credentials"
+    },
+    "Six Sigma": {
+      "issuer": "ASQ (American Society for Quality)",
+      "url": "https://asq.org/cert",
+      "note": "Six Sigma bodies vary (ASQ, IASSC); generic reference"
+    },
+    "TensorFlow Developer Certificate": {
+      "issuer": "Google / TensorFlow",
+      "url": "https://www.tensorflow.org/certificate",
+      "note": "Verify the programme is still offered before relying on it"
+    }
+  }
+}

@@ -13,14 +13,11 @@ import { APPLICATION_LIST_SELECT } from '../lib/select';
 
 const prisma = new PrismaClient();
 
+// Only reasons that can be verified against the candidate's ATS data (see ats-service decision_audit.py).
 const REJECTION_REASONS = [
   'Insufficient experience',
   'Missing required technical skills',
   'Qualification mismatch',
-  'Overqualified for the role',
-  'Cultural fit concerns',
-  'Position filled internally',
-  'Budget constraints',
 ];
 
 /** Readable text of the submitted CV: ATS parser first (PDF/DOCX), pdf-parse as a fallback. */
@@ -57,7 +54,7 @@ export const applicationController = {
       }
 
       // Body is validated by the route (applySchema); jobId is a uuid here.
-      const { jobId, coverLetter } = req.body;
+      const { jobId, coverLetter, aiNoticeAccepted } = req.body;
 
       // Check the real content, not just the file extension.
       const head = Buffer.alloc(8);
@@ -94,7 +91,8 @@ export const applicationController = {
           coverLetter: coverLetter ?? null,
           status: 'PENDING',
           cvTextSnapshot,
-        },
+          aiNoticeAcceptedAt: aiNoticeAccepted ? new Date() : null,
+        } as any,
         select: { id: true, jobId: true, status: true, cvUrl: true, createdAt: true },
       });
 
@@ -136,7 +134,11 @@ export const applicationController = {
         return;
       }
       const status = parsed.data.status;
-      const patch = status === 'REJECTED' ? {} : overridePatch(application);
+      if (status === 'REJECTED') {
+        res.status(400).json({ success: false, message: 'Use the reject action with a data-supported reason.' });
+        return;
+      }
+      const patch = overridePatch(application);
       const updated = await prisma.application.update({ where: { id: application.id }, data: { status, ...patch } });
       res.json({ success: true, message: 'Status updated successfully', data: updated });
     } catch (error) {

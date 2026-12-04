@@ -156,6 +156,7 @@ export default function ApplicationModal({
     formData.append('jobId', job.id);
     formData.append('cv', finalCvFile);
     if (coverLetter.trim()) formData.append('coverLetter', coverLetter.trim());
+        formData.append('aiNoticeAccepted', 'true');
 
     await onSubmit(formData);
   };
@@ -390,6 +391,11 @@ export default function ApplicationModal({
                 )}
               </div>
             </div>
+
+            <p className="text-[11px] leading-relaxed text-slate-500">
+              By applying you agree that an automated tool compares your CV with this job&apos;s requirements to help the employer.
+              It never rejects you on its own: a person makes every decision, and you can ask for a human review at any time.
+            </p>
 
             <motion.div whileHover={{ scale: 1.01 }} whileTap={{ scale: 0.99 }}>
               <Button
