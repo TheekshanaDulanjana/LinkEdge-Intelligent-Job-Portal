@@ -1,0 +1,4023 @@
+{
+ "attribution": [
+  "This service uses the ESCO classification of the European Commission.",
+  "Contains O*NET data from the O*NET Database 31.0 by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license."
+ ],
+ "occupations": [
+  {
+   "code": "11-2021.00",
+   "title": "Marketing Managers",
+   "description": "Plan, direct, or coordinate marketing policies and programs, such as determining the demand for products and services offered by a firm and its competitors, and identify potential customers. Develop pricing strategies with the goal of maximizing the firm's profits or share of the market while ensuring the firm's customers are satisfied. Oversee product development or monitor trends that indicate the need for new products and services.",
+   "alt_titles": [
+    "BD Director (Business Development Director)",
+    "BD Manager (Business Development Manager)",
+    "Brand Manager",
+    "Business Developer",
+    "Category Manager",
+    "Channel Manager",
+    "Commercial Director",
+    "Digital Marketing Manager",
+    "Digital Product Manager",
+    "Internet Marketing Manager",
+    "Market Analysis Director",
+    "Market Development Executive",
+    "Market Development Manager",
+    "Market Research Manager",
+    "Marketing Administrator (Marketing Admin)",
+    "Marketing Communications Manager",
+    "Marketing Coordinator",
+    "Marketing Director",
+    "Marketing Executive",
+    "Marketing Officer",
+    "Marketing Operations Director (Marketing Ops Director)",
+    "Marketing Product Manager",
+    "Marketing Sales Supervisor",
+    "Media Marketing Director",
+    "Membership Director",
+    "Product Development Manager",
+    "Product Line Manager (PLM)",
+    "Product Management Director",
+    "Product Manager",
+    "Product Marketing Manager",
+    "Sales Marketing Director",
+    "Sustainable Products Marketing Manager"
+   ],
+   "tasks": [
+    {
+     "id": "20709",
+     "text": "Formulate, direct, or coordinate marketing activities or policies to promote products or services, working with advertising or promotion managers."
+    },
+    {
+     "id": "958",
+     "text": "Use sales forecasting or strategic planning to ensure the sale and profitability of products, lines, or services, analyzing business developments and monitoring market trends."
+    },
+    {
+     "id": "951",
+     "text": "Identify, develop, or evaluate marketing strategy, based on knowledge of establishment objectives, market characteristics, and cost and markup factors."
+    },
+    {
+     "id": "954",
+     "text": "Direct the hiring, training, or performance evaluations of marketing or sales staff and oversee their daily activities."
+    },
+    {
+     "id": "952",
+     "text": "Evaluate the financial aspects of product development, such as budgets, expenditures, research and development appropriations, or return-on-investment and profit-loss projections."
+    },
+    {
+     "id": "950",
+     "text": "Develop pricing strategies, balancing firm objectives and customer satisfaction."
+    },
+    {
+     "id": "963",
+     "text": "Initiate market research studies, or analyze their findings."
+    },
+    {
+     "id": "957",
+     "text": "Compile lists describing product or service offerings."
+    },
+    {
+     "id": "956",
+     "text": "Consult with product development personnel on product specifications, such as design, color, or packaging."
+    },
+    {
+     "id": "19505",
+     "text": "Recommend modifications to products, packaging, production processes, or other characteristics to improve the environmental soundness or sustainability of products."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "11-3021.00",
+   "title": "Computer and Information Systems Managers",
+   "description": "Plan, direct, or coordinate activities in such fields as electronic data processing, information systems, systems analysis, and computer programming.",
+   "alt_titles": [
+    "Application Development Director",
+    "Chief Information Security Officer (CISO)",
+    "Computer and Information Systems Manager",
+    "Computer Operations Manager",
+    "Computer Programming Manager",
+    "Computer Security Manager",
+    "Computer Systems Information Director",
+    "Computing Services Director",
+    "Consulting Technical Director",
+    "Cyber Workforce Manager",
+    "Cybersecurity All-Source Collection Manager",
+    "Cybersecurity All-Source Collection Requirements Manager",
+    "Data Center Manager",
+    "Data Operations Director",
+    "Data Processing Manager",
+    "Data Systems Manager",
+    "Development Manager",
+    "Digital Transformation Director",
+    "Enterprise Architecture Director",
+    "Enterprise Architecture Manager",
+    "Information Security Manager",
+    "Information Services Manager",
+    "Information Support Project Manager",
+    "Information Systems Administrator",
+    "Information Systems Director (IS Director)",
+    "Information Systems Manager (IS Manager)",
+    "Information Systems Operator",
+    "Information Systems Supervisor (IS Supervisor)",
+    "Information Technology Account Manager (IT Account Manager)",
+    "Information Technology Administrator (IT Administrator)",
+    "Information Technology Coordinator (IT Coordinator)",
+    "Information Technology Director (IT Director)",
+    "Information Technology Manager (IT Manager)",
+    "Information Technology Systems Director (ITS Director)",
+    "Interactive Media Project Manager",
+    "Internet and E-Business Project Manager",
+    "Internet Technology Manager",
+    "IT Infrastructure Director (Information Technology Infrastructure Director)",
+    "IT Portfolio Manager (Information Technology Portfolio Manager)",
+    "Knowledge Manager"
+   ],
+   "tasks": [
+    {
+     "id": "968",
+     "text": "Direct daily operations of department, analyzing workflow, establishing priorities, developing standards and setting deadlines."
+    },
+    {
+     "id": "975",
+     "text": "Meet with department heads, managers, supervisors, vendors, and others, to solicit cooperation and resolve problems."
+    },
+    {
+     "id": "969",
+     "text": "Assign and review the work of systems analysts, programmers, and other computer-related workers."
+    },
+    {
+     "id": "15198",
+     "text": "Provide users with technical support for computer problems."
+    },
+    {
+     "id": "971",
+     "text": "Develop computer information resources, providing for data security and control, strategic computing, and disaster recovery."
+    },
+    {
+     "id": "977",
+     "text": "Recruit, hire, train and supervise staff, or participate in staffing decisions."
+    },
+    {
+     "id": "970",
+     "text": "Stay abreast of advances in technology."
+    },
+    {
+     "id": "967",
+     "text": "Consult with users, management, vendors, and technicians to assess computing needs and system requirements."
+    },
+    {
+     "id": "976",
+     "text": "Develop and interpret organizational goals, policies, and procedures."
+    },
+    {
+     "id": "973",
+     "text": "Evaluate the organization's technology use and needs and recommend improvements, such as hardware and software upgrades."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "13-1111.00",
+   "title": "Management Analysts",
+   "description": "Conduct organizational studies and evaluations, design systems and procedures, conduct work simplification and measurement studies, and prepare operations and procedures manuals to assist management in operating more efficiently and effectively. Includes program analysts and management consultants.",
+   "alt_titles": [
+    "Administrative Analyst",
+    "Administrative Support Coordinator",
+    "Business Analyst",
+    "Business Consultant",
+    "Business Development Analyst",
+    "Business Management Analyst",
+    "Business Management Consultant",
+    "Business Operations Analyst",
+    "Business Process Analyst",
+    "Business Process Consultant",
+    "Business Systems Analyst",
+    "Clerical Methods Analyst",
+    "Commercial Specialist",
+    "Dealer Analyst",
+    "Employment Programs Analyst",
+    "Forms Analyst",
+    "Health Information Management Business Analyst (HIM Business Analyst)",
+    "Health Information Management Data Analyst (HIM Data Analyst)",
+    "Health Program Analyst",
+    "Health Program Specialist",
+    "Health Systems Analyst",
+    "Healthcare Consultant",
+    "Human Resource Analyst (HR Analyst)",
+    "Implementation Consultant",
+    "Industrial Analyst",
+    "Management Analyst",
+    "Management and Program Analyst",
+    "Management Consultant",
+    "Management Scientist",
+    "Management Systems Auditor",
+    "Operations Analyst",
+    "Organizational Development Consultant",
+    "Performance Consultant",
+    "Performance Management Analyst",
+    "Program Analyst",
+    "Program Development Specialist",
+    "Program Evaluator",
+    "Program Management Analyst",
+    "Project Management Analyst",
+    "Records Management Analyst"
+   ],
+   "tasks": [
+    {
+     "id": "7276",
+     "text": "Gather and organize information on problems or procedures."
+    },
+    {
+     "id": "7278",
+     "text": "Confer with personnel concerned to ensure successful functioning of newly implemented systems or procedures."
+    },
+    {
+     "id": "7282",
+     "text": "Document findings of study and prepare recommendations for implementation of new systems, procedures, or organizational changes."
+    },
+    {
+     "id": "7285",
+     "text": "Plan study of work problems and procedures, such as organizational change, communications, information flow, integrated production methods, inventory control, or cost analysis."
+    },
+    {
+     "id": "7281",
+     "text": "Interview personnel and conduct on-site observation to ascertain unit functions, work performed, and methods, equipment, and personnel used."
+    },
+    {
+     "id": "7280",
+     "text": "Review forms and reports and confer with management and users about format, distribution, and purpose, identifying problems and improvements."
+    },
+    {
+     "id": "7284",
+     "text": "Design, evaluate, recommend, and approve changes of forms and reports."
+    },
+    {
+     "id": "7277",
+     "text": "Analyze data gathered and develop solutions or alternative methods of proceeding."
+    },
+    {
+     "id": "7283",
+     "text": "Prepare manuals and train workers in use of new forms, reports, procedures or equipment, according to organizational policy."
+    },
+    {
+     "id": "7279",
+     "text": "Develop and implement records management program for filing, protection, and retrieval of records, and assure compliance with program."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "13-1161.00",
+   "title": "Market Research Analysts and Marketing Specialists",
+   "description": "Research conditions in local, regional, national, or online markets. Gather information to determine potential sales of a product or service, or plan a marketing or advertising campaign. May gather information on competitors, prices, sales, and methods of marketing and distribution. May employ search marketing tactics, analyze web metrics, and develop recommendations to increase search engine ranking and visibility to target markets.",
+   "alt_titles": [
+    "Ad Analyst (Advertising Analyst)",
+    "Business Development Analyst",
+    "Business Development Associate",
+    "Business Development Representative",
+    "Business Development Specialist",
+    "Communications Consultant",
+    "Communications Specialist",
+    "Content Strategist",
+    "Digital Marketing Specialist",
+    "Email Marketing Specialist",
+    "Event Marketer",
+    "Government Business Development Specialist",
+    "Market Analyst",
+    "Market Research Analyst",
+    "Market Research Consultant",
+    "Market Research Specialist",
+    "Market Research Worker",
+    "Market Researcher",
+    "Marketing Analyst",
+    "Marketing Assistant",
+    "Marketing Associate",
+    "Marketing Consultant",
+    "Marketing Coordinator",
+    "Marketing Forecaster",
+    "Marketing Representative",
+    "Marketing Research Analyst",
+    "Marketing Research Coordinator",
+    "Marketing Researcher",
+    "Marketing Specialist",
+    "Marketing Support Specialist",
+    "Search Marketing Strategist",
+    "Social Media Specialist",
+    "Technical Marketing Consultant",
+    "Technical Marketing Specialist"
+   ],
+   "tasks": [
+    {
+     "id": "5434",
+     "text": "Prepare reports of findings, illustrating data graphically and translating complex findings into written text."
+    },
+    {
+     "id": "5437",
+     "text": "Seek and provide information to help companies determine their position in the marketplace."
+    },
+    {
+     "id": "5439",
+     "text": "Conduct research on consumer opinions and marketing strategies, collaborating with marketing professionals, statisticians, pollsters, and other professionals."
+    },
+    {
+     "id": "5433",
+     "text": "Collect and analyze data on customer demographics, preferences, needs, and buying habits to identify potential markets and factors affecting product demand."
+    },
+    {
+     "id": "5443",
+     "text": "Devise and evaluate methods and procedures for collecting data, such as surveys, opinion polls, or questionnaires, or arrange to obtain existing data."
+    },
+    {
+     "id": "5441",
+     "text": "Gather data on competitors and analyze their prices, sales, and method of marketing and distribution."
+    },
+    {
+     "id": "5435",
+     "text": "Measure and assess customer and employee satisfaction."
+    },
+    {
+     "id": "5442",
+     "text": "Monitor industry statistics and follow trends in trade literature."
+    },
+    {
+     "id": "5445",
+     "text": "Direct trained survey interviewers."
+    },
+    {
+     "id": "5438",
+     "text": "Measure the effectiveness of marketing, advertising, and communications programs and strategies."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "13-1161.01",
+   "title": "Search Marketing Strategists",
+   "description": "Employ search marketing tactics to increase visibility and engagement with content, products, or services in Internet-enabled devices or interfaces. Examine search query behaviors on general or specialty search engines or other Internet-based content. Analyze research, data, or technology to understand user intent and measure outcomes for ongoing optimization.",
+   "alt_titles": [
+    "Customer Experience Strategist",
+    "Digital Marketer",
+    "Digital Marketing Strategist",
+    "Digital Media Planner",
+    "Digital Strategist",
+    "E-commerce Strategist",
+    "Electronic Commerce Specialist (E-Commerce Specialist)",
+    "Experience Planning Strategist",
+    "Experience Strategist",
+    "HTML Developer (HyperText Markup Language Developer)",
+    "Interactive Marketing Strategist",
+    "Interactive Media Marketing Specialist",
+    "Interactive Media Marketing Strategist",
+    "Internet Analyst",
+    "Internet E-Commerce Specialist (Internet Electronic Commerce Specialist)",
+    "Internet Marketing Specialist",
+    "Internet Marketing Strategist",
+    "Internet Media Planner",
+    "Marketing Communications Specialist",
+    "Marketing Consultant",
+    "Marketing Specialist",
+    "New Media Strategist",
+    "Online Marketing Consultant",
+    "Online Marketing Strategist",
+    "Online User Experience Strategist",
+    "Paid Media Specialist",
+    "Paid Search Consultant",
+    "Paid Search Manager",
+    "Paid Search Marketing Strategist",
+    "Paid Search Specialist",
+    "Paid Search Strategist",
+    "PPC Specialist (Pay Per Click Specialist)",
+    "PPC Specialist (Pay-Per-Click Specialist)",
+    "PPC Strategist (Pay-Per-Click Strategist)",
+    "Search Advertising Strategist",
+    "Search Associate",
+    "Search Consultant",
+    "Search Engine Evaluator",
+    "Search Engine Marketing Analyst",
+    "Search Engine Marketing Specialist (SEM Specialist)"
+   ],
+   "tasks": [
+    {
+     "id": "20328",
+     "text": "Manage tracking and reporting of search-related activities and provide analyses to marketing executives."
+    },
+    {
+     "id": "20329",
+     "text": "Optimize digital assets, such as text, graphics, or multimedia assets, for search engine optimization (SEO) or for display and usability on internet-connected devices."
+    },
+    {
+     "id": "16192",
+     "text": "Collect and analyze Web metrics, such as visits, time on site, page views per visit, transaction volume and revenue, traffic mix, click-through rates, conversion rates, cost per acquisition, or cost per click."
+    },
+    {
+     "id": "16182",
+     "text": "Participate in the development or implementation of online marketing strategy."
+    },
+    {
+     "id": "16190",
+     "text": "Optimize Web site exposure by analyzing search engine patterns to direct online placement of keywords or other content."
+    },
+    {
+     "id": "20320",
+     "text": "Coordinate with developers to optimize Web site architecture, server configuration, or page construction for search engine consumption and optimal visibility."
+    },
+    {
+     "id": "20318",
+     "text": "Assist in setting up or optimizing analytics tools for tracking visitors' behaviors."
+    },
+    {
+     "id": "20326",
+     "text": "Identify appropriate Key Performance Indicators (KPIs) and report key metrics from digital campaigns."
+    },
+    {
+     "id": "20321",
+     "text": "Create content strategies for digital media."
+    },
+    {
+     "id": "20319",
+     "text": "Combine secondary data sources with keyword research to more accurately profile and satisfy user intent."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1211.00",
+   "title": "Computer Systems Analysts",
+   "description": "Analyze science, engineering, business, and other data processing problems to develop and implement solutions to complex applications problems, system administration issues, or network concerns. Perform systems management and integration functions, improve existing computer systems, and review computer system capabilities, workflow, and schedule limitations. May analyze or recommend commercially available software.",
+   "alt_titles": [
+    "Applications Analyst",
+    "Applications Systems Analyst",
+    "Automatic Data Processing Planner (ADP Planner)",
+    "Business Systems Analyst",
+    "Computer Analyst",
+    "Computer Architect",
+    "Computer Consultant",
+    "Computer Equipment Analyst",
+    "Computer Methods Analyst",
+    "Computer Systems Analyst",
+    "Computer Systems Consultant",
+    "Computer Systems Design Analyst",
+    "Computer Systems Designer",
+    "Computer Systems Specialist",
+    "Configuration Analyst",
+    "Configuration Manager",
+    "Cross Enterprise Integrator",
+    "Cyber Defense Infrastructure Support Specialist",
+    "Data Processing Consultant",
+    "Data Processing Systems Analyst",
+    "Data Processing Systems Consultant",
+    "Data Processing Systems Project Planner",
+    "Database Analyst",
+    "Database Design Analyst",
+    "Digital Computer Systems Analyst",
+    "EDI Analyst (Electronic Data Exchange Analyst)",
+    "Electronic Transactions Implementer",
+    "Engineering Systems Analyst",
+    "ERP Consultant (Enterprise Resource Planning Consultant)",
+    "ERP Specialist (Enterprise Resource Planning Specialist)",
+    "Functional Analyst",
+    "Health Systems Analyst",
+    "Implementation Consultant",
+    "Information Scientist",
+    "Information Systems Analyst (ISA)",
+    "Information Systems Auditor (IS Auditor)",
+    "Information Systems Consultant (IS Consultant)",
+    "Information Systems Planner (IS Planner)",
+    "Information Systems Specialist (IS Specialist)",
+    "Internet Analyst"
+   ],
+   "tasks": [
+    {
+     "id": "20950",
+     "text": "Troubleshoot program and system malfunctions to restore normal functioning."
+    },
+    {
+     "id": "3464",
+     "text": "Provide staff and users with assistance solving computer-related problems, such as malfunctions and program problems."
+    },
+    {
+     "id": "3465",
+     "text": "Test, maintain, and monitor computer programs and systems, including coordinating the installation of computer programs and systems."
+    },
+    {
+     "id": "3482",
+     "text": "Use the computer in the analysis and solution of business problems, such as development of integrated production and inventory control and cost analysis systems."
+    },
+    {
+     "id": "3468",
+     "text": "Coordinate and link the computer systems within an organization to increase compatibility so that information can be shared."
+    },
+    {
+     "id": "3474",
+     "text": "Analyze information processing or computation needs and plan and design computer systems, using techniques such as structured analysis, data modeling, and information engineering."
+    },
+    {
+     "id": "3469",
+     "text": "Consult with management to ensure agreement on system principles."
+    },
+    {
+     "id": "3484",
+     "text": "Specify inputs accessed by the system and plan the distribution and use of the results."
+    },
+    {
+     "id": "3470",
+     "text": "Expand or modify system to serve new purposes or improve work flow."
+    },
+    {
+     "id": "3473",
+     "text": "Train staff and users to work with computer systems and programs."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1211.01",
+   "title": "Health Informatics Specialists",
+   "description": "Apply knowledge of nursing and informatics to assist in the design, development, and ongoing modification of computerized health care systems. May educate staff and assist in problem solving to promote the implementation of the health care system.",
+   "alt_titles": [
+    "Clinical Electronic Health Record Nurse (Clinical EHR Nurse)",
+    "Clinical Informaticist",
+    "Clinical Informatics Analyst",
+    "Clinical Informatics Nurse",
+    "Clinical Informatics Specialist",
+    "Clinical Quality Auditor",
+    "Clinical Specialist",
+    "Clinical Systems Educator",
+    "Coding Auditor",
+    "Health Informaticist",
+    "Health Informatics Advisor",
+    "Health Informatics Analyst",
+    "Health Informatics Coordinator",
+    "Health Informatics Instructor",
+    "Health Informatics Solutions Coordinator",
+    "Health Informatics Specialist",
+    "Health Information Management Manager",
+    "Health IT Specialist (Health Information Technology Specialist)",
+    "Healthcare Analyst",
+    "Healthcare Analytics Consultant",
+    "Healthcare Data Analyst",
+    "Informaticist",
+    "Informatics Application Analyst",
+    "Informatics Nurse",
+    "Informatics Nurse Specialist",
+    "Informatics Pharmacist",
+    "Informatics Resource Nurse",
+    "Inpatient Coding Auditor",
+    "Nurse Informaticist",
+    "Nurse Informatics Educator",
+    "Nurse Informatics Specialist",
+    "Nurse Reviewer",
+    "Nursing Informatics Analyst",
+    "Nursing Informatics Clinical Analyst",
+    "Nursing Informatics Officer",
+    "Nursing Informatics Specialist",
+    "Performance Quality Auditor",
+    "Physician Reviewer",
+    "Public Health Informatician",
+    "QC Nurse (Quality Control Nurse)"
+   ],
+   "tasks": [
+    {
+     "id": "18090",
+     "text": "Translate nursing practice information between nurses and systems engineers, analysts, or designers, using object-oriented models or other techniques."
+    },
+    {
+     "id": "18092",
+     "text": "Use informatics science to design or implement health information technology applications for resolution of clinical or health care administrative problems."
+    },
+    {
+     "id": "18097",
+     "text": "Develop or implement policies or practices to ensure the privacy, confidentiality, or security of patient information."
+    },
+    {
+     "id": "18094",
+     "text": "Analyze and interpret patient, nursing, or information systems data to improve nursing services."
+    },
+    {
+     "id": "18101",
+     "text": "Identify, collect, record, or analyze data relevant to the nursing care of patients."
+    },
+    {
+     "id": "18096",
+     "text": "Apply knowledge of computer science, information science, nursing, and informatics theory to nursing practice, education, administration, or research, in collaboration with other health informatics specialists."
+    },
+    {
+     "id": "18093",
+     "text": "Develop, implement, or evaluate health information technology applications, tools, processes, or structures to assist nurses with data management."
+    },
+    {
+     "id": "18088",
+     "text": "Design, develop, select, test, implement, and evaluate new or modified informatics solutions, data structures, and decision-support mechanisms to support patients, health care professionals, and their information management and human-computer and human-technology interactions within health care contexts."
+    },
+    {
+     "id": "18089",
+     "text": "Disseminate information about nursing informatics science and practice to the profession, other health care professions, nursing students, and the public."
+    },
+    {
+     "id": "18095",
+     "text": "Analyze computer and information technologies to determine applicability to nursing practice, education, administration, and research."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1212.00",
+   "title": "Information Security Analysts",
+   "description": "Plan, implement, upgrade, or monitor security measures for the protection of computer networks and information. Assess system vulnerabilities for security risks and propose and implement risk mitigation strategies. May ensure appropriate security controls are in place that will safeguard digital files and vital electronic infrastructure. May respond to computer security breaches and viruses.",
+   "alt_titles": [
+    "AI Security Specialist (Artificial Intelligence Security Specialist)",
+    "All-Source Analyst",
+    "Application Security Analyst",
+    "Applications Security Analyst",
+    "Automatic Data Processing Systems Security Specialist (ADP Systems Security)",
+    "Blue Team Member",
+    "Certified Information Systems Security Professional (CISSP)",
+    "Cloud Security Architect",
+    "Cloud Security Engineer",
+    "Computer Security Coordinator",
+    "Computer Security Information Specialist",
+    "Computer Security Specialist",
+    "Computer Systems Security Analyst",
+    "Counterespionage Analyst",
+    "Cryptological Technician",
+    "Cryptologist",
+    "Cyber Defense Analyst",
+    "Cyber Defense Forensics Analyst",
+    "Cyber Incident Responder",
+    "Cyber Information Security Analyst",
+    "Cyber Intel Planner",
+    "Cyber Intelligence Specialist",
+    "Cyber Operations Planner (Cyber Ops Planner)",
+    "Cyber Operations Specialist",
+    "Cyber Operator",
+    "Cyber Policy and Strategy Planner",
+    "Cyber Security Analyst",
+    "Cyber Security Specialist",
+    "Cyber Security Support Technician",
+    "Cybersecurity All-Source Analyst",
+    "Cybersecurity Analyst",
+    "Cybersecurity Engineer",
+    "Cybersecurity Exploitation Analyst",
+    "Cybersecurity Incident Response Analyst",
+    "Cybersecurity Multi-Disciplined Language Analyst",
+    "Cybersecurity Partner Integration Planner",
+    "Cybersecurity Specialist",
+    "Cybersecurity Target Developer",
+    "Cybersecurity Target Network Analyst",
+    "Cybersecurity Threat Analyst"
+   ],
+   "tasks": [
+    {
+     "id": "5314",
+     "text": "Develop plans to safeguard computer files against accidental or unauthorized modification, destruction, or disclosure and to meet emergency data processing needs."
+    },
+    {
+     "id": "5316",
+     "text": "Monitor current reports of computer viruses to determine when to update virus protection systems."
+    },
+    {
+     "id": "5321",
+     "text": "Encrypt data transmissions and erect firewalls to conceal confidential information as it is being transmitted and to keep out tainted digital transfers."
+    },
+    {
+     "id": "5320",
+     "text": "Perform risk assessments and execute tests of data processing system to ensure functioning of data processing activities and security measures."
+    },
+    {
+     "id": "5317",
+     "text": "Modify computer security files to incorporate new software, correct errors, or change individual access status."
+    },
+    {
+     "id": "5323",
+     "text": "Review violations of computer security procedures and discuss procedures with violators to ensure violations are not repeated."
+    },
+    {
+     "id": "5322",
+     "text": "Document computer security and emergency measures policies, procedures, and tests."
+    },
+    {
+     "id": "5315",
+     "text": "Confer with users to discuss issues such as computer data access needs, security violations, and programming changes."
+    },
+    {
+     "id": "5318",
+     "text": "Coordinate implementation of computer system plan with establishment personnel and outside vendors."
+    },
+    {
+     "id": "5313",
+     "text": "Train users and promote security awareness to ensure system security and to improve server and network efficiency."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1221.00",
+   "title": "Computer and Information Research Scientists",
+   "description": "Conduct research into fundamental computer and information science as theorists, designers, or inventors. Develop solutions to problems in the field of computer hardware and software.",
+   "alt_titles": [
+    "AI Engineer (Artificial Intelligence Engineer)",
+    "Applied Scientist",
+    "Artificial Intelligence Specialist (AI Specialist)",
+    "Computational Linguist",
+    "Computational Scientist",
+    "Computational Theory Scientist",
+    "Computer Scientist",
+    "Computer Specialist",
+    "Computer Vision Scientist",
+    "Control System Computer Scientist",
+    "Cryptologist",
+    "Cybersecurity Research Scientist (Cyber Research Scientist)",
+    "Digital Solutions Manager",
+    "Information Scientist",
+    "Languages Researcher",
+    "Machine Learning Data Scientist",
+    "Machine Learning Engineer",
+    "Machine Learning Research Scientist",
+    "Machine Learning Scientist",
+    "Machine Learning Software Engineer",
+    "Multi-Disciplined Language Analyst",
+    "NLP Engineer (Natural Language Processing Engineer)",
+    "Programming Languages Researcher",
+    "Programming Methodology Researcher",
+    "Research and Development Specialist (R and D Specialist)",
+    "Research Computer Scientist",
+    "Research Engineer",
+    "Research Scientist",
+    "Scientific Programmer Analyst",
+    "Scientist",
+    "Site Reliability Engineer"
+   ],
+   "tasks": [
+    {
+     "id": "14623",
+     "text": "Analyze problems to develop solutions involving computer hardware and software."
+    },
+    {
+     "id": "14626",
+     "text": "Apply theoretical expertise and innovation to create or apply new technology, such as adapting principles for applying computers to new uses."
+    },
+    {
+     "id": "14629",
+     "text": "Conduct logical analyses of business, scientific, engineering, and other technical problems, formulating mathematical models of problems for solution by computers."
+    },
+    {
+     "id": "14635",
+     "text": "Participate in multidisciplinary projects in areas such as virtual reality, human-computer interaction, or robotics."
+    },
+    {
+     "id": "14627",
+     "text": "Consult with users, management, vendors, and technicians to determine computing needs and system requirements."
+    },
+    {
+     "id": "14630",
+     "text": "Develop and interpret organizational goals, policies, and procedures."
+    },
+    {
+     "id": "14624",
+     "text": "Assign or schedule tasks to meet work priorities and goals."
+    },
+    {
+     "id": "14628",
+     "text": "Meet with managers, vendors, and others to solicit cooperation and resolve problems."
+    },
+    {
+     "id": "14633",
+     "text": "Design computers and the software that runs them."
+    },
+    {
+     "id": "14625",
+     "text": "Evaluate project plans and proposals to assess feasibility issues."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1231.00",
+   "title": "Computer Network Support Specialists",
+   "description": "Analyze, test, troubleshoot, and evaluate existing network systems, such as local area networks (LAN), wide area networks (WAN), cloud networks, servers, and other data communications networks. Perform network maintenance to ensure networks operate correctly with minimal interruption.",
+   "alt_titles": [
+    "Cloud Engineer",
+    "Cloud Support Specialist",
+    "Computer Network Analyst",
+    "Computer Network Specialist",
+    "Computer Network Support Specialist",
+    "Computer Networker",
+    "Computer Operations Technician",
+    "Computer Systems Specialist",
+    "Configuration Technician",
+    "Controls Programmer",
+    "Customer Engineer",
+    "Customer Service Engineer",
+    "Customer Support Engineer",
+    "Cyber Defense Incident Responder",
+    "Deployment Technician (Deployment Tech)",
+    "Field Systems Technician",
+    "Field Technician (Field Tech)",
+    "Help Desk Technician (Help Desk Tech)",
+    "Information Technology Network Specialist (IT Network Specialist)",
+    "Information Technology Operations Analyst (IT Operations Analyst)",
+    "Installation Technician",
+    "Internet Network Specialist",
+    "Internet Specialist",
+    "Internetworking Technician",
+    "IT Consultant (Information Technology Consultant)",
+    "IT Network Technician (Information Technology Network Technician)",
+    "IT Support Technician (Information Technology Support Technician)",
+    "IT Tech (Information Technology Technician)",
+    "LAN Support Specialist (Local Area Network Support Specialist)",
+    "Network Analyst",
+    "Network and Threat Support Specialist",
+    "Network Applications Specialist",
+    "Network Consultant",
+    "Network Control Analyst",
+    "Network Control Analyst Assistant",
+    "Network Data Specialist",
+    "Network Desktop Support Specialist",
+    "Network Diagnostic Support Specialist",
+    "Network Field Technician",
+    "Network Management Specialist"
+   ],
+   "tasks": [
+    {
+     "id": "18991",
+     "text": "Configure security settings or access permissions for groups or individuals."
+    },
+    {
+     "id": "18995",
+     "text": "Identify the causes of networking problems, using diagnostic testing software and equipment."
+    },
+    {
+     "id": "18994",
+     "text": "Evaluate local area network (LAN) or wide area network (WAN) performance data to ensure sufficient availability or speed, to identify network problems, or for disaster recovery purposes."
+    },
+    {
+     "id": "19004",
+     "text": "Back up network data."
+    },
+    {
+     "id": "18992",
+     "text": "Configure wide area network (WAN) or local area network (LAN) routers or related equipment."
+    },
+    {
+     "id": "18997",
+     "text": "Install network software, including security or firewall software."
+    },
+    {
+     "id": "19002",
+     "text": "Troubleshoot network or connectivity problems for users or user groups."
+    },
+    {
+     "id": "19010",
+     "text": "Provide telephone support related to networking or connectivity issues."
+    },
+    {
+     "id": "18989",
+     "text": "Analyze network data to determine network usage, disk space availability, or server function."
+    },
+    {
+     "id": "19009",
+     "text": "Monitor industry Web sites or publications for information about patches, releases, viruses, or potential problem identification."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1232.00",
+   "title": "Computer User Support Specialists",
+   "description": "Provide technical assistance to computer users. Answer questions or resolve computer problems for clients in person, via telephone, or electronically. May provide assistance concerning the use of computer hardware and software, including printing, installation, word processing, electronic mail, and operating systems.",
+   "alt_titles": [
+    "Application Customer Service Representative (Application CSR)",
+    "Application Support Engineer",
+    "Applications Analyst",
+    "Automatic Data Processing Customer Liaison (ADP Customer Liaison)",
+    "Call Center Support Representative (Call Center Support Rep)",
+    "Cloud Operations Specialist",
+    "Computer Customer Support Specialist",
+    "Computer Hardware Technician (Computer Hardware Tech)",
+    "Computer Help Desk Representative (Computer Help Desk Rep)",
+    "Computer Help Desk Specialist",
+    "Computer Lab Assistant (Computer Laboratory Assistant)",
+    "Computer Operations Technician (Computer Operations Tech)",
+    "Computer Operator",
+    "Computer Specialist",
+    "Computer Support Specialist",
+    "Computer Support Tech (Computer Support Technician)",
+    "Computer System Tech (Computer Systems Technician)",
+    "Computer Systems Specialist",
+    "Computer Tech (Computer Technician)",
+    "Computer Technical Specialist",
+    "Computer Technologist",
+    "Customer Liaison",
+    "Customer Service Technician (Customer Service Tech)",
+    "Customer Support Analyst",
+    "Customer Support Rep (Customer Support Representative)",
+    "Customer Support Specialist",
+    "Desktop Analyst",
+    "Desktop Support Analyst",
+    "Desktop Support Engineer",
+    "Desktop Support Manager",
+    "Desktop Support Specialist",
+    "Desktop Support Technician (Desktop Support Tech)",
+    "Desktop Technician (Desktop Tech)",
+    "End User Support Specialist",
+    "Health Information Technology Specialist",
+    "Help Desk Analyst",
+    "Help Desk Coordinator",
+    "Help Desk Operator",
+    "Help Desk Representative (Help Desk Rep)",
+    "Help Desk Specialist"
+   ],
+   "tasks": [
+    {
+     "id": "1285",
+     "text": "Oversee the daily performance of computer systems."
+    },
+    {
+     "id": "1282",
+     "text": "Answer user inquiries regarding computer software or hardware operation to resolve problems."
+    },
+    {
+     "id": "1284",
+     "text": "Install and perform minor repairs to hardware, software, or peripheral equipment, following design or installation specifications."
+    },
+    {
+     "id": "1283",
+     "text": "Enter commands and observe system functioning to verify correct operations and detect errors."
+    },
+    {
+     "id": "1291",
+     "text": "Refer major hardware or software problems or defective products to vendors or technicians for service."
+    },
+    {
+     "id": "1295",
+     "text": "Inspect equipment and read order sheets to prepare for delivery to users."
+    },
+    {
+     "id": "1293",
+     "text": "Read trade magazines and technical manuals, or attend conferences and seminars to maintain knowledge of hardware and software."
+    },
+    {
+     "id": "1286",
+     "text": "Set up equipment for employee use, performing or ensuring proper installation of cables, operating systems, or appropriate software."
+    },
+    {
+     "id": "1288",
+     "text": "Read technical manuals, confer with users, or conduct computer diagnostics to investigate and resolve problems or to provide technical assistance and support."
+    },
+    {
+     "id": "1289",
+     "text": "Confer with staff, users, and management to establish requirements for new systems or modifications."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1241.00",
+   "title": "Computer Network Architects",
+   "description": "Design and implement computer and information networks, such as local area networks (LAN), wide area networks (WAN), intranets, extranets, and other data communications networks. Perform network modeling, analysis, and planning, including analysis of capacity needs for network infrastructures. May also design network and computer security measures. May research and recommend network and data communications hardware and software.",
+   "alt_titles": [
+    "Cloud Architect",
+    "Cloud Network Engineer",
+    "Computer Network Analyst",
+    "Computer Network Engineer",
+    "Computer Network Technologist",
+    "Data Communications Analyst",
+    "Enterprise Architect",
+    "Internetworking Technician (Internetworking Tech)",
+    "IT Analyst (Information Technology Analyst)",
+    "IT Network Engineer (Information Technology Network Engineer)",
+    "Network Analyst",
+    "Network Architect",
+    "Network Computer Consultant",
+    "Network Consultant",
+    "Network Control Analyst",
+    "Network Control Analyst Assistant",
+    "Network Designer",
+    "Network Developer",
+    "Network Operations Analyst (Network Ops Analyst)",
+    "Network Operations Specialist (Network Ops Specialist)",
+    "Network Security Analyst",
+    "Network Security Systems Analyst",
+    "Network Specialist",
+    "Network Systems Analyst",
+    "Network Systems Consultant",
+    "Network Systems Engineer",
+    "Network Systems Integrator",
+    "Networking Engineer",
+    "Networking Specialist",
+    "Networking Systems Engineer",
+    "NOC Engineer (Network Operations Center Engineer)",
+    "PC Network Engineer (Personal Computer Network Engineer)",
+    "Platform Architect",
+    "Principal Network Engineer",
+    "Server Engineer",
+    "Solutions Architect",
+    "Solutions Engineer",
+    "System Programmer",
+    "Systems Engineer",
+    "Target Network Analyst"
+   ],
+   "tasks": [
+    {
+     "id": "18971",
+     "text": "Develop or recommend network security measures, such as firewalls, network security audits, or automated security probes."
+    },
+    {
+     "id": "18965",
+     "text": "Develop and implement solutions for network problems."
+    },
+    {
+     "id": "18960",
+     "text": "Coordinate network operations, maintenance, repairs, or upgrades."
+    },
+    {
+     "id": "18959",
+     "text": "Coordinate installation of new equipment."
+    },
+    {
+     "id": "18979",
+     "text": "Monitor and analyze network performance and reports on data input or output to detect problems, identify inefficient use of computer resources, or perform capacity planning."
+    },
+    {
+     "id": "18980",
+     "text": "Participate in network technology upgrade or expansion projects, including installation of hardware and software and integration testing."
+    },
+    {
+     "id": "18962",
+     "text": "Design, build, or operate equipment configuration prototypes, including network hardware, software, servers, or server operation systems."
+    },
+    {
+     "id": "18956",
+     "text": "Adjust network sizes to meet volume or capacity demands."
+    },
+    {
+     "id": "18958",
+     "text": "Communicate with system users to ensure accounts are set up properly or to diagnose and solve operational problems."
+    },
+    {
+     "id": "18967",
+     "text": "Develop conceptual, logical, or physical network designs."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1241.01",
+   "title": "Telecommunications Engineering Specialists",
+   "description": "Design or configure wired, wireless, and satellite communications systems for voice, video, and data services. Supervise installation, service, and maintenance.",
+   "alt_titles": [
+    "Communications Analyst",
+    "Communications Engineer",
+    "Communications Infrastructure Engineer",
+    "Communications Network Engineer",
+    "Communications Systems Engineer",
+    "Communications Systems Technician (Communications Systems Tech)",
+    "Electrical Design Engineer",
+    "Engineer",
+    "Infrastructure Engineer",
+    "Multimedia Telecommunications Systems Integrator",
+    "Network Engineer",
+    "Signal Operations Support Specialist (Signal Ops Support Specialist)",
+    "Telecommunication Design Engineer (Telecom Design Engineer)",
+    "Telecommunication Engineer (Telecom Engineer)",
+    "Telecommunications Administrator (Telecommunications Admin)",
+    "Telecommunications Analyst (Telecom Analyst)",
+    "Telecommunications Consultant (Telecom Consultant)",
+    "Telecommunications Engineer (Telecom Engineer)",
+    "Telecommunications Management Specialist (Telecom Management Specialist)",
+    "Telecommunications Network Engineer",
+    "Telecommunications Network Technician (Telecom Network Tech)",
+    "Telecommunications Operator (Telecom Operator)",
+    "Telecommunications Specialist (Telecom Specialist)",
+    "Telecommunications Systems Engineer",
+    "Unified Communications Engineer",
+    "VoIP Network Engineer (Voice over Internet Protocol Network Engineer)"
+   ],
+   "tasks": [
+    {
+     "id": "16077",
+     "text": "Document technical specifications and operating standards for telecommunications equipment."
+    },
+    {
+     "id": "16058",
+     "text": "Keep abreast of changes in industry practices and emerging telecommunications technology by reviewing current literature, talking with colleagues, participating in educational programs, attending meetings or workshops, or participating in professional organizations or conferences."
+    },
+    {
+     "id": "16067",
+     "text": "Use computer-aided design (CAD) software to prepare or evaluate network diagrams, floor plans, or site configurations for existing facilities, renovations, or new systems."
+    },
+    {
+     "id": "16060",
+     "text": "Develop, maintain, or implement telecommunications disaster recovery plans to ensure business continuity."
+    },
+    {
+     "id": "16074",
+     "text": "Implement or perform preventive maintenance, backup, or recovery procedures."
+    },
+    {
+     "id": "16072",
+     "text": "Inspect sites to determine physical configuration, such as device locations and conduit pathways."
+    },
+    {
+     "id": "16081",
+     "text": "Communicate with telecommunications vendors to obtain pricing and technical specifications for available hardware, software, or services."
+    },
+    {
+     "id": "16078",
+     "text": "Document procedures for hardware and software installation and use."
+    },
+    {
+     "id": "16062",
+     "text": "Supervise maintenance of telecommunications equipment."
+    },
+    {
+     "id": "16079",
+     "text": "Work with personnel and facilities management staff to install, remove, or relocate user connectivity equipment and devices."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1242.00",
+   "title": "Database Administrators",
+   "description": "Administer, test, and implement computer databases, applying knowledge of database management systems. Coordinate changes to computer databases. Identify, investigate, and resolve database performance issues, database capacity, and database scalability. May plan, coordinate, and implement security measures to safeguard computer databases.",
+   "alt_titles": [
+    "Administrator (Admin)",
+    "Automatic Data Processing Planner (ADP Planner)",
+    "Cyber Database Administrator (Cyber DBA)",
+    "Data Administrator (Data Admin)",
+    "Data Engineer",
+    "Data Management Associate",
+    "Data Management IT Specialist (Data Management Information Technology Specialist)",
+    "Data Miner",
+    "Data Recovery Planner",
+    "Data Security Administrator",
+    "Data Storage Specialist",
+    "Database Administration Associate",
+    "Database Administration Manager",
+    "Database Administrator (DBA)",
+    "Database Analyst",
+    "Database Coordinator",
+    "Database Design Analyst",
+    "Database Developer",
+    "Database Engineer",
+    "Database Management System Specialist (DBMS Specialist)",
+    "Database Manager",
+    "Database Programmer",
+    "Database Security Administrator",
+    "Database Software Technician (Database Software Tech)",
+    "Database Specialist",
+    "Database Technician (Database Tech)",
+    "Database Tester",
+    "Databases Computer Consultant",
+    "Databases Software Consultant",
+    "Development and Database Administration Manager",
+    "ETL Developer (Extract, Transform and Load Developer)",
+    "Information Technology Administrator (IT Administrator)",
+    "Internet Database Specialist",
+    "IS Admin (Information Systems Administrator)",
+    "IS Security Manager (Information Systems Security Manager)",
+    "Picture Archiving and Communication Systems Administrator (PACS Administrator)",
+    "Security Administrator",
+    "SQL DBA (Structured Query Language Database Administrator)",
+    "Systems Administrator (Systems Admin)",
+    "Systems Tester Admin (Systems Tester Administrator)"
+   ],
+   "tasks": [
+    {
+     "id": "1299",
+     "text": "Modify existing databases and database management systems or direct programmers and analysts to make changes."
+    },
+    {
+     "id": "1301",
+     "text": "Plan, coordinate, and implement security measures to safeguard information in computer files against accidental or unauthorized damage, modification or disclosure."
+    },
+    {
+     "id": "21649",
+     "text": "Plan and install upgrades of database management system software to enhance database performance."
+    },
+    {
+     "id": "1305",
+     "text": "Specify users and user access levels for each segment of database."
+    },
+    {
+     "id": "21651",
+     "text": "Test changes to database applications or systems."
+    },
+    {
+     "id": "1300",
+     "text": "Test programs or databases, correct errors, and make necessary modifications."
+    },
+    {
+     "id": "1303",
+     "text": "Train users and answer questions."
+    },
+    {
+     "id": "21650",
+     "text": "Provide technical support to junior staff or clients."
+    },
+    {
+     "id": "1302",
+     "text": "Approve, schedule, plan, and supervise the installation and testing of new products and improvements to computer systems, such as the installation of new databases."
+    },
+    {
+     "id": "1298",
+     "text": "Develop standards and guidelines for the use and acquisition of software and to protect vulnerable information."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1243.00",
+   "title": "Database Architects",
+   "description": "Design strategies for enterprise databases, data warehouse systems, and multidimensional networks. Set standards for database operations, programming, query processes, and security. Model, design, and construct large relational databases or data warehouses. Create and optimize data models for warehouse infrastructure and workflow. Integrate new systems with existing warehouse structure and refine system performance and functionality.",
+   "alt_titles": [
+    "ADP Planner (Automatic Data Processing Planner)",
+    "Big Data Architect",
+    "Big Data Engineer",
+    "Cloud Architect",
+    "Cloud Infrastructure Architect",
+    "Computer Architect",
+    "Data Analyst",
+    "Data Architect",
+    "Data Engineer",
+    "Data Governance Analyst",
+    "Data Integration Specialist",
+    "Data Management IT Specialist (Data Management Information Technology Specialist)",
+    "Data Manager",
+    "Data Miner",
+    "Data Modeler",
+    "Data Modeling Specialist",
+    "Data Officer",
+    "Data Privacy Officer",
+    "Data Recovery Planner",
+    "Data Storage Specialist",
+    "Data Warehouse Architect",
+    "Data Warehouse Programmer",
+    "Data Warehousing Engineer",
+    "Database Analyst",
+    "Database Architect",
+    "Database Computer Consultant",
+    "Database Consultant",
+    "Database Design Analyst",
+    "Database Designer",
+    "Database Developer",
+    "Database Engineer",
+    "Database Manager",
+    "Database Modeler",
+    "Database Programmer",
+    "Database Software Consultant",
+    "Database Software Tech (Database Software Technician)",
+    "Database Specialist",
+    "DBMS Specialist (Database Management System Specialist)",
+    "Developer",
+    "Enterprise Architect"
+   ],
+   "tasks": [
+    {
+     "id": "16115",
+     "text": "Develop and document database architectures."
+    },
+    {
+     "id": "16113",
+     "text": "Collaborate with system architects, software architects, design analysts, and others to understand business or industry requirements."
+    },
+    {
+     "id": "16114",
+     "text": "Develop database architectural strategies at the modeling, design and implementation stages to address business or industry requirements."
+    },
+    {
+     "id": "16109",
+     "text": "Design databases to support business applications, ensuring system scalability, security, performance, and reliability."
+    },
+    {
+     "id": "16108",
+     "text": "Develop data models for applications, metadata tables, views or related database structures."
+    },
+    {
+     "id": "16110",
+     "text": "Design database applications, such as interfaces, data transfer mechanisms, global temporary tables, data partitions, and function-based indexes to enable efficient access of the generic database structure."
+    },
+    {
+     "id": "21653",
+     "text": "Develop methods for integrating different products so they work properly together, such as customizing commercial databases to fit specific needs."
+    },
+    {
+     "id": "16112",
+     "text": "Create and enforce database development standards."
+    },
+    {
+     "id": "16105",
+     "text": "Document and communicate database schemas, using accepted notations."
+    },
+    {
+     "id": "21652",
+     "text": "Develop data model describing data elements and their use, following procedures and using pen, template or computer software."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1243.01",
+   "title": "Data Warehousing Specialists",
+   "description": "Design, model, or implement corporate data warehousing activities. Program and configure warehouses of database information and provide support to warehouse users.",
+   "alt_titles": [
+    "Analytics Manager",
+    "Big Data Engineer",
+    "Data Integrity Specialist",
+    "Data Management Engineer",
+    "Data Management Manager",
+    "Data Management Specialist",
+    "Data Migration Specialist",
+    "Data Quality Analyst",
+    "Data Specialist",
+    "Data Storage Specialist",
+    "Data Warehouse Analyst",
+    "Data Warehouse Developer",
+    "Data Warehouse Engineer",
+    "Data Warehouse ETL Developer (Data Warehouse Extract, Transform, and Load Developer)",
+    "Data Warehouse Programmer",
+    "Data Warehouse Solution Architect",
+    "Data Warehouse Specialist",
+    "Data Warehousing Engineer",
+    "Data Warehousing Specialist",
+    "Database Specialist",
+    "ETL Developer (Extract-Transform-Load Developer)",
+    "ETL Tester (Extract-Transform-Load Tester)",
+    "IT Data Specialist (Information Technology Data Specialist)",
+    "Product Data Specialist",
+    "Provider Data Specialist",
+    "Research Data Specialist",
+    "Storage Engineer"
+   ],
+   "tasks": [
+    {
+     "id": "16132",
+     "text": "Develop data warehouse process models, including sourcing, loading, transformation, and extraction."
+    },
+    {
+     "id": "16121",
+     "text": "Verify the structure, accuracy, or quality of warehouse data."
+    },
+    {
+     "id": "16124",
+     "text": "Map data between source systems, data warehouses, and data marts."
+    },
+    {
+     "id": "16126",
+     "text": "Develop and implement data extraction procedures from other systems, such as administration, billing, or claims."
+    },
+    {
+     "id": "16128",
+     "text": "Design and implement warehouse database structures."
+    },
+    {
+     "id": "16127",
+     "text": "Develop or maintain standards, such as organization, structure, or nomenclature, for the design of data warehouse elements, such as data architectures, models, tools, and databases."
+    },
+    {
+     "id": "16118",
+     "text": "Provide or coordinate troubleshooting support for data warehouses."
+    },
+    {
+     "id": "16120",
+     "text": "Write new programs or modify existing programs to meet customer requirements, using current programming languages and technologies."
+    },
+    {
+     "id": "16133",
+     "text": "Design, implement, or operate comprehensive data warehouse systems to balance optimization of data access with batch loading and resource utilization factors, according to customer requirements."
+    },
+    {
+     "id": "16123",
+     "text": "Perform system analysis, data analysis or programming, using a variety of computer languages and procedures."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1244.00",
+   "title": "Network and Computer Systems Administrators",
+   "description": "Install, configure, and maintain an organization's local area network (LAN), wide area network (WAN), data communications network, operating systems, and physical and virtual servers. Perform system monitoring and verify the integrity and availability of hardware, network, and server resources and systems. Review system and application logs and verify completion of scheduled jobs, including system backups. Analyze network and server resource consumption and control user access. Install and upgrade software and maintain software licenses. May assist in network modeling, analysis, planning, and coordination between network and data communications hardware and software.",
+   "alt_titles": [
+    "Application Security Administrator",
+    "Application Systems Administrator",
+    "Computer Support Specialist",
+    "Computer Systems Security Administrator (Computer Systems Security Admin)",
+    "E-Mail System Administrator (Electronic Mail System Administrator)",
+    "Enterprise Systems Administrator",
+    "Hardware Installation Coordinator",
+    "Information Systems Administrator",
+    "Information Systems Operator",
+    "Internet Systems Administrator",
+    "Internetwork Expert (CCIE)",
+    "IS Coordinator (Information Systems Coordinator)",
+    "IT Administrator (Information Technology Administrator)",
+    "IT Analyst (Information Technology Analyst)",
+    "IT Systems Admin (Information Technology Systems Administrator)",
+    "LAN Administrator (Local Area Network Administrator)",
+    "LAN Specialist (Local Area Network Specialist)",
+    "LAN Systems Administrator (Local Area Network Systems Administrator)",
+    "Mainframe Systems Administrator",
+    "Network Administrator (Network Admin)",
+    "Network Analyst",
+    "Network Control Analyst",
+    "Network Coordinator",
+    "Network Engineer",
+    "Network Manager",
+    "Network Professional (CCNP)",
+    "Network Security Administrator",
+    "Network Specialist",
+    "Network Support Administrator",
+    "Network Support Coordinator",
+    "Network Support Manager",
+    "Network Support Specialist",
+    "Network Systems Administrator",
+    "Network Systems Coordinator",
+    "Network Technician",
+    "Network Transport Administrator",
+    "Networking Administrator",
+    "Provider Network Manager",
+    "Server Administrator",
+    "Software Manager"
+   ],
+   "tasks": [
+    {
+     "id": "1319",
+     "text": "Plan, coordinate, and implement network security measures to protect data, software, and hardware."
+    },
+    {
+     "id": "1317",
+     "text": "Perform data backups and disaster recovery operations."
+    },
+    {
+     "id": "15205",
+     "text": "Diagnose, troubleshoot, and resolve hardware, software, or other network and system problems, and replace defective components when necessary."
+    },
+    {
+     "id": "1318",
+     "text": "Maintain and administer computer networks and related computing environments, including computer hardware, systems software, applications software, and all configurations."
+    },
+    {
+     "id": "15206",
+     "text": "Configure, monitor, and maintain email applications or virus protection software."
+    },
+    {
+     "id": "1324",
+     "text": "Confer with network users about solutions to existing system problems."
+    },
+    {
+     "id": "1320",
+     "text": "Operate master consoles to monitor the performance of computer systems and networks and to coordinate computer network access and use."
+    },
+    {
+     "id": "1330",
+     "text": "Maintain logs related to network functions, as well as maintenance and repair records."
+    },
+    {
+     "id": "1325",
+     "text": "Monitor network performance to determine whether adjustments are needed and where changes will be needed in the future."
+    },
+    {
+     "id": "1322",
+     "text": "Design, configure, and test computer hardware, networking software and operating system software."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1251.00",
+   "title": "Computer Programmers",
+   "description": "Create, modify, and test the code and scripts that allow computer applications to run. Work from specifications drawn up by software and web developers or other individuals. May develop and write computer programs to store, locate, and retrieve specific documents, data, and information.",
+   "alt_titles": [
+    ".NET Programmer",
+    "Analyst Programmer",
+    "Application Programmer",
+    "Application Programmer Analyst",
+    "Applications Programmer",
+    "Automation Programmer",
+    "Beta Tester",
+    "Bug Bounty Hunter",
+    "Business Programmer",
+    "Certified Ethical Hacker",
+    "Client Server Programmer",
+    "Cloud Engineer",
+    "COBOL Programmer (Common Business Oriented Language Programmer)",
+    "Computer Game Programmer",
+    "Computer Language Coder",
+    "Computer Programmer",
+    "Computer Programmer Analyst",
+    "Database Programmer",
+    "Developer Analyst",
+    "E-Commerce Programmer (Electronic Commerce Programmer)",
+    "Engineer",
+    "Engineering and Scientific Programmer",
+    "Engineering Programmer",
+    "Game Programmer",
+    "Graphic Engineer",
+    "Internet Programmer",
+    "IT Programmer (Information Technology Programmer)",
+    "Java Architect",
+    "Java Developer",
+    "Java Programmer",
+    "Mainframe Programmer",
+    "Malware Analyst",
+    "Numerical Control Programmer (NC Programmer)",
+    "Object-Oriented Programmer",
+    "Operating System Programmer",
+    "Program Analyst",
+    "Programmer",
+    "Programmer Analyst",
+    "Scientific Programmer",
+    "Software Programmer"
+   ],
+   "tasks": [
+    {
+     "id": "1273",
+     "text": "Write, analyze, review, and rewrite programs, using workflow chart and diagram, and applying knowledge of computer capabilities, subject matter, and symbolic logic."
+    },
+    {
+     "id": "1267",
+     "text": "Correct errors by making appropriate changes and rechecking the program to ensure that the desired results are produced."
+    },
+    {
+     "id": "1272",
+     "text": "Perform or direct revision, repair, or expansion of existing programs to increase operating efficiency or adapt to new requirements."
+    },
+    {
+     "id": "1270",
+     "text": "Write, update, and maintain computer programs or software packages to handle specific jobs such as tracking inventory, storing or retrieving data, or controlling other equipment."
+    },
+    {
+     "id": "1271",
+     "text": "Consult with managerial, engineering, and technical personnel to clarify program intent, identify problems, and suggest changes."
+    },
+    {
+     "id": "1268",
+     "text": "Conduct trial runs of programs and software applications to be sure they will produce the desired information and that the instructions are correct."
+    },
+    {
+     "id": "1276",
+     "text": "Prepare detailed workflow charts and diagrams that describe input, output, and logical operation, and convert them into a series of instructions coded in a computer language."
+    },
+    {
+     "id": "1274",
+     "text": "Write or contribute to instructions or manuals to guide end users."
+    },
+    {
+     "id": "1279",
+     "text": "Assign, coordinate, and review work and activities of programming personnel."
+    },
+    {
+     "id": "1269",
+     "text": "Compile and write documentation of program development and subsequent revisions, inserting comments in the coded instructions so others can understand the program."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1252.00",
+   "title": "Software Developers",
+   "description": "Research, design, and develop computer and network software or specialized utility programs. Analyze user needs and develop software solutions, applying principles and techniques of computer science, engineering, and mathematical analysis. Update software or enhance existing software capabilities. May work with computer hardware engineers to integrate hardware and software systems, and develop specifications and performance requirements. May maintain databases within an application area, working individually or coordinating database development as part of a team.",
+   "alt_titles": [
+    "AI Specialist (Artificial Intelligence Specialist)",
+    "Application Analyst",
+    "Application Architect",
+    "Application Developer",
+    "Application Engineer",
+    "Application Integration Engineer",
+    "Application Integrator",
+    "Application Programmer",
+    "Application Software Engineering IT Specialist (Application Software Engineering Information Technology Specialist)",
+    "Application Support Engineer",
+    "Application Systems Analyst",
+    "Application Systems Architect",
+    "Beta Tester",
+    "Business Application Developer",
+    "Certified Internetwork Expert",
+    "Commercial Drone Software Developer",
+    "Computer Application Developer",
+    "Computer Application Engineer",
+    "Computer Architect",
+    "Computer Consultant",
+    "Computer Engineer",
+    "Computer Programmer Analyst",
+    "Computer Software Engineer",
+    "Computer Systems Software Architect",
+    "Computer Systems Software Engineer",
+    "Developer",
+    "DevOps Architect (Development and Operations Architect)",
+    "DevOps Developer (Development and Operations Developer)",
+    "DevOps Engineer (Development Operations Engineer)",
+    "Drone Software Development Engineer",
+    "EDP System Engineer (Electronic Data Processing System Engineer)",
+    "Embedded Engineer",
+    "Embedded Software Engineer",
+    "Embedded Systems Software Developer",
+    "Enterprise Systems Engineer",
+    "Extract Transform Load Developer",
+    "Full Stack Developer",
+    "Full Stack Engineer",
+    "Full Stack Software Engineer",
+    "Game Developer"
+   ],
+   "tasks": [
+    {
+     "id": "21662",
+     "text": "Analyze user needs and software requirements to determine feasibility of design within time and cost constraints."
+    },
+    {
+     "id": "21669",
+     "text": "Develop or direct software system testing or validation procedures, programming, or documentation."
+    },
+    {
+     "id": "21664",
+     "text": "Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on project limitations and capabilities, performance requirements and interfaces."
+    },
+    {
+     "id": "21670",
+     "text": "Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance."
+    },
+    {
+     "id": "21673",
+     "text": "Prepare reports or correspondence concerning project specifications, activities, or status."
+    },
+    {
+     "id": "21661",
+     "text": "Analyze information to determine, recommend, and plan installation of a new system or modification of an existing system."
+    },
+    {
+     "id": "21676",
+     "text": "Store, retrieve, and manipulate data for analysis of system capabilities and requirements."
+    },
+    {
+     "id": "21667",
+     "text": "Design, develop and modify software systems, using scientific analysis and mathematical models to predict and measure outcomes and consequences of design."
+    },
+    {
+     "id": "21668",
+     "text": "Determine system performance standards."
+    },
+    {
+     "id": "21665",
+     "text": "Consult with customers or other departments on project status, proposals, or technical issues, such as software system design or maintenance."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1253.00",
+   "title": "Software Quality Assurance Analysts and Testers",
+   "description": "Develop and execute software tests to identify software problems and their causes. Test system modifications to prepare for implementation. Document software and application defects using a bug tracking system and report defects to software or web developers. Create and maintain databases of known defects. May participate in software design reviews to provide input on functional requirements, operational characteristics, product designs, and schedules.",
+   "alt_titles": [
+    "Application Integrator",
+    "Applications Analyst",
+    "Applications Quality Assurance Specialist (Applications QA Specialist)",
+    "Applications Software Engineering Information Technology Specialist (Applications Software Engineering IT Specialist)",
+    "Applications System Analyst",
+    "Applications Tester",
+    "Automation Specialist",
+    "Automation Tester",
+    "Beta Tester",
+    "Bug Bounty Hunter",
+    "Computer Consultant",
+    "Data Modeler",
+    "Game Tester",
+    "Implementation Specialist",
+    "Information Technology Analyst (IT Analyst)",
+    "Information Technology Consultant (IT Consultant)",
+    "IT Performance Analyst (Information Technology Performance Analyst)",
+    "Malware Analyst",
+    "Performance Tester",
+    "Quality Analyst",
+    "Quality Assurance Analyst (QA Analyst)",
+    "Quality Assurance Automation Engineer (QA Automation Engineer)",
+    "Quality Assurance Engineer (QA Engineer)",
+    "Quality Assurance Specialist (QA Specialist)",
+    "Quality Assurance Tester (QA Tester)",
+    "Quality Engineer",
+    "Secure Software Assessor",
+    "Server Engineer",
+    "Software Application Quality Assurance Specialist (Software Application QA Specialist)",
+    "Software Application Support Specialist",
+    "Software Development Test Engineer",
+    "Software Installer",
+    "Software Quality Assurance Analyst (SQA Analyst)",
+    "Software Quality Assurance Consultant (Software QA Consultant)",
+    "Software Quality Assurance Engineer (SQA Engineer)",
+    "Software Quality Assurance Specialist (SQA Specialist)",
+    "Software Quality Assurance Technician (SQA Technician)",
+    "Software Quality Control Specialist (Software QC Specialist)",
+    "Software Quality Engineer",
+    "Software Quality Tester"
+   ],
+   "tasks": [
+    {
+     "id": "14641",
+     "text": "Document software defects, using a bug tracking system, and report defects to software developers."
+    },
+    {
+     "id": "14640",
+     "text": "Develop testing programs that address areas such as database impacts, software scenarios, regression testing, negative testing, error or bug retests, or usability."
+    },
+    {
+     "id": "14638",
+     "text": "Design test plans, scenarios, scripts, or procedures."
+    },
+    {
+     "id": "14653",
+     "text": "Provide feedback and recommendations to developers on software usability and functionality."
+    },
+    {
+     "id": "14652",
+     "text": "Install, maintain, or use software testing programs."
+    },
+    {
+     "id": "14639",
+     "text": "Test system modifications to prepare for implementation."
+    },
+    {
+     "id": "14644",
+     "text": "Create or maintain databases of known test defects."
+    },
+    {
+     "id": "14649",
+     "text": "Develop or specify standards, methods, or procedures to determine product quality or release readiness."
+    },
+    {
+     "id": "14643",
+     "text": "Monitor bug resolution efforts and track successes."
+    },
+    {
+     "id": "14650",
+     "text": "Update automated test scripts to ensure currency."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1254.00",
+   "title": "Web Developers",
+   "description": "Develop and implement websites, web applications, application databases, and interactive web interfaces. Evaluate code to ensure that it is properly structured, meets industry standards, and is compatible with browsers and devices. Optimize website performance, scalability, and server-side code and processes. May develop website infrastructure and integrate websites with other computer applications.",
+   "alt_titles": [
+    "Back End Developer",
+    "Back End Engineer",
+    "Back End Software Engineer",
+    "Back-End Web Developer",
+    "Computer Graphic Artist",
+    "Computer Graphic Designer",
+    "Front End Developer",
+    "Front End Engineer",
+    "Front End React Developer",
+    "Front End Software Engineer",
+    "Front End Web Developer",
+    "Full Stack Developer",
+    "Full Stack Web Developer",
+    "HTML Developer (HyperText Markup Language Developer)",
+    "Interface Designer",
+    "Internet Application Developer",
+    "Internet Architect",
+    "Internet Developer",
+    "Internet Site Designer",
+    "Internet Specialist",
+    "Intranet Developer",
+    "JavaScript Developer",
+    "jQuery Developer",
+    "Node.js Developer",
+    "PHP Developer (Personal Home Page Developer)",
+    "PHP Web Developer (Personal Home Page Web Developer)",
+    "PHP Website Developer",
+    "React.js Developer",
+    "Ruby on Rails Developer",
+    "Salesforce Developer",
+    "Tableau Developer",
+    "Technology Applications Engineer",
+    "UI Developer (User Interface Developer)",
+    "Web Application Developer",
+    "Web Applications Developer",
+    "Web Architect",
+    "Web Consultant",
+    "Web Content Developer",
+    "Web Design Specialist",
+    "Web Developer"
+   ],
+   "tasks": [
+    {
+     "id": "14707",
+     "text": "Write supporting code for Web applications or Web sites."
+    },
+    {
+     "id": "14694",
+     "text": "Design, build, or maintain Web sites, using authoring or scripting languages, content creation tools, management tools, and digital media."
+    },
+    {
+     "id": "14698",
+     "text": "Back up files from Web sites to local directories for instant recovery in case of problems."
+    },
+    {
+     "id": "14711",
+     "text": "Select programming languages, design tools, or applications."
+    },
+    {
+     "id": "14700",
+     "text": "Evaluate code to ensure that it is valid, is properly structured, meets industry standards, and is compatible with browsers, devices, or operating systems."
+    },
+    {
+     "id": "14704",
+     "text": "Develop databases that support Web applications and Web sites."
+    },
+    {
+     "id": "14710",
+     "text": "Perform Web site tests according to planned schedules, or after any Web site or product revision."
+    },
+    {
+     "id": "14695",
+     "text": "Perform or direct Web site updates."
+    },
+    {
+     "id": "14701",
+     "text": "Maintain understanding of current Web technologies or programming practices through continuing education, reading, or participation in professional conferences, workshops, or groups."
+    },
+    {
+     "id": "14702",
+     "text": "Analyze user needs to determine technical requirements."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1255.00",
+   "title": "Web and Digital Interface Designers",
+   "description": "Design digital user interfaces or websites. Develop and test layouts, interfaces, functionality, and navigation menus to ensure compatibility and usability across browsers or devices. May use web framework applications as well as client-side code and processes. May evaluate web design following web and accessibility standards, and may analyze web use metrics and optimize websites for marketability and search engine ranking. May design and test interfaces that facilitate the human-computer interaction and maximize the usability of digital devices, websites, and software with a focus on aesthetics and design. May create graphics used in websites and manage website content and links.",
+   "alt_titles": [
+    "Administrator",
+    "Computer Graphic Artist",
+    "Computer Graphic Designer",
+    "Digital Designer",
+    "Experience Designer",
+    "Front End Developer",
+    "Front End Web Developer",
+    "HTML Developer (HyperText Markup Language Developer)",
+    "Interface Designer",
+    "Internet Application Developer",
+    "Internet Architect",
+    "Internet Developer",
+    "Internet Site Designer",
+    "Intranet Developer",
+    "PHP Developer (Personal Home Page Developer)",
+    "PHP Web Developer (Personal Home Page Web Developer)",
+    "PHP Website Developer (Personal Home Page Website Developer)",
+    "UI Architect (User Interface Architect)",
+    "UI Designer (User Interface Designer)",
+    "UI Developer (User Interface Developer)",
+    "UI Engineer (User Interface Engineer)",
+    "UX Architect (User Experience Architect)",
+    "UX Designer (User Experience Designer)",
+    "UX Developer (User Experience Developer)",
+    "UX Engineer (User Experience Engineer)",
+    "UX Researcher (User Experience Researcher)",
+    "Web Administration Coordinator (Web Admin Coordinator)",
+    "Web Application Developer",
+    "Web Applications Developer",
+    "Web Architect",
+    "Web Consultant",
+    "Web Content Developer",
+    "Web Content Specialist",
+    "Web Design Specialist",
+    "Web Designer",
+    "Web Engineer",
+    "Web Page Developer",
+    "Web Producer",
+    "Web Programmer",
+    "Web Software Engineer"
+   ],
+   "tasks": [
+    {
+     "id": "21702",
+     "text": "Identify problems uncovered by testing or customer feedback, and correct problems or refer problems to appropriate personnel for correction."
+    },
+    {
+     "id": "21692",
+     "text": "Design, build, or maintain Web sites, using authoring or scripting languages, content creation tools, management tools, and digital media."
+    },
+    {
+     "id": "21714",
+     "text": "Write supporting code for Web applications or Web sites."
+    },
+    {
+     "id": "21706",
+     "text": "Perform Web site tests according to planned schedules, or after any Web site or product revision."
+    },
+    {
+     "id": "21686",
+     "text": "Collaborate with web development professionals, such as front-end or back-end developers, to complete the full scope of Web development projects."
+    },
+    {
+     "id": "21694",
+     "text": "Develop new visual design concepts and modify concepts based on stakeholder feedback."
+    },
+    {
+     "id": "21704",
+     "text": "Maintain understanding of current Web technologies or programming practices through continuing education, reading, or participation in professional conferences, workshops, or groups."
+    },
+    {
+     "id": "21711",
+     "text": "Respond to user email inquiries, or set up automated systems to send responses."
+    },
+    {
+     "id": "21688",
+     "text": "Conduct user research to determine design requirements and analyze user feedback to improve design quality."
+    },
+    {
+     "id": "21705",
+     "text": "Perform or direct Web site updates."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1255.01",
+   "title": "Video Game Designers",
+   "description": "Design core features of video games. Specify innovative game and role-play mechanics, story lines, and character biographies. Create and maintain design documentation. Guide and collaborate with production staff to produce games as designed.",
+   "alt_titles": [
+    "Computer Game Designer",
+    "Computer Video Game Designer",
+    "Concept Artist",
+    "Content Creator",
+    "Design Director",
+    "Designer",
+    "Environment Artist",
+    "Environmental Artist",
+    "Game Design Consultant",
+    "Game Designer",
+    "Game Developer",
+    "Game Engineer",
+    "Game Master",
+    "Game Tester",
+    "Gamemaster",
+    "Gameplay Engineer",
+    "Interactive Multimedia Designer",
+    "Level Designer",
+    "Mobile Game Engineer",
+    "Motion Designer",
+    "Narrative Designer",
+    "Prototype Developer",
+    "Technical Artist",
+    "Three Dimensional Artist (3D Artist)",
+    "Video Content Creator",
+    "Video Game Creator",
+    "Video Game Designer",
+    "Video Game Developer",
+    "Video Game Engineer",
+    "Video Game Maker",
+    "Video Game Tester",
+    "Videogame Designer",
+    "World Designer"
+   ],
+   "tasks": [
+    {
+     "id": "16199",
+     "text": "Balance and adjust gameplay experiences to ensure the critical and commercial success of the product."
+    },
+    {
+     "id": "16208",
+     "text": "Devise missions, challenges, or puzzles to be encountered in game play."
+    },
+    {
+     "id": "16217",
+     "text": "Create core game features, including storylines, role-play mechanics, and character biographies for a new video game or game franchise."
+    },
+    {
+     "id": "16201",
+     "text": "Solicit, obtain, and integrate feedback from design and technical staff into original game design."
+    },
+    {
+     "id": "16214",
+     "text": "Conduct regular design reviews throughout the game development process."
+    },
+    {
+     "id": "16209",
+     "text": "Develop and maintain design level documentation, including mechanics, guidelines, and mission outlines."
+    },
+    {
+     "id": "16216",
+     "text": "Document all aspects of formal game design, using mock-up screenshots, sample menu layouts, gameplay flowcharts, and other graphical devices."
+    },
+    {
+     "id": "16198",
+     "text": "Provide feedback to designers and other colleagues regarding game design features."
+    },
+    {
+     "id": "16212",
+     "text": "Create and manage documentation, production schedules, prototyping goals, and communication plans in collaboration with production staff."
+    },
+    {
+     "id": "16202",
+     "text": "Provide feedback to production staff regarding technical game qualities or adherence to original design."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.00",
+   "title": "Computer Occupations, All Other",
+   "description": "All computer occupations not listed separately.",
+   "alt_titles": [
+    "Artificial Intelligence Specialist",
+    "Business Consultant",
+    "Computer Console Operator",
+    "Computer Laboratory Technician",
+    "Computer Operator",
+    "Computer or Computer Laboratory Technician",
+    "Computer Peripheral Equipment Operator",
+    "Computer Systems Hardware Analyst",
+    "Content Manager",
+    "Data Center Operator",
+    "Data Center Technician",
+    "E-Commerce Specialist",
+    "General Information Technology Specialist",
+    "Information Systems Technician",
+    "Information Technology Consultant",
+    "Multimedia Developer",
+    "Security Consultant",
+    "Technology Consultant"
+   ],
+   "tasks": [],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.01",
+   "title": "Web Administrators",
+   "description": "Manage web environment design, deployment, development and maintenance activities. Perform testing and quality assurance of web sites and web applications.",
+   "alt_titles": [
+    "Administrator (Admin)",
+    "Content Publisher",
+    "Corporate Webmaster",
+    "Implementer",
+    "Internet Systems Administrator",
+    "SharePoint Administrator",
+    "Web Administrator",
+    "Web Content Administrator (Admin)",
+    "Web Content Coordinator",
+    "Web Content Manager",
+    "Web Coordinator",
+    "Web Development Manager",
+    "Web Director",
+    "Web Manager",
+    "Web Operations Specialist",
+    "Web Project Manager",
+    "Web Publisher",
+    "Web Publishing Coordinator",
+    "Web Security Manager",
+    "Web Site Administrator",
+    "Web Site Manager",
+    "Web Site Project Manager",
+    "Web Technologies Administrator",
+    "Webmaster",
+    "Webmaster Analyst",
+    "Website Administrator",
+    "Website Content Manager",
+    "Website Coordinator",
+    "Website Manager",
+    "Websphere Administrator"
+   ],
+   "tasks": [
+    {
+     "id": "14734",
+     "text": "Monitor systems for intrusions or denial of service attacks, and report security breaches to appropriate personnel."
+    },
+    {
+     "id": "14741",
+     "text": "Identify or document backup or recovery plans."
+    },
+    {
+     "id": "14731",
+     "text": "Back up or modify applications and related data to provide for disaster recovery."
+    },
+    {
+     "id": "14758",
+     "text": "Correct testing-identified problems, or recommend actions for their resolution."
+    },
+    {
+     "id": "14748",
+     "text": "Identify, standardize, and communicate levels of access and security."
+    },
+    {
+     "id": "14732",
+     "text": "Determine sources of Web page or server problems, and take action to correct such problems."
+    },
+    {
+     "id": "14740",
+     "text": "Implement updates, upgrades, and patches in a timely manner to limit loss of service."
+    },
+    {
+     "id": "14737",
+     "text": "Collaborate with development teams to discuss, analyze, or resolve usability issues."
+    },
+    {
+     "id": "14750",
+     "text": "Test issues such as system integration, performance, and system security on a regular schedule or after any major program modifications."
+    },
+    {
+     "id": "14756",
+     "text": "Perform user testing or usage analyses to determine Web sites' effectiveness or usability."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.02",
+   "title": "Geographic Information Systems Technologists and Technicians",
+   "description": "Assist scientists or related professionals in building, maintaining, modifying, or using geographic information systems (GIS) databases. May also perform some custom application development or provide user support.",
+   "alt_titles": [
+    "Cartographic Technician (Cartographic Tech)",
+    "Field GIS Technician (Field Geographic Information Systems Technician)",
+    "Geospatial Analyst",
+    "Geospatial Engineer",
+    "Geospatial Information Technologist",
+    "Geospatial Specialist",
+    "Geospatial Technician",
+    "Geospatial Technologist",
+    "GIS Admin (Geographic Information Systems Administrator)",
+    "GIS Analyst (Geographic Information System Analyst)",
+    "GIS Analyst (Geographic Information Systems Analyst)",
+    "GIS Application Specialist (Geographic Information Systems Application Specialist)",
+    "GIS Applications Specialist (Geographic Information Systems Applications Specialist)",
+    "GIS Assessment Tech (Geographic Information Systems Assessment Technician)",
+    "GIS Consultant (Geographic Information Systems Consultant)",
+    "GIS Coordinator (Geographic Information Systems Coordinator)",
+    "GIS Data Administrator (Geographic Information Systems Data Administrator)",
+    "GIS Data Specialist (Geographic Information Systems Data Specialist)",
+    "GIS Database Administrator (Geographic Information Systems Database Administrator)",
+    "GIS Developer (Geographic Information Systems Developer)",
+    "GIS Geographer (Geographic Information Systems Geographer)",
+    "GIS Specialist (Geographic Information Systems Specialist)",
+    "GIS Specialist (Geographical Information System Specialist)",
+    "GIS Tech (Geographic Information Systems Technician)",
+    "GIS Technician (Geographical Information System Technician)",
+    "GIS Technologist (Geographic Information Systems Technologist)",
+    "GPS Analyst Technician (Global Positioning Systems Analyst Technician)",
+    "GPS Field Technician (Global Positioning System Field Technician)",
+    "GPS Technician (Global Position System Technician)"
+   ],
+   "tasks": [
+    {
+     "id": "21721",
+     "text": "Review existing or incoming data for currency, accuracy, usefulness, quality, or completeness of documentation."
+    },
+    {
+     "id": "21715",
+     "text": "Produce data layers, maps, tables, or reports, using spatial analysis procedures or Geographic Information Systems (GIS) technology, equipment, or systems."
+    },
+    {
+     "id": "21717",
+     "text": "Maintain or modify existing Geographic Information Systems (GIS) databases."
+    },
+    {
+     "id": "21725",
+     "text": "Select cartographic elements needed for effective presentation of information."
+    },
+    {
+     "id": "21720",
+     "text": "Enter data into Geographic Information Systems (GIS) databases, using techniques such as coordinate geometry, keyboard entry of tabular data, manual digitizing of maps, scanning or automatic conversion to vectors, or conversion of other sources of digital data."
+    },
+    {
+     "id": "21728",
+     "text": "Interpret aerial or ortho photographs."
+    },
+    {
+     "id": "21733",
+     "text": "Design, program, or model Geographic Information Systems (GIS) applications or procedures."
+    },
+    {
+     "id": "21722",
+     "text": "Perform geospatial data building, modeling, or analysis, using advanced spatial analysis, data manipulation, or cartography software."
+    },
+    {
+     "id": "21729",
+     "text": "Meet with clients to discuss topics such as technical specifications, customized solutions, or operational problems."
+    },
+    {
+     "id": "21716",
+     "text": "Design or prepare graphic representations of Geographic Information Systems (GIS) data, using GIS hardware or software applications."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.03",
+   "title": "Document Management Specialists",
+   "description": "Implement and administer enterprise-wide document management systems and related procedures that allow organizations to capture, store, retrieve, share, and destroy electronic records and documents.",
+   "alt_titles": [
+    "Business Records Manager",
+    "Certified Document Imaging Architect",
+    "Clinical Documentation Specialist",
+    "Commercial Loan Documentation Specialist",
+    "Content Specialist",
+    "Content Strategist",
+    "Credentialing Coordinator",
+    "Credentialing Manager",
+    "Document Control Administrator (Document Control Admin)",
+    "Document Control Clerk",
+    "Document Control Coordinator",
+    "Document Control Manager",
+    "Document Control Specialist",
+    "Document Controller",
+    "Document Imaging Specialist",
+    "Document Management Consultant",
+    "Document Management Specialist",
+    "Document Management Technician",
+    "Document Processor",
+    "Document Specialist",
+    "Documentation Analyst",
+    "Documentation Specialist",
+    "ECM Consultant (Enterprise Content Management Consultant)",
+    "Electronic Content Manager",
+    "Enterprise Records Analyst",
+    "Knowledge Management Specialist",
+    "Loan Documentation Specialist",
+    "Quality Document Control Specialist",
+    "Quality Documentation Specialist",
+    "Record Systems Analyst",
+    "Records and Information Management Consultant (RIM Consultant)",
+    "Records and Information Management Specialist (RIM Specialist)",
+    "Records Manager",
+    "Records Specialist",
+    "Records Technician",
+    "Technical Documentation Specialist"
+   ],
+   "tasks": [
+    {
+     "id": "16234",
+     "text": "Assist in determining document management policies to facilitate efficient, legal, and secure access to electronic content."
+    },
+    {
+     "id": "16232",
+     "text": "Assist in the development of document or content classification taxonomies to facilitate information capture, search, and retrieval."
+    },
+    {
+     "id": "16238",
+     "text": "Implement electronic document processing, retrieval, and distribution systems in collaboration with other information technology specialists."
+    },
+    {
+     "id": "16239",
+     "text": "Identify and classify documents or other electronic content according to characteristics such as security level, function, and metadata."
+    },
+    {
+     "id": "16229",
+     "text": "Develop, document, or maintain standards, best practices, or system usage procedures."
+    },
+    {
+     "id": "16233",
+     "text": "Assist in the assessment, acquisition, or deployment of new electronic document management systems."
+    },
+    {
+     "id": "20368",
+     "text": "Prepare and record changes to official documents and confirm changes with legal and compliance management staff, including enterprise-wide records management staff."
+    },
+    {
+     "id": "16220",
+     "text": "Write, review, or execute plans for testing new or established document management systems."
+    },
+    {
+     "id": "16219",
+     "text": "Monitor regulatory activity to maintain compliance with records and document management laws."
+    },
+    {
+     "id": "16222",
+     "text": "Retrieve electronic assets from repository for distribution to users, collecting and returning to repository, if necessary."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.04",
+   "title": "Penetration Testers",
+   "description": "Evaluate network system security by conducting simulated internal and external cyberattacks using adversary tools and techniques. Attempt to breach and exploit critical systems and gain access to sensitive information to assess system security.",
+   "alt_titles": [
+    "Application Security Assessor",
+    "Application Security Hacker",
+    "Application Security Tester",
+    "Certified Tester",
+    "Cyber Assessment Tester",
+    "Cyber Assessor",
+    "Cyber Security Engineer",
+    "Cyber Security Tester",
+    "Cyber Systems Engineer",
+    "Cybersecurity Engineer (Cyber Engineer)",
+    "Cybersecurity Specialist",
+    "Embedded Tester",
+    "Hardware Hacker",
+    "Information Security Assessor",
+    "Network Exploitation Analyst",
+    "Network Security Tester",
+    "Penetration Testing Consultant",
+    "Risk Tester",
+    "Security Application Tester",
+    "Security Architect",
+    "Security Assessment Tester",
+    "Security Automation Tester",
+    "Security Consultant",
+    "Security Consulting Tester",
+    "Security Control Assessor",
+    "Security Engineer",
+    "Security Tester",
+    "System Vulnerability Analyst",
+    "Systems Security Tester",
+    "Tester",
+    "Threat Hunter",
+    "Vulnerability Analyst",
+    "Vulnerability Assessment Analyst",
+    "Vulnerability Assessor",
+    "Vulnerability Management Analyst",
+    "Vulnerability Management Engineer",
+    "Vulnerability Researcher"
+   ],
+   "tasks": [
+    {
+     "id": "21754",
+     "text": "Document penetration test findings."
+    },
+    {
+     "id": "21758",
+     "text": "Identify security system weaknesses, using penetration tests."
+    },
+    {
+     "id": "21765",
+     "text": "Write audit reports to communicate technical and procedural findings and recommend solutions."
+    },
+    {
+     "id": "21756",
+     "text": "Gather cyber intelligence to identify vulnerabilities."
+    },
+    {
+     "id": "21761",
+     "text": "Maintain up-to-date knowledge of hacking trends."
+    },
+    {
+     "id": "21760",
+     "text": "Keep up with new penetration testing tools and methods."
+    },
+    {
+     "id": "21757",
+     "text": "Identify new threat tactics, techniques, or procedures used by cyber threat actors."
+    },
+    {
+     "id": "21746",
+     "text": "Conduct network and security system audits, using established criteria."
+    },
+    {
+     "id": "21752",
+     "text": "Develop security penetration testing processes, such as wireless, data networks, and telecommunication security tests."
+    },
+    {
+     "id": "21763",
+     "text": "Test the security of systems by attempting to gain access to networks, Web-based applications, or computers."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.05",
+   "title": "Information Security Engineers",
+   "description": "Develop and oversee the implementation of information security procedures and policies. Build, maintain and upgrade security technology, such as firewalls, for the safe use of computer networks and the transmission and retrieval of information. Design and implement appropriate security controls to identify vulnerabilities and protect digital files and electronic infrastructures. Monitor and respond to computer security breaches, viruses, and intrusions, and perform forensic investigation. May oversee the assessment of information security systems.",
+   "alt_titles": [
+    "AI Security Specialist (Artificial Intelligence Security Specialist)",
+    "Application Security Administrator (Application Security Admin)",
+    "Application Security Engineer",
+    "Automotive Security Engineer",
+    "BISO (Business Information Security Officer)",
+    "Cloud Engineer",
+    "Cloud Security Architect",
+    "Cloud Security Engineer",
+    "Communications Security Manager (COMSEC Manager)",
+    "Cyber Defense Incident Responder",
+    "Cyber Defense Infrastructure Support Specialist",
+    "Cybersecurity Architect",
+    "Cybersecurity Engineer",
+    "Cybersecurity Hardware Engineer",
+    "Cybersecurity Software Developer",
+    "Cybersecurity Software Engineer",
+    "Cybersecurity Systems Engineer",
+    "Cybersecurity Threat Engineer",
+    "Engineer",
+    "Identity and Access Management Manager (IAM Manager)",
+    "Information Assurance Engineer",
+    "Information Security Administrator (Information Security Admin)",
+    "Information Security Architect",
+    "Information Security Auditor",
+    "Information Security Consultant",
+    "Information Security Engineer",
+    "Information Security Loss Prevention Engineer",
+    "Information Security Management Engineer",
+    "Information Security System Engineer",
+    "Infrastructure Security Engineer",
+    "IS Security Developer (Information Systems Security Developer)",
+    "IS Security Engineer (Information Systems Security Engineer)",
+    "IS Security Scientist (Information Systems Security Scientist)",
+    "IT Administrator (Information Technology Administrator)",
+    "IT Architect (Information Technology Architect)",
+    "IT Security Engineer (Information Technology Security Engineer)",
+    "Mobile Security Engineer",
+    "Network Engineer",
+    "Network Security Engineer",
+    "Product Security Engineer"
+   ],
+   "tasks": [
+    {
+     "id": "21776",
+     "text": "Identify security system weaknesses, using penetration tests."
+    },
+    {
+     "id": "21769",
+     "text": "Coordinate monitoring of networks or systems for security breaches or intrusions."
+    },
+    {
+     "id": "21766",
+     "text": "Assess the quality of security controls, using performance indicators."
+    },
+    {
+     "id": "21783",
+     "text": "Train staff on, and oversee the use of, information security standards, policies, and best practices."
+    },
+    {
+     "id": "21782",
+     "text": "Scan networks, using vulnerability assessment tools to identify vulnerabilities."
+    },
+    {
+     "id": "21774",
+     "text": "Develop response and recovery strategies for security breaches."
+    },
+    {
+     "id": "21767",
+     "text": "Conduct investigations of information security breaches to identify vulnerabilities and evaluate the damage."
+    },
+    {
+     "id": "21773",
+     "text": "Develop or install software, such as firewalls and data encryption programs, to protect sensitive information."
+    },
+    {
+     "id": "21777",
+     "text": "Oversee development of plans to safeguard computer files against accidental or unauthorized modification, destruction, or disclosure or to meet emergency data processing needs."
+    },
+    {
+     "id": "21775",
+     "text": "Identify or implement solutions to information security problems."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.06",
+   "title": "Digital Forensics Analysts",
+   "description": "Conduct investigations on computer-based crimes establishing documentary or physical evidence, such as digital media and logs associated with cyber intrusion incidents. Analyze digital evidence and investigate computer security incidents to derive information in support of system and network vulnerability mitigation. Preserve and present computer-related evidence in support of criminal, fraud, counterintelligence, or law enforcement investigations.",
+   "alt_titles": [
+    "Computer Forensics Analyst",
+    "Cyber Defense Analyst",
+    "Cyber Digital Forensics",
+    "Cyber Digital Media Analyst",
+    "Cyber Forensics Analyst",
+    "Cyber Intelligence Analyst",
+    "Cyber Threat Analyst",
+    "Cyber Threat Hunter",
+    "Cyber Threat Intelligence Analyst",
+    "Cybersecurity Analyst (Cyber Analyst)",
+    "Cybersecurity Engineer (Cyber Engineer)",
+    "Cybersecurity Incident Response Analyst (Cyber Incident Response Analyst)",
+    "Cybersecurity Specialist (Cyber Specialist)",
+    "Digital Analyst",
+    "Digital Computer Analyst",
+    "Digital Cyber Analyst",
+    "Digital Forensic Analyst",
+    "Digital Forensic Examiner",
+    "Digital Forensics Examiner",
+    "Digital Forensics Specialist",
+    "Digital Investigator",
+    "Digital Media Analyst",
+    "Incident Response Analyst",
+    "Insider Threat Analyst",
+    "Law Enforcement Counterintelligence Forensics Analyst",
+    "Legal Digital Analyst",
+    "Malware Analyst",
+    "Offensive Security Engineer",
+    "Security Analyst",
+    "Threat Analyst"
+   ],
+   "tasks": [
+    {
+     "id": "21792",
+     "text": "Duplicate digital evidence to use for data recovery and analysis procedures."
+    },
+    {
+     "id": "21799",
+     "text": "Preserve and maintain digital forensic evidence for analysis."
+    },
+    {
+     "id": "21786",
+     "text": "Adhere to legal policies and procedures related to handling digital media."
+    },
+    {
+     "id": "21804",
+     "text": "Write reports, sign affidavits, or give depositions for legal proceedings."
+    },
+    {
+     "id": "21797",
+     "text": "Perform forensic investigations of operating or file systems."
+    },
+    {
+     "id": "21789",
+     "text": "Create system images or capture network settings from information technology environments to preserve as evidence."
+    },
+    {
+     "id": "21795",
+     "text": "Maintain knowledge of laws, regulations, policies or other issuances pertaining to digital forensics or information privacy."
+    },
+    {
+     "id": "21805",
+     "text": "Write technical summaries to report findings."
+    },
+    {
+     "id": "21796",
+     "text": "Perform file signature analysis to verify files on storage media or discover potential hidden files."
+    },
+    {
+     "id": "21801",
+     "text": "Recover data or decrypt seized data."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.07",
+   "title": "Blockchain Engineers",
+   "description": "Maintain and support distributed and decentralized blockchain-based networks or block-chain applications such as cryptocurrency exchange, payment processing, document sharing, and digital voting. Design and deploy secure block-chain design patterns and solutions over geographically distributed networks using advanced technologies. May assist with infrastructure setup and testing for application transparency and security.",
+   "alt_titles": [
+    "Blockchain Analyst",
+    "Blockchain Architect",
+    "Blockchain Consultant",
+    "Blockchain Developer",
+    "Blockchain Software Developer",
+    "Blockchain Software Engineer",
+    "Blockchain Threat Investigator",
+    "Blockchain Web Designer",
+    "DLT Software Engineer (Distributed Ledger Technology Software Engineer)",
+    "Firmware Engineer"
+   ],
+   "tasks": [
+    {
+     "id": "21815",
+     "text": "Discuss and plan systems with solution architects, system engineers, or cybersecurity experts to meet customer requirements."
+    },
+    {
+     "id": "21819",
+     "text": "Implement catastrophic failure handlers to identify security breaches and prevent serious damage."
+    },
+    {
+     "id": "21821",
+     "text": "Test the security and performance of blockchain infrastructures."
+    },
+    {
+     "id": "21806",
+     "text": "Assess blockchain threats, such as untested code and unprotected keys."
+    },
+    {
+     "id": "21808",
+     "text": "Design and deploy blockchain design patterns to make transactions secure, transparent, and immutable."
+    },
+    {
+     "id": "21812",
+     "text": "Design and verify cryptographic protocols to protect private information."
+    },
+    {
+     "id": "21817",
+     "text": "Evaluate blockchain processes or risks based on security assessments or control matrix reviews."
+    },
+    {
+     "id": "21816",
+     "text": "Discuss data needs with engineers, product managers, or data scientists to identify blockchain requirements."
+    },
+    {
+     "id": "21807",
+     "text": "Automate the deployment of software updates over geographically distributed network nodes."
+    },
+    {
+     "id": "21814",
+     "text": "Develop a maintainable code base using object-oriented design principles, practices, or patterns."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.08",
+   "title": "Computer Systems Engineers/Architects",
+   "description": "Design and develop solutions to complex applications problems, system administration issues, or network concerns. Perform systems management and integration functions.",
+   "alt_titles": [
+    "Application Systems Architect",
+    "Cloud Architect",
+    "Cloud Engineer",
+    "Cloud Infrastructure Engineer",
+    "Cloud Platform Engineer",
+    "Cloud Software Engineer",
+    "Cloud Solution Architect",
+    "Computer Systems Architect",
+    "Data Platform Engineer",
+    "Enterprise Architect",
+    "Firmware Engineer",
+    "Information Architect",
+    "Infrastructure Engineer",
+    "IT Architect (Information Technology Architect)",
+    "IT Engineer (Information Technology Engineer)",
+    "Knowledge Architect",
+    "Machine Learning Engineer",
+    "Network Analyst",
+    "Network and Infrastructure Engineer",
+    "Network Engineer",
+    "Platform Engineer",
+    "Platform Software Engineer",
+    "Reliability Engineer",
+    "Software Systems Engineer",
+    "Solutions Architect",
+    "Solutions Engineer",
+    "Systems Application Engineer",
+    "Systems Architect",
+    "Systems Consultant",
+    "Systems Developer",
+    "Systems Engineer",
+    "Systems Requirements Planner",
+    "Target Developer",
+    "Technical Architect",
+    "Web Architect"
+   ],
+   "tasks": [
+    {
+     "id": "14666",
+     "text": "Communicate with staff or clients to understand specific system requirements."
+    },
+    {
+     "id": "14677",
+     "text": "Investigate system component suitability for specified purposes, and make recommendations regarding component use."
+    },
+    {
+     "id": "14674",
+     "text": "Provide customers or installation teams guidelines for implementing secure systems."
+    },
+    {
+     "id": "14689",
+     "text": "Direct the installation of operating systems, network or application software, or computer or network hardware."
+    },
+    {
+     "id": "14675",
+     "text": "Monitor system operation to detect potential problems."
+    },
+    {
+     "id": "14673",
+     "text": "Identify system data, hardware, or software components required to meet user needs."
+    },
+    {
+     "id": "14678",
+     "text": "Perform ongoing hardware and software maintenance operations, including installing or upgrading hardware or software."
+    },
+    {
+     "id": "14669",
+     "text": "Verify stability, interoperability, portability, security, or scalability of system architecture."
+    },
+    {
+     "id": "14686",
+     "text": "Research, test, or verify proper functioning of software patches and fixes."
+    },
+    {
+     "id": "14679",
+     "text": "Configure servers to meet functional specifications."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-1299.09",
+   "title": "Information Technology Project Managers",
+   "description": "Plan, initiate, and manage information technology (IT) projects. Lead and guide the work of technical staff. Serve as liaison between business and technical aspects of projects. Plan project stages and assess business implications for each stage. Monitor progress to assure deadlines, standards, and cost targets are met.",
+   "alt_titles": [
+    "Application Development Director",
+    "Application Manager",
+    "Cloud Product Director",
+    "Computer Project Manager",
+    "Cyber IT Knowledge Manager",
+    "Cybersecurity Project Manager",
+    "Cybersecurity Scrum Master",
+    "Data Center Product Director",
+    "Database Administration Project Manager",
+    "Database Development Project Manager",
+    "E-Business Project Manager",
+    "Information Support Project Manager",
+    "Information Systems Planner (IS Planner)",
+    "Information Systems Project Manager (IS Project Manager)",
+    "Infrastructure Project Manager",
+    "Interactive Media Project Manager",
+    "Internet Project Manager",
+    "IT Manager (Information Technology Manager)",
+    "IT Program Manager (Information Technology Program Manager)",
+    "IT Project Manager (Information Technology Project Manager)",
+    "IT Supervisor (Information Technology Supervisor)",
+    "Network Operations Project Manager",
+    "Network Services Project Manager",
+    "Planning Management IT Specialist (Planning Management Information Technology Specialist)",
+    "Programming Development Project Manager",
+    "Project Management IT Specialist (Project Management Information Technology Specialist)",
+    "Project Manager (PM)",
+    "Release Manager",
+    "Scrum Master",
+    "Software Development Project Manager",
+    "Software Project Manager",
+    "Systems Development Manager",
+    "Technical Manager",
+    "Technical Project Manager",
+    "Technology Manager",
+    "Technology Project Manager",
+    "Transition Program Manager",
+    "Web Site Project Manager",
+    "Website Project Manager"
+   ],
+   "tasks": [
+    {
+     "id": "16169",
+     "text": "Manage project execution to ensure adherence to budget, schedule, and scope."
+    },
+    {
+     "id": "16154",
+     "text": "Confer with project personnel to identify and resolve problems."
+    },
+    {
+     "id": "16157",
+     "text": "Monitor or track project milestones and deliverables."
+    },
+    {
+     "id": "16152",
+     "text": "Submit project deliverables, ensuring adherence to quality standards."
+    },
+    {
+     "id": "16155",
+     "text": "Assess current or future customer needs and priorities by communicating directly with customers, conducting surveys, or other methods."
+    },
+    {
+     "id": "16163",
+     "text": "Direct or coordinate activities of project personnel."
+    },
+    {
+     "id": "16162",
+     "text": "Identify need for initial or supplemental project resources."
+    },
+    {
+     "id": "16170",
+     "text": "Develop or update project plans for information technology projects including information such as project objectives, technologies, systems, information specifications, schedules, funding, and staffing."
+    },
+    {
+     "id": "16151",
+     "text": "Perform risk assessments to develop response strategies."
+    },
+    {
+     "id": "16168",
+     "text": "Prepare project status reports by collecting, analyzing, and summarizing information and trends."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2011.00",
+   "title": "Actuaries",
+   "description": "Analyze statistical data, such as mortality, accident, sickness, disability, and retirement rates and construct probability tables to forecast risk and liability for payment of future benefits. May ascertain insurance rates required and cash reserves necessary to ensure payment of future benefits.",
+   "alt_titles": [
+    "Actuarial Analyst",
+    "Actuarial Associate",
+    "Actuarial Consultant",
+    "Actuarial Mathematician",
+    "Actuarial Specialist",
+    "Actuary",
+    "Annuity Analyst",
+    "Consulting Actuary",
+    "Enrolled Actuary",
+    "Health Actuary",
+    "Insurance Actuary",
+    "Life Actuary",
+    "Pricing Actuary",
+    "Product Development Actuary",
+    "Reserving Actuary",
+    "Retirement Actuarial Analyst"
+   ],
+   "tasks": [
+    {
+     "id": "24015",
+     "text": "Analyze data to determine premium rates required and cash reserves and liabilities necessary to ensure payment of future benefits."
+    },
+    {
+     "id": "3501",
+     "text": "Analyze statistical information to estimate mortality, accident, sickness, disability, and retirement rates."
+    },
+    {
+     "id": "3503",
+     "text": "Collaborate with programmers, underwriters, accounts, claims experts, and senior management to help companies develop plans for new lines of business or improvements to existing business."
+    },
+    {
+     "id": "3509",
+     "text": "Determine policy contract provisions for each type of insurance."
+    },
+    {
+     "id": "3511",
+     "text": "Provide expertise to help financial institutions manage risks and maximize returns associated with investment products or credit offerings."
+    },
+    {
+     "id": "3505",
+     "text": "Testify before public agencies on proposed legislation affecting businesses."
+    },
+    {
+     "id": "3502",
+     "text": "Design, review, and help administer insurance, annuity and pension plans, determining financial soundness and calculating premiums."
+    },
+    {
+     "id": "3506",
+     "text": "Provide advice to clients on a contract basis, working as a consultant."
+    },
+    {
+     "id": "3504",
+     "text": "Determine, or help determine, company policy, and explain complex technical matters to company executives, government officials, shareholders, policyholders, or the public."
+    },
+    {
+     "id": "3508",
+     "text": "Construct probability tables for events such as fires, natural disasters, and unemployment, based on analysis of statistical data and other pertinent information."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2021.00",
+   "title": "Mathematicians",
+   "description": "Conduct research in fundamental mathematics or in application of mathematical techniques to science, management, and other fields. Solve problems in various fields using mathematical methods.",
+   "alt_titles": [
+    "Agent-Based Modeler",
+    "Algebraist",
+    "Applied Mathematician",
+    "Cipher Expert",
+    "Computational Mathematician",
+    "Computational Scientist",
+    "Cryptanalyst",
+    "Cryptographer",
+    "Cryptographic Vulnerability Analyst",
+    "Engineering Mathematician",
+    "Game Mathematician",
+    "Geometrician",
+    "Math Researcher (Mathematics Researcher)",
+    "Mathematician",
+    "Research Computing Specialist",
+    "Research Scientist",
+    "Researcher"
+   ],
+   "tasks": [
+    {
+     "id": "24002",
+     "text": "Mentor others on mathematical techniques."
+    },
+    {
+     "id": "7369",
+     "text": "Maintain knowledge in the field by reading professional journals, talking with other mathematicians, and attending professional conferences."
+    },
+    {
+     "id": "7374",
+     "text": "Develop new principles and new relationships between existing mathematical principles to advance mathematical science."
+    },
+    {
+     "id": "20191",
+     "text": "Disseminate research by writing reports, publishing papers, or presenting at professional conferences."
+    },
+    {
+     "id": "7372",
+     "text": "Assemble sets of assumptions, and explore the consequences of each set."
+    },
+    {
+     "id": "7370",
+     "text": "Perform computations and apply methods of numerical analysis to data."
+    },
+    {
+     "id": "7373",
+     "text": "Address the relationships of quantities, magnitudes, and forms through the use of numbers and symbols."
+    },
+    {
+     "id": "7376",
+     "text": "Conduct research to extend mathematical knowledge in traditional areas, such as algebra, geometry, probability, and logic."
+    },
+    {
+     "id": "7371",
+     "text": "Develop mathematical or statistical models of phenomena to be used for analysis or for computational simulation."
+    },
+    {
+     "id": "7367",
+     "text": "Apply mathematical theories and techniques to the solution of practical problems in business, engineering, the sciences, or other fields."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2031.00",
+   "title": "Operations Research Analysts",
+   "description": "Formulate and apply mathematical modeling and other optimizing methods to develop and interpret information that assists management with decisionmaking, policy formulation, or other managerial functions. May collect and analyze data and develop decision support software, services, or products. May develop and supply optimal time, cost, or logistics networks for program evaluation, review, or implementation.",
+   "alt_titles": [
+    "Advanced Analytics Associate",
+    "Analytical Strategist",
+    "Analytics Consultant",
+    "Business Analyst",
+    "Business Operations Analyst",
+    "Business Process Analyst",
+    "Continuous Improvement Specialist",
+    "Decision Analyst",
+    "Decision Support Analyst",
+    "File System Installer",
+    "Forms Analyst",
+    "Liaison Planner",
+    "Material Liaison",
+    "Methods Analyst",
+    "Methods Consultant",
+    "Methods Specialist",
+    "Office System Analyst",
+    "Operations Analyst (Ops Analyst)",
+    "Operations Research Analyst (Ops Research Analyst)",
+    "Operations Research Scientist (Ops Research Scientist)",
+    "Operations Specialist (Ops Specialist)",
+    "Operations Support Specialist (Ops Support Specialist)",
+    "Optimization Analyst",
+    "Policy Advisor",
+    "Policy Officer",
+    "Procedure Analyst",
+    "Procedure Writer",
+    "Process Analyst",
+    "Research Analyst",
+    "Research Assistant",
+    "Research Associate",
+    "Research Scientist",
+    "Research Specialist",
+    "Research Technician (Research Tech)",
+    "Researcher",
+    "Risk Analyst",
+    "Sales Operations Analyst (Sales Ops Analyst)",
+    "Standards Analyst",
+    "Systems Analyst",
+    "Systems Consultant"
+   ],
+   "tasks": [
+    {
+     "id": "20952",
+     "text": "Present the results of mathematical modeling and data analysis to management or other end users."
+    },
+    {
+     "id": "7382",
+     "text": "Define data requirements, and gather and validate information, applying judgment and statistical tests."
+    },
+    {
+     "id": "7380",
+     "text": "Perform validation and testing of models to ensure adequacy, and reformulate models, as necessary."
+    },
+    {
+     "id": "7384",
+     "text": "Prepare management reports defining and evaluating problems and recommending solutions."
+    },
+    {
+     "id": "7378",
+     "text": "Collaborate with others in the organization to ensure successful implementation of chosen problem solutions."
+    },
+    {
+     "id": "7377",
+     "text": "Formulate mathematical or simulation models of problems, relating constants and variables, restrictions, alternatives, conflicting objectives, and their numerical parameters."
+    },
+    {
+     "id": "7387",
+     "text": "Observe the current system in operation, and gather and analyze information about each of the component problems, using a variety of sources."
+    },
+    {
+     "id": "7379",
+     "text": "Analyze information obtained from management to conceptualize and define operational problems."
+    },
+    {
+     "id": "7383",
+     "text": "Study and analyze information about alternative courses of action to determine which plan will offer the best outcomes."
+    },
+    {
+     "id": "7381",
+     "text": "Collaborate with senior managers and decision makers to identify and solve a variety of problems and to clarify management objectives."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2041.00",
+   "title": "Statisticians",
+   "description": "Develop or apply mathematical or statistical theory and methods to collect, organize, interpret, and summarize numerical data to provide usable information. May specialize in fields such as biostatistics, agricultural statistics, business statistics, or economic statistics. Includes mathematical and survey statisticians.",
+   "alt_titles": [
+    "Analytical Statistician",
+    "Applied Scientist",
+    "Applied Statistician",
+    "Biometrician",
+    "Clinical Analyst",
+    "Data Analyst",
+    "Data Analyst Specialist",
+    "Data Analytics Specialist",
+    "Data Coordinator",
+    "Data Engineer",
+    "Data Manager",
+    "Data Modeler",
+    "Data Science Specialist",
+    "Data Specialist",
+    "Data Support Specialist",
+    "Database Analyst",
+    "Demographer",
+    "Education Research Analyst",
+    "Environmental Statistician",
+    "Financial Analyst",
+    "Mathematical Statistician",
+    "Psychometric Consultant",
+    "Quantitative Methodologist",
+    "Research Statistician",
+    "Sampling Expert",
+    "Sports Statistician",
+    "Statistical Analyst",
+    "Statistical Consultant",
+    "Statistical Data Analyst",
+    "Statistical Engineer",
+    "Statistical Programmer",
+    "Statistical Programming Analyst",
+    "Statistical Reporting Analyst",
+    "Statistical Research Analyst",
+    "Statistical Scientist",
+    "Statistician",
+    "Survey Statistician",
+    "Time Study Statistician",
+    "Trend Investigator"
+   ],
+   "tasks": [
+    {
+     "id": "8956",
+     "text": "Analyze and interpret statistical data to identify significant differences in relationships among sources of information."
+    },
+    {
+     "id": "8958",
+     "text": "Evaluate the statistical methods and procedures used to obtain data to ensure validity, applicability, efficiency, and accuracy."
+    },
+    {
+     "id": "8953",
+     "text": "Report results of statistical analyses, including information in the form of graphs, charts, and tables."
+    },
+    {
+     "id": "21100",
+     "text": "Determine whether statistical methods are appropriate, based on user needs or research questions of interest."
+    },
+    {
+     "id": "8957",
+     "text": "Prepare data for processing by organizing information, checking for inaccuracies, and adjusting and weighting the raw data."
+    },
+    {
+     "id": "8966",
+     "text": "Develop and test experimental designs, sampling techniques, and analytical methods."
+    },
+    {
+     "id": "8955",
+     "text": "Identify relationships and trends in data, as well as any factors that could affect the results of research."
+    },
+    {
+     "id": "20194",
+     "text": "Present statistical and nonstatistical results, using charts, bullets, and graphs, in meetings or conferences to audiences such as clients, peers, and students."
+    },
+    {
+     "id": "8961",
+     "text": "Design research projects that apply valid scientific techniques, and use information obtained from baselines or historical data to structure uncompromised and efficient analyses."
+    },
+    {
+     "id": "8965",
+     "text": "Adapt statistical methods to solve specific problems in many fields, such as economics, biology, and engineering."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2041.01",
+   "title": "Biostatisticians",
+   "description": "Develop and apply biostatistical theory and methods to the study of life sciences.",
+   "alt_titles": [
+    "Bioinformatics Scientist",
+    "Biomathematician",
+    "Biometrician",
+    "Biostatistical Consultant",
+    "Biostatistician",
+    "Clinical Biostatistician",
+    "NGS Biostatistician (Next-Generation Sequencing)",
+    "Postdoctoral Fellow",
+    "Research Biostatistician",
+    "Research Scientist",
+    "Statistical Programmer",
+    "Statistical Scientist"
+   ],
+   "tasks": [
+    {
+     "id": "16254",
+     "text": "Draw conclusions or make predictions, based on data summaries or statistical analyses."
+    },
+    {
+     "id": "16265",
+     "text": "Analyze clinical or survey data, using statistical approaches such as longitudinal analysis, mixed-effect modeling, logistic regression analyses, and model-building techniques."
+    },
+    {
+     "id": "16250",
+     "text": "Write detailed analysis plans and descriptions of analyses and findings for research protocols or reports."
+    },
+    {
+     "id": "16246",
+     "text": "Calculate sample size requirements for clinical studies."
+    },
+    {
+     "id": "16243",
+     "text": "Read current literature, attend meetings or conferences, and talk with colleagues to keep abreast of methodological or conceptual developments in fields such as biostatistics, pharmacology, life sciences, and social sciences."
+    },
+    {
+     "id": "16258",
+     "text": "Design research studies in collaboration with physicians, life scientists, or other professionals."
+    },
+    {
+     "id": "16252",
+     "text": "Prepare tables and graphs to present clinical data or results."
+    },
+    {
+     "id": "16249",
+     "text": "Write program code to analyze data with statistical analysis software."
+    },
+    {
+     "id": "16263",
+     "text": "Provide biostatistical consultation to clients or colleagues."
+    },
+    {
+     "id": "16262",
+     "text": "Review clinical or other medical research protocols and recommend appropriate statistical analyses."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2051.00",
+   "title": "Data Scientists",
+   "description": "Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming languages and visualization software. Apply data mining, data modeling, natural language processing, and machine learning to extract and analyze information from large structured and unstructured datasets. Visualize, interpret, and report data findings. May create dynamic data reports.",
+   "alt_titles": [
+    "Analytics Consultant",
+    "Applied Scientist",
+    "Data Analyst",
+    "Data Analytic Scientist",
+    "Data Analytics Scientist",
+    "Data Analytics Specialist",
+    "Data Architect",
+    "Data Consultant",
+    "Data Economist",
+    "Data Engineer",
+    "Data Management Scientist",
+    "Data Mining Analyst",
+    "Data Modeler",
+    "Data Quality Analyst",
+    "Data Science Engineer",
+    "Data Science Intern",
+    "Data Specialist",
+    "Machine Learning Data Scientist",
+    "Machine Learning Engineer",
+    "Machine Learning Scientist",
+    "Machine Learning Software Engineer",
+    "Marketing Data Scientist",
+    "Psychometric Consultant",
+    "Quantitative Methodologist",
+    "Quantitative Researcher",
+    "Research Analyst",
+    "Research Scientist",
+    "Statistical Analyst",
+    "Statistical Consultant"
+   ],
+   "tasks": [
+    {
+     "id": "21823",
+     "text": "Analyze, manipulate, or process large sets of data using statistical software."
+    },
+    {
+     "id": "21828",
+     "text": "Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software."
+    },
+    {
+     "id": "21837",
+     "text": "Test, validate, and reformulate models to ensure accurate prediction of outcomes of interest."
+    },
+    {
+     "id": "21829",
+     "text": "Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users."
+    },
+    {
+     "id": "21836",
+     "text": "Recommend data-driven solutions to key stakeholders."
+    },
+    {
+     "id": "21831",
+     "text": "Identify business problems or management objectives that can be addressed through data analysis."
+    },
+    {
+     "id": "21827",
+     "text": "Compare models using statistical performance metrics, such as loss functions or proportion of explained variance."
+    },
+    {
+     "id": "21826",
+     "text": "Clean and manipulate raw data using statistical software."
+    },
+    {
+     "id": "21833",
+     "text": "Identify solutions to business problems, such as budgeting, staffing, and marketing decisions, using the results of data analysis."
+    },
+    {
+     "id": "21824",
+     "text": "Apply feature selection algorithms to models predicting outcomes of interest, such as sales, attrition, and healthcare use."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2051.01",
+   "title": "Business Intelligence Analysts",
+   "description": "Produce financial and market intelligence by querying data repositories and generating periodic reports. Devise methods for identifying data patterns and trends in available information sources.",
+   "alt_titles": [
+    "Analytical Data Miner",
+    "Business Analyst",
+    "Business Consultant",
+    "Business Data Analyst",
+    "Business Database Analyst",
+    "Business Information Analyst",
+    "Business Intelligence Analyst (BI Analyst)",
+    "Business Intelligence Consultant (BI Consultant)",
+    "Business Intelligence Coordinator (BI Coordinator)",
+    "Business Intelligence Engineer",
+    "Business Intelligence Specialist (BI Specialist)",
+    "Business Process Analyst",
+    "Business Systems Analyst",
+    "Business Systems Consultant",
+    "Business Technology Consultant",
+    "Competitive Intelligence Analyst",
+    "Data Analyst",
+    "EDI Analyst (Electronic Data Interchange Analyst)",
+    "Information Analyst",
+    "Information Specialist",
+    "Intelligence Analyst",
+    "Market Intelligence Analyst",
+    "Market Intelligence Consultant",
+    "Marketing Database Analyst",
+    "Reporting Analyst",
+    "Reports Analyst",
+    "Strategic Business and Technology Intelligence Consultant"
+   ],
+   "tasks": [
+    {
+     "id": "16150",
+     "text": "Generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders."
+    },
+    {
+     "id": "16139",
+     "text": "Maintain or update business intelligence tools, databases, dashboards, systems, or methods."
+    },
+    {
+     "id": "16140",
+     "text": "Manage timely flow of business intelligence information to users."
+    },
+    {
+     "id": "16141",
+     "text": "Identify and analyze industry or geographic trends with business strategy implications."
+    },
+    {
+     "id": "16142",
+     "text": "Document specifications for business intelligence or information technology reports, dashboards, or other outputs."
+    },
+    {
+     "id": "16146",
+     "text": "Collect business intelligence data from available industry reports, public information, field reports, or purchased sources."
+    },
+    {
+     "id": "16145",
+     "text": "Conduct or coordinate tests to ensure that intelligence is consistent with defined needs."
+    },
+    {
+     "id": "16149",
+     "text": "Synthesize current business intelligence or trend data to support recommendations for action."
+    },
+    {
+     "id": "16148",
+     "text": "Analyze competitive market strategies through analysis of related product, market, or share trends."
+    },
+    {
+     "id": "16136",
+     "text": "Identify or monitor current and potential customers, using business intelligence tools."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2051.02",
+   "title": "Clinical Data Managers",
+   "description": "Apply knowledge of health care and database management to analyze clinical data, and to identify and report trends.",
+   "alt_titles": [
+    "Abstractor",
+    "Analyst",
+    "Application Analyst",
+    "Application Coordinator",
+    "Clinical Applications Director",
+    "Clinical Biostatistics Director",
+    "Clinical Data Abstractor",
+    "Clinical Data Analyst",
+    "Clinical Data Coordinator",
+    "Clinical Data Management Director (CDM Director)",
+    "Clinical Data Management Manager (CDM Manager)",
+    "Clinical Data Manager",
+    "Clinical Informatics Manager",
+    "Clinical Statistics Manager",
+    "Clinical Trials Data Coordinator",
+    "Data Coordinator",
+    "Data Deliverables Manager",
+    "Data Management Manager",
+    "Health Informatics Analyst",
+    "Inpatient Orders Analyst"
+   ],
+   "tasks": [
+    {
+     "id": "16281",
+     "text": "Design and validate clinical databases, including designing or testing logic checks."
+    },
+    {
+     "id": "16284",
+     "text": "Process clinical data, including receipt, entry, verification, or filing of information."
+    },
+    {
+     "id": "16280",
+     "text": "Generate data queries, based on validation checks or errors and omissions identified during data entry, to resolve identified problems."
+    },
+    {
+     "id": "16285",
+     "text": "Develop project-specific data management plans that address areas such as coding, reporting, or transfer of data, database locks, and work flow processes."
+    },
+    {
+     "id": "16279",
+     "text": "Monitor work productivity or quality to ensure compliance with standard operating procedures."
+    },
+    {
+     "id": "16268",
+     "text": "Prepare appropriate formatting to data sets as requested."
+    },
+    {
+     "id": "16286",
+     "text": "Design forms for receiving, processing, or tracking data."
+    },
+    {
+     "id": "16277",
+     "text": "Prepare data analysis listings and activity, performance, or progress reports."
+    },
+    {
+     "id": "16282",
+     "text": "Confer with end users to define or implement clinical system requirements such as data release formats, delivery schedules, and testing protocols."
+    },
+    {
+     "id": "16278",
+     "text": "Perform quality control audits to ensure accuracy, completeness, or proper usage of clinical systems and data."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "15-2099.00",
+   "title": "Mathematical Science Occupations, All Other",
+   "description": "All mathematical scientists not listed separately.",
+   "alt_titles": [
+    "Balance Engineer",
+    "Cryptanalyst",
+    "Cryptologist",
+    "Geometer",
+    "Geometrician",
+    "Harmonic Analyst",
+    "Mathematical Engineering Technician",
+    "Mathematical Scientist",
+    "Mathematics Technician",
+    "Research Analyst",
+    "Secret Code Expert",
+    "Weight Analyst"
+   ],
+   "tasks": [],
+   "work_styles": []
+  },
+  {
+   "code": "15-2099.01",
+   "title": "Bioinformatics Technicians",
+   "description": "Apply principles and methods of bioinformatics to assist scientists in areas such as pharmaceuticals, medical technology, biotechnology, computational biology, proteomics, computer information science, biology and medical informatics. Apply bioinformatics tools to visualize, analyze, manipulate or interpret molecular data. May build and maintain databases for processing and analyzing genomic or other biological information.",
+   "alt_titles": [
+    "Biocurator",
+    "Bioinformatics Analyst",
+    "Bioinformatics Data Analyst",
+    "Bioinformatics Research Technician",
+    "Bioinformatics Specialist",
+    "Biometrics Technician (Biometrics Tech)",
+    "Biotechnician",
+    "Field Data Technician (Field Data Tech)",
+    "Research Scientist",
+    "Research Specialist",
+    "Scientific Informatics Analyst"
+   ],
+   "tasks": [
+    {
+     "id": "17721",
+     "text": "Conduct quality analyses of data inputs and resulting analyses or predictions."
+    },
+    {
+     "id": "17710",
+     "text": "Confer with researchers, clinicians, or information technology staff to determine data needs and programming requirements and to provide assistance with database-related research activities."
+    },
+    {
+     "id": "17709",
+     "text": "Analyze or manipulate bioinformatics data using software packages, statistical applications, or data mining techniques."
+    },
+    {
+     "id": "17714",
+     "text": "Document all database changes, modifications, or problems."
+    },
+    {
+     "id": "17708",
+     "text": "Monitor database performance and perform any necessary maintenance, upgrades, or repairs."
+    },
+    {
+     "id": "17717",
+     "text": "Participate in the preparation of reports or scientific publications."
+    },
+    {
+     "id": "17716",
+     "text": "Maintain awareness of new and emerging computational methods and technologies."
+    },
+    {
+     "id": "17718",
+     "text": "Test new or updated software or tools and provide feedback to developers."
+    },
+    {
+     "id": "17722",
+     "text": "Confer with database users about project timelines and changes."
+    },
+    {
+     "id": "17711",
+     "text": "Create data management or error-checking procedures and user manuals."
+    }
+   ],
+   "work_styles": []
+  },
+  {
+   "code": "27-1024.00",
+   "title": "Graphic Designers",
+   "description": "Design or create graphics to meet specific commercial or promotional needs, such as packaging, displays, or logos. May use a variety of mediums to achieve artistic or decorative effects.",
+   "alt_titles": [
+    "Ad Designer (Advertising Designer)",
+    "Ad Layout Worker (Advertising Layout Worker)",
+    "Apparel Graphic Designer",
+    "Artist",
+    "Brand Designer",
+    "Catalogue Illustrator",
+    "Commercial Artist",
+    "Concept Artist",
+    "Creative Designer",
+    "Design Consultant",
+    "Designer",
+    "Digital Artist",
+    "Forms Designer",
+    "Graphic Art Designer",
+    "Graphic Artist",
+    "Graphic Design Coordinator",
+    "Graphic Designer",
+    "Graphics Coordinator",
+    "Graphics Specialist",
+    "Interface Designer",
+    "Label Maker",
+    "Layout Artist",
+    "Marketing Graphic Designer",
+    "Multimedia Designer",
+    "Multimedia Developer",
+    "Multimedia Specialist",
+    "Online Producer",
+    "Presentation Designer",
+    "Presentation Specialist",
+    "Production Artist",
+    "Production Designer",
+    "Production Graphic Designer",
+    "Publications Designer",
+    "Studio Designer",
+    "Technical Illustrator",
+    "Visual Designer",
+    "Visual Graphic Designer"
+   ],
+   "tasks": [
+    {
+     "id": "307",
+     "text": "Key information into computer equipment to create layouts for client or supervisor."
+    },
+    {
+     "id": "304",
+     "text": "Review final layouts and suggest improvements, as needed."
+    },
+    {
+     "id": "300",
+     "text": "Determine size and arrangement of illustrative material and copy, and select style and size of type."
+    },
+    {
+     "id": "306",
+     "text": "Develop graphics and layouts for product illustrations, company logos, and Web sites."
+    },
+    {
+     "id": "299",
+     "text": "Create designs, concepts, and sample layouts, based on knowledge of layout principles and esthetic design concepts."
+    },
+    {
+     "id": "23970",
+     "text": "Prepare digital files for printing."
+    },
+    {
+     "id": "305",
+     "text": "Confer with clients to discuss and determine layout design."
+    },
+    {
+     "id": "23971",
+     "text": "Research the target audience of projects."
+    },
+    {
+     "id": "303",
+     "text": "Draw and print charts, graphs, illustrations, and other artwork, using computer."
+    },
+    {
+     "id": "302",
+     "text": "Mark up, paste, and assemble final layouts to prepare layouts for printer."
+    }
+   ],
+   "work_styles": []
+  }
+ ],
+ "esco_skills": {
+  "Haskell": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+   "label": "Haskell",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Haskell."
+  },
+  "Typography": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/080a3bf6-c8e8-481e-b97e-8fbc964ebab7",
+   "label": "typography",
+   "description": "The procedure of arranging written texts for printing processes."
+  },
+  "Ruby": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+   "label": "Ruby (computer programming)",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Ruby."
+  },
+  "SASS": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5",
+   "label": "Sass",
+   "description": "The computer language Sass is a style sheet language that conveys the presentation of structured documents. These documents have to adhere to style sheets, a set of stylistic rules such as font, color and layout."
+  },
+  "Visual Basic": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+   "label": "Visual Basic",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Visual Basic."
+  },
+  "Adobe Photoshop": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0",
+   "label": "Adobe Photoshop",
+   "description": "The computer program Adobe Photoshop is a graphical ICT tool which enables digital editing and composition of graphics to generate both 2D raster or 2D vector graphics. It is developed by the software company Adobe."
+  },
+  "Customer Service": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/15a33d76-4640-438d-ae64-fdc0c1d3eebc",
+   "label": "customer service",
+   "description": "Processes and principles related to the customer, client, service user and to personal services; these may include procedures to evaluate customer's or service user's satisfaction."
+  },
+  "Java": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+   "label": "Java (computer programming)",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Java."
+  },
+  "Information Architecture": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/1bba98a7-92b9-450b-9235-e0c905f8f3c4",
+   "label": "information architecture",
+   "description": "The methods through which information is generated, structured, stored, maintained, linked, exchanged and used."
+  },
+  "Angular": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/1ffac4ac-fda7-407d-8ed1-ca8f4a8dc146",
+   "label": "Angular",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Angular."
+  },
+  "Embedded Systems": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d",
+   "label": "embedded systems",
+   "description": "The computer systems and components with a specialised and autonomous function within a larger system or machine such as embedded systems software architectures, embedded peripherals, design principles and development tools."
+  },
+  "Adobe Illustrator": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326",
+   "label": "Adobe Illustrator",
+   "description": "The computer program Adobe Illustrator CC is a graphical ICT tool which enables digital editing and composition of graphics to generate both 2D raster or 2D vector graphics. It is developed by the software company Adobe."
+  },
+  "Operations Management": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/2d140a3a-45a6-4248-80dd-b3760ebc9cc6",
+   "label": "operations management",
+   "description": "The backend business functions that are implemented with the aim of achieving the high efficiency and profitability within an organisation."
+  },
+  "Identity & Access Management": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/33efa504-2f26-424d-b662-cee77e6e9c93",
+   "label": "digital identity management",
+   "description": "The process of providing, managing, auditing and securing digital identities to facilitate and enable approved, authentic requests or connections to view company data, services, systems, networks, and assets."
+  },
+  "GIS": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/377861af-f966-4c87-a2db-7e99904312b9",
+   "label": "geographic information systems",
+   "description": "The tools involved in geographical mapping and positioning, such as GPS (global positioning systems), GIS (geographical information systems), and RS (remote sensing)."
+  },
+  "Photography": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/38509fa4-7c06-4a4b-9622-f521f03c37b8",
+   "label": "photography",
+   "description": "Art and practice of creating aesthetically appealing images by recording light or electromagnetic radiation."
+  },
+  "Machine Learning": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43",
+   "label": "machine learning",
+   "description": "The principles, methods and algorithms of machine learning, a subfield of artificial intelligence. Common machine learning models such as supervised or unsupervised models, semi- supervised models and reinforcement learning models."
+  },
+  "Change Management": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/3c03ee71-4a23-448f-b79e-81fd75d27dca",
+   "label": "apply change management",
+   "description": "Manage development within an organisation by anticipating changes and making managerial decisions to ensure that the members involved are as less disturbed as possible."
+  },
+  "JavaScript": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+   "label": "JavaScript",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in JavaScript."
+  },
+  "Electrical Engineering": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/3e40c7d0-0e36-4b33-bc33-0aa87eda0561",
+   "label": "electrical engineering",
+   "description": "The field of engineering that deals with the study and application of electricity, electronics, and electromagnetism."
+  },
+  "Perl": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+   "label": "Perl",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Perl."
+  },
+  "PHP": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+   "label": "PHP",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in PHP."
+  },
+  "Assembly": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+   "label": "Assembly (computer programming)",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Assembly."
+  },
+  "C#": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+   "label": "C#",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in C#."
+  },
+  "MySQL": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f",
+   "label": "MySQL",
+   "description": "The computer program MySQL is a tool for creating, updating and managing databases, currently developed by the software company Oracle."
+  },
+  "R": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+   "label": "R",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in R."
+  },
+  "Groovy": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+   "label": "Groovy",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Groovy."
+  },
+  "Social Media Marketing": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/5303169c-75d6-4751-9136-a4b88343388c",
+   "label": "social media management",
+   "description": "The planning, development, and implementation of strategies aimed at managing social media platforms, the publications, the social media management tools, and the image of organisations in them."
+  },
+  "Public Relations": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/5330b70e-16f5-43a7-a6de-18fd6a4bd063",
+   "label": "public relations",
+   "description": "The practice of managing all aspects of the image and perception of a company or individual among stakeholders and the society at large."
+  },
+  "ASP.NET": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+   "label": "ASP.NET",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in ASP.NET."
+  },
+  "SQL": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+   "label": "SQL",
+   "description": "The computer language SQL is a query language for retrieval of information from a database and of documents containing the needed information. It is developed by the American National Standards Institute and the International Organization for Standardization."
+  },
+  "Solidity": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/605399ce-4736-4b41-b41e-92ecf2139454",
+   "label": "Solidity",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Solidity."
+  },
+  "Business Analysis": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/633a3637-2c6b-40ae-ac38-289eb2a62aa6",
+   "label": "business analysis",
+   "description": "The research field which addresses the identification of business needs and problems and the determination of the solutions that would mitigate or prevent the smooth functioning of a business. Business analysis comprises IT solutions, market challenges, policy development and strategic matters."
+  },
+  "PLC": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/6468e5fb-f3be-4025-87be-4b6556755c61",
+   "label": "programmable logic controller",
+   "description": "Programmable logic controllers or PLC's are computer control systems used for the monitoring and control of input and output as well as the automation of electromechanical processes."
+  },
+  "WordPress": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+   "label": "WordPress",
+   "description": "The open-source web-based software systems used for creating, editing, publishing and archiving blogs, articles, web pages or press releases which are mostly managed by users with limited web programming knowledge."
+  },
+  "Risk Management": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/6eff134b-e34f-4d6e-a6e8-5e47cf2228d0",
+   "label": "risk management",
+   "description": "The process of identifying, assessing, and prioritising of all types of risks and where they could come from, such as natural causes, legal changes, or uncertainty in any given context, and the methods for dealing with risks effectively."
+  },
+  "Ansible": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+   "label": "Ansible",
+   "description": "The tool Ansible is a software program to perform configuration identification, control, status accounting and audit."
+  },
+  "Project Management": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+   "label": "project management",
+   "description": "The discipline of project management, the activities which comprise this area and the variables implied in it, such as time, resources, requirements, deadlines, and responding to unexpected events."
+  },
+  "UML": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/7193cb6d-8334-494f-86e5-21e6d03a47c3",
+   "label": "unified modelling language",
+   "description": "The general-purpose modelling language used in software development to offer a standard visualisation of system designs."
+  },
+  "Adobe Creative Suite": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/719d8699-a221-4b5a-8fc3-68a8645cbe03",
+   "label": "adobe creative suite",
+   "description": "The set of software applications that are used to create visual content for personal or business use. Examples of items that can be generated are flyers, brochures, books, websites and videos."
+  },
+  "NoSQL": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+   "label": "NoSQL",
+   "description": "The Not Only SQL non-relational database used for creating, updating and managing large amounts of unstructured data stored in the cloud."
+  },
+  "Computer Vision": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669",
+   "label": "computer vision",
+   "description": "The definition and functioning of computer vision. Computer vision tools to allow computers to extract information from digital images such as photographs or video. Areas of application to solve real-world problems like security, autonomous driving, robotic manufacturing and inspection, digital image classification, medical image processing and diagnosis, and others."
+  },
+  "Statistics": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+   "label": "statistics",
+   "description": "The study of statistical theory, methods and practices such as collection, organisation, analysis, interpretation and presentation of data. It deals with all aspects of data including the planning of data collection in terms of the design of surveys and experiments in order to forecast and plan work-related activities."
+  },
+  "Graphic Design": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/7fb699d9-182a-430e-b7a0-6d8ed05c284b",
+   "label": "graphic design",
+   "description": "The techniques to create a visual representation of ideas and messages."
+  },
+  "Cybersecurity": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44",
+   "label": "cyber security",
+   "description": "The methods and best practices that protect ICT systems, networks, computers, devices, services, processes and people against unauthorised access, modification and/or denial of service of assets."
+  },
+  "Civil Engineering": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/82887396-e5bf-4306-af51-3fe8d82790b2",
+   "label": "civil engineering",
+   "description": "The engineering discipline that studies the design, construction and maintenance of naturally built works such as roads, buildings, and canals."
+  },
+  "TypeScript": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+   "label": "TypeScript",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in TypeScript."
+  },
+  "Market Research": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/8770350e-746f-4adb-9556-18ca68104be6",
+   "label": "market research",
+   "description": "The processes, techniques, and purposes comprised in the first step for developing marketing strategies such as the collection of information about customers and the definition of segments and targets."
+  },
+  "Financial Analysis": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/99571e68-801f-49af-a897-5f75996642e1",
+   "label": "financial analysis",
+   "description": "The process of assessing the financial possibilities, means, and status of an organisation or individual by analysing financial statements and reports in order to make well informed business or financial decisions."
+  },
+  "Objective-C": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+   "label": "Objective-C",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Objective-C."
+  },
+  "PostgreSQL": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996",
+   "label": "PostgreSQL",
+   "description": "The computer program PostgreSQL is a free and open-source software tool for creating, updating and managing databases, developed by the PostgreSQL Global Development Group."
+  },
+  "Blockchain": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/afa14e38-5973-4cce-a077-f796c1ced2cc",
+   "label": "blockchain",
+   "description": "A decentralised, public and distributed digital ledger that is employed to record transactions between many computers. It guarantees that the records cannot be modified retroactively without the consensus of the entire network namely all of the subsequent blocks in the chain."
+  },
+  "C++": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+   "label": "C++",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in C++."
+  },
+  "Cloud Computing": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+   "label": "cloud technologies",
+   "description": "The technologies which enable access to hardware, software, data and services through remote servers and software networks irrespective of their location and architecture."
+  },
+  "Swift": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+   "label": "Swift (computer programming)",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Swift."
+  },
+  "SQL Server": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+   "label": "SQL Server",
+   "description": "The computer program SQL Server is a tool for creating, updating and managing databases, developed by the software company Microsoft."
+  },
+  "MATLAB": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+   "label": "MATLAB",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in MATLAB."
+  },
+  "Python": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+   "label": "Python (computer programming)",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Python."
+  },
+  "iOS": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/ce26e71f-2d47-474e-89b6-7920931ac4fc",
+   "label": "iOS",
+   "description": "The system software iOS consists of features, restrictions, architectures and other characteristics of operating systems designed to run on mobile devices."
+  },
+  "Android": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/d8829a1d-dbde-435b-b921-29d6462f35c9",
+   "label": "Android (mobile operating systems)",
+   "description": "The system software Android consists of features, restrictions, architectures and other characteristics of operating systems designed to run on mobile devices."
+  },
+  "Interaction Design": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/de0be6e8-644c-4cc9-9c8d-925dd98dda56",
+   "label": "software interaction design",
+   "description": "The methodologies for designing interaction between users and a software product or service to satisfy the needs and preferences of most of the people who will interface with the product and to simplify the communication between product and user such as Goal-oriented design."
+  },
+  "COBOL": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+   "label": "COBOL",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in COBOL."
+  },
+  "Design Thinking": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/df64a7cc-2e96-4304-95d3-56fe0ac2dd39",
+   "label": "design thinking",
+   "description": "The process used to identify creative solutions to problem solving, by putting the user at its core. The five stages approach-empathise, define, ideate, prototype and test-are meant to challenge assumptions and iterate solutions that are better suited to the needs of the user."
+  },
+  "HR Management": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/e437eba1-3e22-41f2-8703-741e94785cba",
+   "label": "human resource management",
+   "description": "The function in an organisation concerned with the recruitment of employees and the optimisation of employee performance."
+  },
+  "Hadoop": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/e46291c7-52b9-4174-bd59-178884861038",
+   "label": "Hadoop",
+   "description": "The open-source data storing, analysis and processing framework which consists mainly in the MapReduce and Hadoop distributed file system (HDFS) components and it is used to provide support for managing and analysing large datasets."
+  },
+  "CSS": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+   "label": "CSS",
+   "description": "The computer language CSS is a style sheet language that conveys the presentation of structured documents. These documents have to adhere to style sheets, a set of stylistic rules such as font, color and layout."
+  },
+  "Robotics": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/e87ec79a-c9ff-46f5-84fa-7a0f394cdf40",
+   "label": "robotics",
+   "description": "The branch of engineering that involves the design, operation, manufacture, and application of robots. Robotics is part of mechanical engineering, electrical engineering, and computer science and overlaps with mechatronics and automation engineering."
+  },
+  "Accounting": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/ecc18804-a466-40d9-98b4-fba5cd67dd4b",
+   "label": "accounting",
+   "description": "The documentation and processing of data regarding financial activities."
+  },
+  "Deep Learning": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080",
+   "label": "deep learning",
+   "description": "The principles, methods and algorithms of deep learning, a subfield of artificial intelligence and machine learning. Common neural networks like perceptrons, feed-forward, backpropagation, and convolutional and recurrent neural networks."
+  },
+  "SEO": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/eda4d727-4374-49af-ace4-118c7c906835",
+   "label": "search engine optimisation",
+   "description": "The marketing approach which promotes webpage presentation by affecting the specific structures of the website which impact its visibility in unpaid search results."
+  },
+  "Data Science": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01",
+   "label": "data science",
+   "description": "The field of study that deals with big amount of data using AI techniques such as machine learning algorithms to predict patterns and obtain useful information to make business decisions."
+  },
+  "IoT": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/f049d050-12da-4e40-813a-2b5eb6df6b51",
+   "label": "Internet of Things",
+   "description": "The general principles, categories, requirements, limitations and vulnerabilities of smart connected devices (most of them with intended internet connectivity)."
+  },
+  "DevOps": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+   "label": "DevOps",
+   "description": "The DevOps development approach is a methodology to design software systems and applications focused on the collaboration and between software programmers and other ICT professionals and automation."
+  },
+  "Jenkins": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+   "label": "Jenkins (tools for software configuration management)",
+   "description": "The tool Jenkins is a software program to perform configuration identification, control, status accounting and audit of software during its development and maintenance."
+  },
+  "System Design": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9",
+   "label": "system design",
+   "description": "The process of defining the architecture for different components and modules of a system, as well as the relevant data, for satisfying specific requirements."
+  },
+  "Vendor Management": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/fe1ec582-d63b-466c-9149-e7fc4fe93e22",
+   "label": "supplier management",
+   "description": "The methods and techniques to ensure that external services and configuration items, which are necessary for the service delivery, are available as requested and as agreed at the service level."
+  },
+  "Scala": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+   "label": "Scala",
+   "description": "The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in Scala."
+  },
+  "NLP": {
+   "source": "ESCO v1.2.1",
+   "id": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a",
+   "label": "natural language processing",
+   "description": "The technologies which enable ICT devices to understand and interact with users through human language."
+  }
+ }
+}

@@ -18,8 +18,8 @@ export default function CTAAccount() {
       <div className="p-3">
         <div className="overflow-hidden rounded-[16px] shadow-sm">
           <img
-            src="/CTAImage.png"
-            alt="CTA Image"
+            src="/illustrations/cta.svg"
+            alt="A job card showing a 92% skill match"
             className="h-48 w-full object-cover transform hover:scale-105 transition-transform duration-500"
           />
         </div>

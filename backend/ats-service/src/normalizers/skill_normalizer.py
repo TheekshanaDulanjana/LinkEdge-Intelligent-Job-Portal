@@ -14,7 +14,16 @@ class SkillNormalizer:
         cleaned = raw.strip().lower()
         cleaned = re.sub(r"[^\w\s.#+\-/]", "", cleaned).strip()
         cleaned = re.sub(r"\s+", " ", cleaned)
-        return _ALIAS_TO_CANONICAL.get(cleaned, raw.strip().title())
+        if cleaned in _ALIAS_TO_CANONICAL:
+            return _ALIAS_TO_CANONICAL[cleaned]
+        # not in the curated taxonomy: try the full ESCO / O*NET layer, else keep the typed name
+        from src.taxonomy.extended_skills import extended_skills
+        return extended_skills.canonical_for(cleaned) or raw.strip().title()
+
+    def standard_ref(self, canonical: str) -> dict | None:
+        """Published-standard reference (ESCO / O*NET / Lightcast) for a canonical skill, or None if custom."""
+        from src.taxonomy.standard_skills import get_standard_ref
+        return get_standard_ref(canonical)
 
     def normalize_skills_list(self, skills: list[str]) -> list[str]:
         """Normalize a list and remove duplicates while preserving order."""

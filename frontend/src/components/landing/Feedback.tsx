@@ -17,7 +17,7 @@ function Card({ item }: { item: Testimonial }) {
   return (
     <figure className="w-[300px] sm:w-[360px] h-[250px] shrink-0 rounded-2xl bg-white border border-sky-100 shadow-md p-5 sm:p-6 flex flex-col gap-4">
       <div className="flex items-center justify-between gap-3">
-        <span className="text-[11px] font-bold tracking-wider uppercase px-2.5 py-1 rounded-full bg-sky-50 text-[#0F9DE4] border border-sky-100 truncate">
+        <span className="text-[11px] font-bold tracking-wider uppercase px-2.5 py-1 rounded-full bg-sky-50 text-sky-700 border border-sky-100 truncate">
           {item.category}
         </span>
         <Quote className="w-5 h-5 text-[#0F9DE4]/60 rotate-180 shrink-0" aria-hidden />

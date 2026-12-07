@@ -1,7 +1,6 @@
-import { PrismaClient } from '@prisma/client';
 import { APPLICATION_LIST_SELECT } from '../lib/select';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 export const applicationRepository = {
 

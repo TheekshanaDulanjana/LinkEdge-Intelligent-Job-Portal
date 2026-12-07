@@ -5,7 +5,7 @@ import path from 'path';
 import fs from 'fs';
 
 const router = Router();
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 function auth(req: any, res: Response, next: any): void {
   const token = req.headers.authorization?.split(' ')[1];

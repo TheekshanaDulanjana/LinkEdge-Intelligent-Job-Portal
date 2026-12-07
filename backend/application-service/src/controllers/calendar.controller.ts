@@ -1,7 +1,6 @@
 import { Response } from 'express';
-import { PrismaClient } from '@prisma/client';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 async function getCompanyId(req: any): Promise<string | null> {
   const company = await prisma.company.findFirst({

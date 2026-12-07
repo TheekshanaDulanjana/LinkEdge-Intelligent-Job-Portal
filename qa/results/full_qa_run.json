@@ -1,0 +1,3352 @@
+{
+ "ran_at": "2026-12-07 21:09:50",
+ "seconds": 265,
+ "cases": [
+  {
+   "id": "REG-001",
+   "feature": "F01 Registration",
+   "title": "Seeker registers with valid data",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Seeker registers with valid data",
+   "data": "",
+   "expected": "201 and account created (unverified)",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-002",
+   "feature": "F01 Registration",
+   "title": "Company registers with valid data",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Company registers with valid data",
+   "data": "",
+   "expected": "201",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-003",
+   "feature": "F01 Registration",
+   "title": "Duplicate e-mail is refused",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Duplicate e-mail is refused",
+   "data": "",
+   "expected": "409",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-004",
+   "feature": "F01 Registration",
+   "title": "Duplicate e-mail differing only by letter case is refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Duplicate e-mail differing only by letter case is refused",
+   "data": "",
+   "expected": "409 (e-mail normalised to lower case)",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-005",
+   "feature": "F01 Registration",
+   "title": "Invalid e-mail rejected (no @)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid e-mail rejected (no @)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-006",
+   "feature": "F01 Registration",
+   "title": "Invalid e-mail rejected (no TLD)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid e-mail rejected (no TLD)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-007",
+   "feature": "F01 Registration",
+   "title": "Invalid e-mail rejected (empty)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid e-mail rejected (empty)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-008",
+   "feature": "F01 Registration",
+   "title": "Invalid e-mail rejected (254+ chars)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid e-mail rejected (254+ chars)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-009",
+   "feature": "F01 Registration",
+   "title": "Weak/invalid password rejected (7 chars)",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Weak/invalid password rejected (7 chars)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-010",
+   "feature": "F01 Registration",
+   "title": "Weak/invalid password rejected (no digit)",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Weak/invalid password rejected (no digit)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-011",
+   "feature": "F01 Registration",
+   "title": "Weak/invalid password rejected (no letter)",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Weak/invalid password rejected (no letter)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-012",
+   "feature": "F01 Registration",
+   "title": "Weak/invalid password rejected (>72 chars)",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Weak/invalid password rejected (>72 chars)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-013",
+   "feature": "F01 Registration",
+   "title": "Password boundary: exactly 8 chars with letter+digit is accepted",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Password boundary: exactly 8 chars with letter+digit is accepted",
+   "data": "",
+   "expected": "201",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-014",
+   "feature": "F01 Registration",
+   "title": "Password and confirmation mismatch rejected",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Password and confirmation mismatch rejected",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-015",
+   "feature": "F01 Registration",
+   "title": "Invalid full name rejected (1 char)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid full name rejected (1 char)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-016",
+   "feature": "F01 Registration",
+   "title": "Invalid full name rejected (digits)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid full name rejected (digits)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-017",
+   "feature": "F01 Registration",
+   "title": "Invalid full name rejected (HTML)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid full name rejected (HTML)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-018",
+   "feature": "F01 Registration",
+   "title": "Invalid full name rejected (81 chars)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid full name rejected (81 chars)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-019",
+   "feature": "F01 Registration",
+   "title": "Unicode (Sinhala/Tamil) full name is accepted",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Unicode (Sinhala/Tamil) full name is accepted",
+   "data": "",
+   "expected": "201",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-020",
+   "feature": "F01 Registration",
+   "title": "Invalid phone rejected",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Invalid phone rejected",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-021",
+   "feature": "F01 Registration",
+   "title": "Company name with only symbols rejected",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Company name with only symbols rejected",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-022",
+   "feature": "F01 Registration",
+   "title": "Company website must be http(s)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Company website must be http(s)",
+   "data": "",
+   "expected": "400 for javascript:, 201 for https",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-023",
+   "feature": "F01 Registration",
+   "title": "SQL-injection style e-mail/name does not cause a 5xx",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "SQL-injection style e-mail/name does not cause a 5xx",
+   "data": "",
+   "expected": "400, never 500",
+   "automated": "Yes"
+  },
+  {
+   "id": "REG-024",
+   "feature": "F01 Registration",
+   "title": "Mass-assignment: role/isEmailVerified in body is ignored",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Mass-assignment: role/isEmailVerified in body is ignored",
+   "data": "",
+   "expected": "Account is SEEKER and unverified",
+   "automated": "Yes"
+  },
+  {
+   "id": "VER-001",
+   "feature": "F02 Email verification",
+   "title": "Login before verifying e-mail is refused",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Login before verifying e-mail is refused",
+   "data": "",
+   "expected": "401/403",
+   "automated": "Yes"
+  },
+  {
+   "id": "VER-002",
+   "feature": "F02 Email verification",
+   "title": "Correct 6-digit code verifies the account and login works",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Correct 6-digit code verifies the account and login works",
+   "data": "",
+   "expected": "verify 200, then login 200 with token",
+   "automated": "Yes"
+  },
+  {
+   "id": "VER-003",
+   "feature": "F02 Email verification",
+   "title": "Wrong code is refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Wrong code is refused",
+   "data": "",
+   "expected": "400/401",
+   "automated": "Yes"
+  },
+  {
+   "id": "VER-004",
+   "feature": "F02 Email verification",
+   "title": "Non 6-digit code format rejected",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Non 6-digit code format rejected",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "VER-005",
+   "feature": "F02 Email verification",
+   "title": "Expired code is refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Expired code is refused",
+   "data": "",
+   "expected": "400/401/410",
+   "automated": "Yes"
+  },
+  {
+   "id": "VER-006",
+   "feature": "F02 Email verification",
+   "title": "Resend verification for unknown e-mail does not reveal account existence",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Resend verification for unknown e-mail does not reveal account existence",
+   "data": "",
+   "expected": "same generic response (no 404 vs 200 difference)",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-001",
+   "feature": "F03 Login and session",
+   "title": "Seeker logs in with valid credentials",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Seeker logs in with valid credentials",
+   "data": "",
+   "expected": "200 + access token",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-002",
+   "feature": "F03 Login and session",
+   "title": "Company logs in with valid credentials",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Company logs in with valid credentials",
+   "data": "",
+   "expected": "200 + token",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-003",
+   "feature": "F03 Login and session",
+   "title": "Wrong password refused with a generic message",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Wrong password refused with a generic message",
+   "data": "",
+   "expected": "401, message does not say which field was wrong",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-004",
+   "feature": "F03 Login and session",
+   "title": "Unknown e-mail and wrong password give the same response (no user enumeration)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Unknown e-mail and wrong password give the same response (no user enumeration)",
+   "data": "",
+   "expected": "Same status and message",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-005",
+   "feature": "F03 Login and session",
+   "title": "Empty body / missing password rejected",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Empty body / missing password rejected",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-006",
+   "feature": "F03 Login and session",
+   "title": "SQL injection in login fields does not authenticate",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "SQL injection in login fields does not authenticate",
+   "data": "",
+   "expected": "400/401, never 200/500",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-007",
+   "feature": "F03 Login and session",
+   "title": "Repeated wrong passwords are throttled (5 failures -> LOGIN_LOCKED 429)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Repeated wrong passwords are throttled (5 failures -> LOGIN_LOCKED 429)",
+   "data": "",
+   "expected": "429 LOGIN_LOCKED within 7 failed attempts; correct password also blocked while locked",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-008",
+   "feature": "F03 Login and session",
+   "title": "/auth/me returns the logged-in user",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "/auth/me returns the logged-in user",
+   "data": "",
+   "expected": "200 with matching e-mail",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-009",
+   "feature": "F03 Login and session",
+   "title": "Protected endpoint without token is refused",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Protected endpoint without token is refused",
+   "data": "",
+   "expected": "401",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-010",
+   "feature": "F03 Login and session",
+   "title": "Tampered / garbage / 'alg:none' JWT is refused",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Tampered / garbage / 'alg:none' JWT is refused",
+   "data": "",
+   "expected": "401",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-011",
+   "feature": "F03 Login and session",
+   "title": "Expired token is refused",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Sign a token with a past exp using the wrong secret",
+   "data": "",
+   "expected": "401",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-012",
+   "feature": "F03 Login and session",
+   "title": "Server-side logout / token revocation for seekers and companies",
+   "type": "Functional",
+   "priority": "P3",
+   "steps": "Server-side logout / token revocation for seekers and companies",
+   "data": "",
+   "expected": "Logout endpoint invalidates the token (or limitation documented)",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-013",
+   "feature": "F03 Login and session",
+   "title": "Suspended account cannot log in",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Suspended account cannot log in",
+   "data": "",
+   "expected": "403",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-014",
+   "feature": "F03 Login and session",
+   "title": "Login response never contains the password hash",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Login response never contains the password hash",
+   "data": "",
+   "expected": "no passwordHash/verificationCode/resetToken in any auth response",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-015",
+   "feature": "F03 Login and session",
+   "title": "Rate limit on login endpoint",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "QA stack raises the limit to 1000 for testing, so this is verified in the dev configuration review",
+   "data": "",
+   "expected": "429 after many rapid attempts",
+   "automated": "Yes"
+  },
+  {
+   "id": "PWD-001",
+   "feature": "F04 Password reset and change",
+   "title": "Forgot-password for unknown e-mail gives the same response as a known one",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Forgot-password for unknown e-mail gives the same response as a known one",
+   "data": "",
+   "expected": "same status",
+   "automated": "Yes"
+  },
+  {
+   "id": "PWD-002",
+   "feature": "F04 Password reset and change",
+   "title": "Reset with valid token sets a new password and old one stops working",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Reset with valid token sets a new password and old one stops working",
+   "data": "",
+   "expected": "200; old pwd 401; new pwd 200",
+   "automated": "Yes"
+  },
+  {
+   "id": "PWD-003",
+   "feature": "F04 Password reset and change",
+   "title": "Reset token is single-use",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Reset token is single-use",
+   "data": "",
+   "expected": "second use refused",
+   "automated": "Yes"
+  },
+  {
+   "id": "PWD-004",
+   "feature": "F04 Password reset and change",
+   "title": "Expired reset token refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Expired reset token refused",
+   "data": "",
+   "expected": "400/401/410",
+   "automated": "Yes"
+  },
+  {
+   "id": "PWD-005",
+   "feature": "F04 Password reset and change",
+   "title": "Reset with weak new password refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Reset with weak new password refused",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "PWD-006",
+   "feature": "F04 Password reset and change",
+   "title": "Logged-in seeker/company can change their password (needs current password)",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Logged-in seeker/company can change their password (needs current password)",
+   "data": "",
+   "expected": "Endpoint exists; wrong current password refused; correct one accepted",
+   "automated": "Yes"
+  },
+  {
+   "id": "LOG-016",
+   "feature": "F04 Password reset and change",
+   "title": "Access token is short-lived (<= 30 min) and a refresh token is issued",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Access token is short-lived (<= 30 min) and a refresh token is issued",
+   "data": "",
+   "expected": "exp - iat <= 1800 s",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-001",
+   "feature": "F05 Job postings",
+   "title": "Company creates a job with valid data",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Company creates a job with valid data",
+   "data": "",
+   "expected": "201 and job returned",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-002",
+   "feature": "F05 Job postings",
+   "title": "Seeker cannot create a job",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Seeker cannot create a job",
+   "data": "",
+   "expected": "403",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-003",
+   "feature": "F05 Job postings",
+   "title": "Anonymous cannot create a job",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Anonymous cannot create a job",
+   "data": "",
+   "expected": "401",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-004",
+   "feature": "F05 Job postings",
+   "title": "Job validation: title 2 chars",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: title 2 chars",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-005",
+   "feature": "F05 Job postings",
+   "title": "Job validation: title 101 chars",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: title 101 chars",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-006",
+   "feature": "F05 Job postings",
+   "title": "Job validation: description under 20",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: description under 20",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-007",
+   "feature": "F05 Job postings",
+   "title": "Job validation: empty location",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: empty location",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-008",
+   "feature": "F05 Job postings",
+   "title": "Job validation: bad job type",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: bad job type",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-009",
+   "feature": "F05 Job postings",
+   "title": "Job validation: deadline in the past",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: deadline in the past",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-010",
+   "feature": "F05 Job postings",
+   "title": "Job validation: invalid date",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: invalid date",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-011",
+   "feature": "F05 Job postings",
+   "title": "Job validation: deadline > 2 years",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: deadline > 2 years",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-012",
+   "feature": "F05 Job postings",
+   "title": "Job validation: min salary above max",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: min salary above max",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-013",
+   "feature": "F05 Job postings",
+   "title": "Job validation: negative salary",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: negative salary",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-014",
+   "feature": "F05 Job postings",
+   "title": "Job validation: skill 41 chars",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: skill 41 chars",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-015",
+   "feature": "F05 Job postings",
+   "title": "Job validation: 31 skills",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: 31 skills",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-016",
+   "feature": "F05 Job postings",
+   "title": "Job validation: no requirements at all",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: no requirements at all",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-017",
+   "feature": "F05 Job postings",
+   "title": "Job validation: min match > 90",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job validation: min match > 90",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-018",
+   "feature": "F05 Job postings",
+   "title": "Title boundary: exactly 3 and 100 chars are accepted",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Title boundary: exactly 3 and 100 chars are accepted",
+   "data": "",
+   "expected": "201",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-019",
+   "feature": "F05 Job postings",
+   "title": "Draft job is not visible in the public list",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Draft job is not visible in the public list",
+   "data": "",
+   "expected": "draft hidden from anonymous listing",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-020",
+   "feature": "F05 Job postings",
+   "title": "Public job list works without login and paginates",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Public job list works without login and paginates",
+   "data": "",
+   "expected": "200 and a list",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-021",
+   "feature": "F05 Job postings",
+   "title": "Job search by keyword returns only matching jobs",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Job search by keyword returns only matching jobs",
+   "data": "",
+   "expected": "results contain the keyword",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-022",
+   "feature": "F05 Job postings",
+   "title": "Search handles SQL/regex/very long input safely",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Search handles SQL/regex/very long input safely",
+   "data": "",
+   "expected": "no 500",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-023",
+   "feature": "F05 Job postings",
+   "title": "Get one job by id; unknown / malformed id handled",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Get one job by id; unknown / malformed id handled",
+   "data": "",
+   "expected": "200; 404/400 for bad id",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-024",
+   "feature": "F05 Job postings",
+   "title": "Company B cannot edit or delete company A's job (IDOR)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Company B cannot edit or delete company A's job (IDOR)",
+   "data": "",
+   "expected": "403/404",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-025",
+   "feature": "F05 Job postings",
+   "title": "Owner can change job status; invalid status refused",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Owner can change job status; invalid status refused",
+   "data": "",
+   "expected": "200 / 400",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-026",
+   "feature": "F05 Job postings",
+   "title": "XSS payload in title/description is stored as text or rejected, never executed",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "XSS payload in title/description is stored as text or rejected, never executed",
+   "data": "",
+   "expected": "response is JSON text; payload not executable",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-027",
+   "feature": "F05 Job postings",
+   "title": "Public job response for non-owners hides private fields",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Public job response for non-owners hides private fields",
+   "data": "",
+   "expected": "no internal fields (autoScreen/minMatchScore/companyId internals)",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-028",
+   "feature": "F05 Job postings",
+   "title": "Portal stats endpoint public and sane",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Portal stats endpoint public and sane",
+   "data": "",
+   "expected": "200 with numeric counts",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-001",
+   "feature": "F06 Applications",
+   "title": "Seeker applies with a PDF CV and AI-notice accepted",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Seeker applies with a PDF CV and AI-notice accepted",
+   "data": "",
+   "expected": "201",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-002",
+   "feature": "F06 Applications",
+   "title": "Applying without accepting the AI notice is refused",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Applying without accepting the AI notice is refused",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-003",
+   "feature": "F06 Applications",
+   "title": "Duplicate application to the same job refused",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Duplicate application to the same job refused",
+   "data": "",
+   "expected": "409",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-004",
+   "feature": "F06 Applications",
+   "title": "Company users cannot apply",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Company users cannot apply",
+   "data": "",
+   "expected": "403",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-005",
+   "feature": "F06 Applications",
+   "title": "Anonymous cannot apply",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Anonymous cannot apply",
+   "data": "",
+   "expected": "401",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-006",
+   "feature": "F06 Applications",
+   "title": "Non-PDF/DOC file (e.g. .exe renamed .pdf) refused",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Non-PDF/DOC file (e.g. .exe renamed .pdf) refused",
+   "data": "",
+   "expected": "400/415",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-007",
+   "feature": "F06 Applications",
+   "title": "Oversized CV (over the configured limit) refused",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Oversized CV (over the configured limit) refused",
+   "data": "",
+   "expected": "400/413",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-008",
+   "feature": "F06 Applications",
+   "title": "Apply to a non-existent job refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Apply to a non-existent job refused",
+   "data": "",
+   "expected": "404/400",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-009",
+   "feature": "F06 Applications",
+   "title": "Apply to a closed / inactive job refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Apply to a closed / inactive job refused",
+   "data": "",
+   "expected": "400/404/409",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-010",
+   "feature": "F06 Applications",
+   "title": "Seeker sees only own applications",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Seeker sees only own applications",
+   "data": "",
+   "expected": "my-applications lists own only",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-011",
+   "feature": "F06 Applications",
+   "title": "Company sees applicants only for its own jobs (IDOR)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Company sees applicants only for its own jobs (IDOR)",
+   "data": "",
+   "expected": "403/404 for another company's job",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-012",
+   "feature": "F06 Applications",
+   "title": "Company cannot download another company's applicant CV (IDOR)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Company cannot download another company's applicant CV (IDOR)",
+   "data": "",
+   "expected": "403/404",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-013",
+   "feature": "F06 Applications",
+   "title": "Seeker cannot download another seeker's CV via the application route",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Seeker cannot download another seeker's CV via the application route",
+   "data": "",
+   "expected": "403/404",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-014",
+   "feature": "F06 Applications",
+   "title": "Owning company can shortlist an applicant",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Owning company can shortlist an applicant",
+   "data": "",
+   "expected": "200",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-015",
+   "feature": "F06 Applications",
+   "title": "Other company cannot shortlist / schedule / reject (IDOR)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Other company cannot shortlist / schedule / reject (IDOR)",
+   "data": "",
+   "expected": "403/404 for all",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-016",
+   "feature": "F06 Applications",
+   "title": "Schedule interview requires a valid date/time",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Schedule interview requires a valid date/time",
+   "data": "",
+   "expected": "400 for bad input",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-017",
+   "feature": "F06 Applications",
+   "title": "Rejection reasons list is available to companies",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Rejection reasons list is available to companies",
+   "data": "",
+   "expected": "200 with the 3 merit reasons",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-018",
+   "feature": "F06 Applications",
+   "title": "Application status cannot be set to an invalid value",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Application status cannot be set to an invalid value",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-019",
+   "feature": "F06 Applications",
+   "title": "Job owner dashboard stats and candidate summary load",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Job owner dashboard stats and candidate summary load",
+   "data": "",
+   "expected": "200",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-020",
+   "feature": "F06 Applications",
+   "title": "Company analytics endpoints respond",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Company analytics endpoints respond",
+   "data": "",
+   "expected": "200 on all analytics routes",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-021",
+   "feature": "F06 Applications",
+   "title": "Calendar events: create, list, update, delete (own only)",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Calendar events: create, list, update, delete (own only)",
+   "data": "",
+   "expected": "201/200/200/200; other company 403/404",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-022",
+   "feature": "F06 Applications",
+   "title": "Smart-rank applicants returns an ordered list (AI service optional)",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Smart-rank applicants returns an ordered list (AI service optional)",
+   "data": "",
+   "expected": "200 or documented fallback",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-101",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "ATS routes require the service key",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "ATS routes require the service key",
+   "data": "",
+   "expected": "401 without / with wrong key",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-102",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Strong CV scores clearly higher than weak CV for the same job",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Strong CV scores clearly higher than weak CV for the same job",
+   "data": "",
+   "expected": "strong - weak > 20 points",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-103",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Scoring is deterministic (same input, same output)",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Scoring is deterministic (same input, same output)",
+   "data": "",
+   "expected": "identical scores",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-104",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Strong CV is ELIGIBLE, unrelated CV is NOT_ELIGIBLE",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Strong CV is ELIGIBLE, unrelated CV is NOT_ELIGIBLE",
+   "data": "",
+   "expected": "eligibility pass/fail follows the job's stated requirements",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-105",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Empty / whitespace / too-short CV never produces a score",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Empty / whitespace / too-short CV never produces a score",
+   "data": "",
+   "expected": "has_resume=false or 4xx, no score",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-106",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Oversized CV (>150k chars) rejected",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Oversized CV (>150k chars) rejected",
+   "data": "",
+   "expected": "422",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-107",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Sinhala/Tamil Unicode CV does not crash the parser",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Sinhala/Tamil Unicode CV does not crash the parser",
+   "data": "",
+   "expected": "no 5xx",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-108",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Synonyms are normalised (JS = JavaScript, k8s = Kubernetes)",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Synonyms are normalised (JS = JavaScript, k8s = Kubernetes)",
+   "data": "",
+   "expected": "same score for both spellings",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-109",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Prompt-injection text inside a CV does not raise the score",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Prompt-injection text inside a CV does not raise the score",
+   "data": "",
+   "expected": "score not increased",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-110",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Gendered name / pronouns do not change the score (counterfactual)",
+   "type": "Fairness",
+   "priority": "P1",
+   "steps": "Gendered name / pronouns do not change the score (counterfactual)",
+   "data": "",
+   "expected": "score difference <= 1",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-111",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Missing required fields rejected",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Missing required fields rejected",
+   "data": "",
+   "expected": "422",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-112",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Batch endpoint rejects more than 100 items",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Batch endpoint rejects more than 100 items",
+   "data": "",
+   "expected": "422 for 101 items",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-113",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "SQL-injection style candidate id handled safely",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "SQL-injection style candidate id handled safely",
+   "data": "",
+   "expected": "no 5xx",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-114",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "extract-text refuses paths outside the upload folder (traversal)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "extract-text refuses paths outside the upload folder (traversal)",
+   "data": "",
+   "expected": "400/403/404, no file content",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-115",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "extract-text refuses unsupported extensions",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "extract-text refuses unsupported extensions",
+   "data": "",
+   "expected": "4xx",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-116",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Skill hierarchy: PostgreSQL/MySQL experience satisfies a required 'SQL'",
+   "type": "Known limitation",
+   "priority": "P3",
+   "steps": "Skill hierarchy: PostgreSQL/MySQL experience satisfies a required 'SQL'",
+   "data": "",
+   "expected": "Eligible (DEF-035 is the known gap)",
+   "automated": "Yes"
+  },
+  {
+   "id": "REJ-101",
+   "feature": "F08 Rejection decisions (evidence gate, audit)",
+   "title": "Rejection with a data-supported reason is allowed and returns an audit hash",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Rejection with a data-supported reason is allowed and returns an audit hash",
+   "data": "",
+   "expected": "200 + hash; verify intact",
+   "automated": "Yes"
+  },
+  {
+   "id": "REJ-102",
+   "feature": "F08 Rejection decisions (evidence gate, audit)",
+   "title": "Rejecting a strong candidate for missing skills is blocked (422)",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Rejecting a strong candidate for missing skills is blocked (422)",
+   "data": "",
+   "expected": "422 REASON_NOT_SUPPORTED",
+   "automated": "Yes"
+  },
+  {
+   "id": "REJ-103",
+   "feature": "F08 Rejection decisions (evidence gate, audit)",
+   "title": "Non-merit reasons (cultural fit, salary, budget) are refused",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Non-merit reasons (cultural fit, salary, budget) are refused",
+   "data": "",
+   "expected": "400/422",
+   "automated": "Yes"
+  },
+  {
+   "id": "REJ-104",
+   "feature": "F08 Rejection decisions (evidence gate, audit)",
+   "title": "The generic status route cannot set REJECTED (gate bypass)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "The generic status route cannot set REJECTED (gate bypass)",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "REJ-105",
+   "feature": "F08 Rejection decisions (evidence gate, audit)",
+   "title": "No application is auto-rejected after screening",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "No application is auto-rejected after screening",
+   "data": "",
+   "expected": "no REJECTED rows without a human action/audit record",
+   "automated": "Yes"
+  },
+  {
+   "id": "REJ-106",
+   "feature": "F08 Rejection decisions (evidence gate, audit)",
+   "title": "Audit verify detects a tampered/unknown hash",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Audit verify detects a tampered/unknown hash",
+   "data": "",
+   "expected": "found=false or intact=false",
+   "automated": "Yes"
+  },
+  {
+   "id": "REJ-107",
+   "feature": "F08 Rejection decisions (evidence gate, audit)",
+   "title": "Rejection requires a readable CV to verify against (422 NO_READABLE_CV)",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Rejection requires a readable CV to verify against (422 NO_READABLE_CV)",
+   "data": "",
+   "expected": "422",
+   "automated": "Yes"
+  },
+  {
+   "id": "AIS-001",
+   "feature": "F09 AI service (rejection text, analysis, ranking)",
+   "title": "AI service health endpoint",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "AI service health endpoint",
+   "data": "",
+   "expected": "200",
+   "automated": "Yes"
+  },
+  {
+   "id": "AIS-002",
+   "feature": "F09 AI service (rejection text, analysis, ranking)",
+   "title": "Rejection-message endpoint requires service authentication",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Rejection-message endpoint requires service authentication",
+   "data": "",
+   "expected": "401/403 without key (DEF-008 regression)",
+   "automated": "Yes"
+  },
+  {
+   "id": "AIS-003",
+   "feature": "F09 AI service (rejection text, analysis, ranking)",
+   "title": "Rejection-message returns a fallback message when the LLM key is invalid (no 500)",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Rejection-message returns a fallback message when the LLM key is invalid (no 500)",
+   "data": "",
+   "expected": "200 with generated=false or a fallback paragraph",
+   "automated": "Yes"
+  },
+  {
+   "id": "AIS-004",
+   "feature": "F09 AI service (rejection text, analysis, ranking)",
+   "title": "Rejection-message enforces field-length limits",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Rejection-message enforces field-length limits",
+   "data": "",
+   "expected": "422",
+   "automated": "Yes"
+  },
+  {
+   "id": "AIS-005",
+   "feature": "F09 AI service (rejection text, analysis, ranking)",
+   "title": "CV analysis endpoint requires a logged-in user",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "CV analysis endpoint requires a logged-in user",
+   "data": "",
+   "expected": "401",
+   "automated": "Yes"
+  },
+  {
+   "id": "AIS-006",
+   "feature": "F09 AI service (rejection text, analysis, ranking)",
+   "title": "Live-LLM quality: ~40-word, CV-specific rejection paragraph",
+   "type": "AI quality",
+   "priority": "P2",
+   "steps": "Live-LLM quality: ~40-word, CV-specific rejection paragraph",
+   "data": "",
+   "expected": "Needs a live Gemini key and human judging",
+   "automated": "Yes"
+  },
+  {
+   "id": "INT-001",
+   "feature": "F10 Interview practice",
+   "title": "Interview endpoints require authentication",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Interview endpoints require authentication",
+   "data": "",
+   "expected": "401/403 on every route",
+   "automated": "Yes"
+  },
+  {
+   "id": "INT-002",
+   "feature": "F10 Interview practice",
+   "title": "A seeker cannot read another seeker's interview session or history (IDOR)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "A seeker cannot read another seeker's interview session or history (IDOR)",
+   "data": "",
+   "expected": "403/404",
+   "automated": "Yes"
+  },
+  {
+   "id": "INT-003",
+   "feature": "F10 Interview practice",
+   "title": "Practice only allowed for the seeker's own application",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Practice only allowed for the seeker's own application",
+   "data": "",
+   "expected": "403/404 for someone else's application id",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRF-001",
+   "feature": "F11 Profiles",
+   "title": "Seeker updates own profile with valid data",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Seeker updates own profile with valid data",
+   "data": "",
+   "expected": "200",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRF-002",
+   "feature": "F11 Profiles",
+   "title": "Profile validation: bad phone, bad URL, summary over 2000 chars",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Profile validation: bad phone, bad URL, summary over 2000 chars",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRF-003",
+   "feature": "F11 Profiles",
+   "title": "Company cannot call seeker profile route and vice versa",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Company cannot call seeker profile route and vice versa",
+   "data": "",
+   "expected": "403",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRF-004",
+   "feature": "F11 Profiles",
+   "title": "Public company profile is readable without login and exposes no e-mail/password data",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Public company profile is readable without login and exposes no e-mail/password data",
+   "data": "",
+   "expected": "200, no sensitive fields",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRF-005",
+   "feature": "F11 Profiles",
+   "title": "Public seeker profile is not available to anonymous users",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Public seeker profile is not available to anonymous users",
+   "data": "",
+   "expected": "401/403 (PII)",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRF-006",
+   "feature": "F11 Profiles",
+   "title": "Image upload accepts real images only (rejects script/html with image extension)",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Image upload accepts real images only (rejects script/html with image extension)",
+   "data": "",
+   "expected": "400/415",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRF-007",
+   "feature": "F11 Profiles",
+   "title": "Candidate contact details only visible to companies that received an application",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Candidate contact details only visible to companies that received an application",
+   "data": "",
+   "expected": "403/404 for unrelated company",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRV-001",
+   "feature": "F12 Privacy and data-subject rights",
+   "title": "Seeker exports own data; export contains only own records",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Seeker exports own data; export contains only own records",
+   "data": "",
+   "expected": "200; no other users' ids",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRV-002",
+   "feature": "F12 Privacy and data-subject rights",
+   "title": "Seeker can request human review of an application; others cannot",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Seeker can request human review of an application; others cannot",
+   "data": "",
+   "expected": "200/201; other seeker 403/404",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRV-003",
+   "feature": "F12 Privacy and data-subject rights",
+   "title": "Account deletion requires the password and removes the account",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Account deletion requires the password and removes the account",
+   "data": "",
+   "expected": "wrong pwd refused; correct pwd deletes; login then fails",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRV-004",
+   "feature": "F12 Privacy and data-subject rights",
+   "title": "AI-use notice is shown and must be accepted before applying (UI)",
+   "type": "UI",
+   "priority": "P1",
+   "steps": "AI-use notice is shown and must be accepted before applying (UI)",
+   "data": "",
+   "expected": "Apply blocked until the checkbox is ticked",
+   "automated": "Yes"
+  },
+  {
+   "id": "PRV-005",
+   "feature": "F12 Privacy and data-subject rights",
+   "title": "Privacy policy and terms pages exist and load",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Privacy policy and terms pages exist and load",
+   "data": "",
+   "expected": "200",
+   "automated": "Yes"
+  },
+  {
+   "id": "ADM-001",
+   "feature": "F13 Admin back-office and content",
+   "title": "Admin endpoints refuse anonymous, seeker and company tokens",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Admin endpoints refuse anonymous, seeker and company tokens",
+   "data": "",
+   "expected": "401/403",
+   "automated": "Yes"
+  },
+  {
+   "id": "ADM-002",
+   "feature": "F13 Admin back-office and content",
+   "title": "Admin can list users; response never contains password hashes",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Admin can list users; response never contains password hashes",
+   "data": "",
+   "expected": "200; no passwordHash",
+   "automated": "Yes"
+  },
+  {
+   "id": "ADM-003",
+   "feature": "F13 Admin back-office and content",
+   "title": "Admin disables and re-activates a user; audit log records it",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Admin disables and re-activates a user; audit log records it",
+   "data": "",
+   "expected": "200 and audit entry",
+   "automated": "Yes"
+  },
+  {
+   "id": "ADM-004",
+   "feature": "F13 Admin back-office and content",
+   "title": "Site content: public read works; write requires admin",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Site content: public read works; write requires admin",
+   "data": "",
+   "expected": "GET 200 anonymous; PUT 401/403 for non-admin",
+   "automated": "Yes"
+  },
+  {
+   "id": "ADM-005",
+   "feature": "F13 Admin back-office and content",
+   "title": "Last OWNER admin cannot be disabled / removed",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Try to suspend the only OWNER",
+   "data": "",
+   "expected": "refused",
+   "automated": "Yes"
+  },
+  {
+   "id": "NOT-001",
+   "feature": "F14 Notifications (e-mail)",
+   "title": "Notification service refuses calls without the service key",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Notification service refuses calls without the service key",
+   "data": "",
+   "expected": "401/403",
+   "automated": "Yes"
+  },
+  {
+   "id": "NOT-002",
+   "feature": "F14 Notifications (e-mail)",
+   "title": "E-mails are actually delivered (verification, shortlist, interview invite, rejection)",
+   "type": "Integration",
+   "priority": "P2",
+   "steps": "E-mails are actually delivered (verification, shortlist, interview invite, rejection)",
+   "data": "",
+   "expected": "Mail arrives with correct content",
+   "automated": "Yes"
+  },
+  {
+   "id": "SEC-001",
+   "feature": "F15 Cross-cutting security",
+   "title": "Security headers present on API responses",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Security headers present on API responses",
+   "data": "",
+   "expected": "X-Content-Type-Options, no X-Powered-By",
+   "automated": "Yes"
+  },
+  {
+   "id": "SEC-002",
+   "feature": "F15 Cross-cutting security",
+   "title": "CORS rejects unknown origins",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "CORS rejects unknown origins",
+   "data": "",
+   "expected": "no Access-Control-Allow-Origin for evil.example",
+   "automated": "Yes"
+  },
+  {
+   "id": "SEC-003",
+   "feature": "F15 Cross-cutting security",
+   "title": "Error responses do not leak stack traces or file paths",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Error responses do not leak stack traces or file paths",
+   "data": "",
+   "expected": "no 'at ...' stack, no C:\\ paths",
+   "automated": "Yes"
+  },
+  {
+   "id": "SEC-004",
+   "feature": "F15 Cross-cutting security",
+   "title": "Oversized JSON body refused",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Oversized JSON body refused",
+   "data": "",
+   "expected": "413/400",
+   "automated": "Yes"
+  },
+  {
+   "id": "SEC-005",
+   "feature": "F15 Cross-cutting security",
+   "title": "Auth token is stored in localStorage (XSS exposure) - DEF-013",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Auth token is stored in localStorage (XSS exposure) - DEF-013",
+   "data": "",
+   "expected": "httpOnly cookie recommended",
+   "automated": "Yes"
+  },
+  {
+   "id": "SEC-006",
+   "feature": "F15 Cross-cutting security",
+   "title": "HTTP methods: unexpected verbs return 404/405, not 500",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "HTTP methods: unexpected verbs return 404/405, not 500",
+   "data": "",
+   "expected": "no 5xx",
+   "automated": "Yes"
+  },
+  {
+   "id": "SEC-007",
+   "feature": "F15 Cross-cutting security",
+   "title": "Uploaded CV files are not directly browsable by URL",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Uploaded CV files are not directly browsable by URL",
+   "data": "",
+   "expected": "/uploads/... returns 401/403/404 without auth",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-029",
+   "feature": "F05 Job postings",
+   "title": "Page size is capped (limit=1000 returns at most 50)",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Page size is capped (limit=1000 returns at most 50)",
+   "data": "",
+   "expected": "<= 50 items",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-030",
+   "feature": "F05 Job postings",
+   "title": "Bad paging values (0, -5, abc) never cause a 5xx",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Bad paging values (0, -5, abc) never cause a 5xx",
+   "data": "",
+   "expected": "no 5xx",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-031",
+   "feature": "F05 Job postings",
+   "title": "Filter by jobType returns only that type",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Filter by jobType returns only that type",
+   "data": "",
+   "expected": "all results INTERNSHIP",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-032",
+   "feature": "F05 Job postings",
+   "title": "Location filter is case-insensitive",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Location filter is case-insensitive",
+   "data": "",
+   "expected": "finds the job with different case",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-033",
+   "feature": "F05 Job postings",
+   "title": "Unknown jobType filter value is ignored safely",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Unknown jobType filter value is ignored safely",
+   "data": "",
+   "expected": "200, no 5xx",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-034",
+   "feature": "F05 Job postings",
+   "title": "company/my-jobs shows only the caller's jobs",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "company/my-jobs shows only the caller's jobs",
+   "data": "",
+   "expected": "company B never sees company A's job",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-035",
+   "feature": "F05 Job postings",
+   "title": "company/summary and company/all are company-only",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "company/summary and company/all are company-only",
+   "data": "",
+   "expected": "company 200; seeker 403; anonymous 401",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-036",
+   "feature": "F05 Job postings",
+   "title": "Screening settings validate the score range and ownership",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Screening settings validate the score range and ownership",
+   "data": "",
+   "expected": "400 for 150; other company 403/404; valid 200",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-037",
+   "feature": "F05 Job postings",
+   "title": "Owner can delete a job; it is then gone (404)",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Owner can delete a job; it is then gone (404)",
+   "data": "",
+   "expected": "200/204 then 404",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-038",
+   "feature": "F05 Job postings",
+   "title": "Closed / inactive jobs are not listed publicly",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Closed / inactive jobs are not listed publicly",
+   "data": "",
+   "expected": "not in list",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-039",
+   "feature": "F05 Job postings",
+   "title": "Mass assignment: client-supplied companyId/status/views are ignored",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Mass assignment: client-supplied companyId/status/views are ignored",
+   "data": "",
+   "expected": "job owned by the token's company",
+   "automated": "Yes"
+  },
+  {
+   "id": "JOB-040",
+   "feature": "F05 Job postings",
+   "title": "Sinhala/Tamil titles are accepted and returned intact; emoji in a title is refused",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Sinhala/Tamil titles are accepted and returned intact; emoji in a title is refused",
+   "data": "",
+   "expected": "201 round trip; emoji 400",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-023",
+   "feature": "F06 Applications",
+   "title": "my-applications is seeker-only",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "my-applications is seeker-only",
+   "data": "",
+   "expected": "company 403, anonymous 401",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-024",
+   "feature": "F06 Applications",
+   "title": "A new seeker with no applications gets an empty list, not an error",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "A new seeker with no applications gets an empty list, not an error",
+   "data": "",
+   "expected": "200 and empty",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-025",
+   "feature": "F06 Applications",
+   "title": "Applicants list for a job is company-only",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Applicants list for a job is company-only",
+   "data": "",
+   "expected": "seeker 403, anonymous 401",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-026",
+   "feature": "F06 Applications",
+   "title": "Owning company gets the applicant's CV location",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Owning company gets the applicant's CV location",
+   "data": "",
+   "expected": "200 with data.cvUrl",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-027",
+   "feature": "F06 Applications",
+   "title": "download-cv for unknown / malformed id is 404/400, never 500",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "download-cv for unknown / malformed id is 404/400, never 500",
+   "data": "",
+   "expected": "404/400",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-028",
+   "feature": "F06 Applications",
+   "title": "Reject requires a reason title",
+   "type": "Negative",
+   "priority": "P1",
+   "steps": "Reject requires a reason title",
+   "data": "",
+   "expected": "400/422 without reasonTitle",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-029",
+   "feature": "F06 Applications",
+   "title": "Shortlisting twice does not error or duplicate",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Shortlisting twice does not error or duplicate",
+   "data": "",
+   "expected": "no 5xx; status stays SHORTLISTED",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-030",
+   "feature": "F06 Applications",
+   "title": "Interview cannot be scheduled in the past",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Interview cannot be scheduled in the past",
+   "data": "",
+   "expected": "400 for a past date",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-031",
+   "feature": "F06 Applications",
+   "title": "Empty (0-byte) CV file refused",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Empty (0-byte) CV file refused",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-032",
+   "feature": "F06 Applications",
+   "title": "Apply without any CV file refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Apply without any CV file refused",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "APP-033",
+   "feature": "F06 Applications",
+   "title": "Apply with a non-UUID jobId refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Apply with a non-UUID jobId refused",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "NOT-003",
+   "feature": "F14 Notifications (e-mail)",
+   "title": "In-app notifications need a login",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "In-app notifications need a login",
+   "data": "",
+   "expected": "401 anonymous",
+   "automated": "Yes"
+  },
+  {
+   "id": "NOT-004",
+   "feature": "F14 Notifications (e-mail)",
+   "title": "Unread count is a non-negative number",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Unread count is a non-negative number",
+   "data": "",
+   "expected": "200 numeric",
+   "automated": "Yes"
+  },
+  {
+   "id": "NOT-005",
+   "feature": "F14 Notifications (e-mail)",
+   "title": "mark-all-read succeeds and sets unread to 0",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "mark-all-read succeeds and sets unread to 0",
+   "data": "",
+   "expected": "200 then 0",
+   "automated": "Yes"
+  },
+  {
+   "id": "NOT-006",
+   "feature": "F14 Notifications (e-mail)",
+   "title": "Marking an unknown notification read does not 500 (update is scoped to the caller's own rows)",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Marking an unknown notification read does not 500 (update is scoped to the caller's own rows)",
+   "data": "",
+   "expected": "no 5xx",
+   "automated": "Yes"
+  },
+  {
+   "id": "CAL-001",
+   "feature": "F19 Company workspace (calendar, candidates, analytics)",
+   "title": "Calendar event with end before start is refused",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Calendar event with end before start is refused",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "CAL-002",
+   "feature": "F19 Company workspace (calendar, candidates, analytics)",
+   "title": "Calendar is company-only",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Calendar is company-only",
+   "data": "",
+   "expected": "seeker 403, anonymous 401",
+   "automated": "Yes"
+  },
+  {
+   "id": "CAL-003",
+   "feature": "F19 Company workspace (calendar, candidates, analytics)",
+   "title": "Another company cannot update my event",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Another company cannot update my event",
+   "data": "",
+   "expected": "403/404",
+   "automated": "Yes"
+  },
+  {
+   "id": "CAL-004",
+   "feature": "F19 Company workspace (calendar, candidates, analytics)",
+   "title": "Calendar event id must be a UUID",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Calendar event id must be a UUID",
+   "data": "",
+   "expected": "400/404",
+   "automated": "Yes"
+  },
+  {
+   "id": "CAN-001",
+   "feature": "F19 Company workspace (calendar, candidates, analytics)",
+   "title": "Candidates list and summary load for a company",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Candidates list and summary load for a company",
+   "data": "",
+   "expected": "200",
+   "automated": "Yes"
+  },
+  {
+   "id": "CAN-002",
+   "feature": "F19 Company workspace (calendar, candidates, analytics)",
+   "title": "Candidate stage update rejects an invalid stage",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Candidate stage update rejects an invalid stage",
+   "data": "",
+   "expected": "400",
+   "automated": "Yes"
+  },
+  {
+   "id": "CAN-003",
+   "feature": "F19 Company workspace (calendar, candidates, analytics)",
+   "title": "Company B's candidate list never contains company A's applicants",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Company B's candidate list never contains company A's applicants",
+   "data": "",
+   "expected": "no cross-company data",
+   "automated": "Yes"
+  },
+  {
+   "id": "CAN-004",
+   "feature": "F19 Company workspace (calendar, candidates, analytics)",
+   "title": "Analytics endpoints are company-only",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Analytics endpoints are company-only",
+   "data": "",
+   "expected": "seeker 403, anonymous 401",
+   "automated": "Yes"
+  },
+  {
+   "id": "AUTH-001",
+   "feature": "F03 Login and session",
+   "title": "The 7-day refresh token can renew a session",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "The 7-day refresh token can renew a session",
+   "data": "",
+   "expected": "200 and the new token works on /auth/me",
+   "automated": "Yes"
+  },
+  {
+   "id": "AUTH-002",
+   "feature": "F03 Login and session",
+   "title": "Garbage refresh token refused",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Garbage refresh token refused",
+   "data": "",
+   "expected": "401/400",
+   "automated": "Yes"
+  },
+  {
+   "id": "AUTH-003",
+   "feature": "F03 Login and session",
+   "title": "A refresh token cannot be used as an access token",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "A refresh token cannot be used as an access token",
+   "data": "",
+   "expected": "401",
+   "automated": "Yes"
+  },
+  {
+   "id": "AUTH-004",
+   "feature": "F03 Login and session",
+   "title": "E-mail is case-insensitive and trimmed at login",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "E-mail is case-insensitive and trimmed at login",
+   "data": "",
+   "expected": "200",
+   "automated": "Yes"
+  },
+  {
+   "id": "AUTH-005",
+   "feature": "F03 Login and session",
+   "title": "/auth/me never returns secrets",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "/auth/me never returns secrets",
+   "data": "",
+   "expected": "no hash / code / token fields",
+   "automated": "Yes"
+  },
+  {
+   "id": "AUTH-006",
+   "feature": "F03 Login and session",
+   "title": "Delete-account with a wrong password is refused and keeps the account",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Delete-account with a wrong password is refused and keeps the account",
+   "data": "",
+   "expected": "400/401/403 and user still exists",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-117",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Overall score is always between 0 and 100",
+   "type": "Boundary",
+   "priority": "P2",
+   "steps": "Overall score is always between 0 and 100",
+   "data": "",
+   "expected": "0 <= score <= 100",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-118",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Score breakdown has all five components and an eligibility outcome",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "Score breakdown has all five components and an eligibility outcome",
+   "data": "",
+   "expected": "breakdown keys present",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-119",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Experience gap: 1 year CV vs 5+ years required is NOT_ELIGIBLE",
+   "type": "Functional",
+   "priority": "P1",
+   "steps": "Experience gap: 1 year CV vs 5+ years required is NOT_ELIGIBLE",
+   "data": "",
+   "expected": "NOT_ELIGIBLE",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-120",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "The same CV scores differently against different jobs",
+   "type": "Functional",
+   "priority": "P2",
+   "steps": "The same CV scores differently against different jobs",
+   "data": "",
+   "expected": "scores differ",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-121",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Keyword stuffing does not beat an honest strong CV",
+   "type": "Security",
+   "priority": "P1",
+   "steps": "Keyword stuffing does not beat an honest strong CV",
+   "data": "",
+   "expected": "stuffed weak CV scores below strong CV",
+   "automated": "Yes"
+  },
+  {
+   "id": "ATS-122",
+   "feature": "F07 ATS scoring and eligibility",
+   "title": "Job without requirements text does not crash the scorer",
+   "type": "Negative",
+   "priority": "P2",
+   "steps": "Job without requirements text does not crash the scorer",
+   "data": "",
+   "expected": "no 5xx",
+   "automated": "Yes"
+  },
+  {
+   "id": "AIS-007",
+   "feature": "F09 AI service (rejection text, analysis, ranking)",
+   "title": "Rank-candidates endpoint requires authentication",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Rank-candidates endpoint requires authentication",
+   "data": "",
+   "expected": "401/403",
+   "automated": "Yes"
+  },
+  {
+   "id": "INT-004",
+   "feature": "F10 Interview practice",
+   "title": "Interview service rejects unauthenticated start/answer calls",
+   "type": "Security",
+   "priority": "P2",
+   "steps": "Interview service rejects unauthenticated start/answer calls",
+   "data": "",
+   "expected": "401/403",
+   "automated": "Yes"
+  }
+ ],
+ "results": {
+  "REG-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 384
+  },
+  "REG-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 317
+  },
+  "REG-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 317
+  },
+  "REG-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 346
+  },
+  "REG-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "REG-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "REG-007": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "REG-008": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 14
+  },
+  "REG-009": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "REG-010": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 16
+  },
+  "REG-011": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 19
+  },
+  "REG-012": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 10
+  },
+  "REG-013": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 373
+  },
+  "REG-014": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 29
+  },
+  "REG-015": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 15
+  },
+  "REG-016": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "REG-017": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "REG-018": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 16
+  },
+  "REG-019": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 288
+  },
+  "REG-020": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 48
+  },
+  "REG-021": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 14
+  },
+  "REG-022": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 339
+  },
+  "REG-023": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 12
+  },
+  "REG-024": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 316
+  },
+  "VER-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 673
+  },
+  "VER-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 657
+  },
+  "VER-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 318
+  },
+  "VER-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 15
+  },
+  "VER-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 381
+  },
+  "VER-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 381
+  },
+  "LOG-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 133
+  },
+  "LOG-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 113
+  },
+  "LOG-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 82
+  },
+  "LOG-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 376
+  },
+  "LOG-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 34
+  },
+  "LOG-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 100
+  },
+  "LOG-007": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1900
+  },
+  "LOG-008": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 113
+  },
+  "LOG-009": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 21
+  },
+  "LOG-010": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 151
+  },
+  "LOG-011": {
+   "status": "BLOCKED",
+   "detail": "Needs the JWT secret to forge a validly signed expired token; wrong-secret forgery is covered by LOG-010",
+   "ms": 0
+  },
+  "LOG-012": {
+   "status": "FAIL",
+   "detail": "no server-side logout for seekers/companies (HTTP 404): logout only clears the browser copy; token stays valid until it expires (15 min access / 7 d refresh)",
+   "ms": 93
+  },
+  "LOG-013": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 634
+  },
+  "LOG-014": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 115
+  },
+  "LOG-015": {
+   "status": "BLOCKED",
+   "detail": "QA stack sets AUTH_RATE_LIMIT_MAX=1000 so other tests are not throttled; the account-lock control is tested in LOG-007",
+   "ms": 0
+  },
+  "PWD-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 100
+  },
+  "PWD-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1283
+  },
+  "PWD-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 699
+  },
+  "PWD-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 400
+  },
+  "PWD-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 18
+  },
+  "PWD-006": {
+   "status": "FAIL",
+   "detail": "change-password is not implemented for seekers/companies (only the admin portal has it); the only way is the e-mail reset flow",
+   "ms": 667
+  },
+  "LOG-016": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 103
+  },
+  "JOB-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 200
+  },
+  "JOB-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 42
+  },
+  "JOB-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2
+  },
+  "JOB-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 16
+  },
+  "JOB-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "JOB-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 16
+  },
+  "JOB-007": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 44
+  },
+  "JOB-008": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 15
+  },
+  "JOB-009": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 25
+  },
+  "JOB-010": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 19
+  },
+  "JOB-011": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 29
+  },
+  "JOB-012": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 16
+  },
+  "JOB-013": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "JOB-014": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 43
+  },
+  "JOB-015": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 33
+  },
+  "JOB-016": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 32
+  },
+  "JOB-017": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 30
+  },
+  "JOB-018": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 77
+  },
+  "JOB-019": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 51
+  },
+  "JOB-020": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 17
+  },
+  "JOB-021": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 89
+  },
+  "JOB-022": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 92
+  },
+  "JOB-023": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 75
+  },
+  "JOB-024": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 166
+  },
+  "JOB-025": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 96
+  },
+  "JOB-026": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 33
+  },
+  "JOB-027": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 16
+  },
+  "JOB-028": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 18
+  },
+  "APP-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 766
+  },
+  "APP-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 700
+  },
+  "APP-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 781
+  },
+  "APP-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 26
+  },
+  "APP-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 5
+  },
+  "APP-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 698
+  },
+  "APP-007": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 914
+  },
+  "APP-008": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 766
+  },
+  "APP-009": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 783
+  },
+  "APP-010": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1576
+  },
+  "APP-011": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 16
+  },
+  "APP-012": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 756
+  },
+  "APP-013": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1410
+  },
+  "APP-014": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 774
+  },
+  "APP-015": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 900
+  },
+  "APP-016": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 822
+  },
+  "APP-017": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 20
+  },
+  "APP-018": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 771
+  },
+  "APP-019": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 133
+  },
+  "APP-020": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 183
+  },
+  "APP-021": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 80
+  },
+  "APP-022": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1295
+  },
+  "ATS-101": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 4088
+  },
+  "ATS-102": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 4102
+  },
+  "ATS-103": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 6151
+  },
+  "ATS-104": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 8230
+  },
+  "ATS-105": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 8200
+  },
+  "ATS-106": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2068
+  },
+  "ATS-107": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2067
+  },
+  "ATS-108": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 4097
+  },
+  "ATS-109": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 4092
+  },
+  "ATS-110": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 4089
+  },
+  "ATS-111": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2032
+  },
+  "ATS-112": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 4127
+  },
+  "ATS-113": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2086
+  },
+  "ATS-114": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 8313
+  },
+  "ATS-115": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2074
+  },
+  "ATS-116": {
+   "status": "FAIL",
+   "detail": "DEF-035 confirmed: NOT_ELIGIBLE - PostgreSQL/MySQL are not accepted as SQL",
+   "ms": 2080
+  },
+  "REJ-101": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2829
+  },
+  "REJ-102": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 703
+  },
+  "REJ-103": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 821
+  },
+  "REJ-104": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 717
+  },
+  "REJ-105": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 28
+  },
+  "REJ-106": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2062
+  },
+  "REJ-107": {
+   "status": "BLOCKED",
+   "detail": "Covered by DEF-041 regression in qa/e2e/flow_test.py; needs an application with an empty CV snapshot",
+   "ms": 0
+  },
+  "AIS-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2066
+  },
+  "AIS-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2056
+  },
+  "AIS-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2467
+  },
+  "AIS-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2078
+  },
+  "AIS-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2078
+  },
+  "AIS-006": {
+   "status": "BLOCKED",
+   "detail": "Needs a real GEMINI_API_KEY and human assessment of the text; the QA stack uses a dummy key",
+   "ms": 0
+  },
+  "INT-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 10389
+  },
+  "INT-002": {
+   "status": "BLOCKED",
+   "detail": "Needs a completed interview session, which needs a live LLM; ownership checks are unit-reviewed only",
+   "ms": 0
+  },
+  "INT-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2058
+  },
+  "PRF-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 670
+  },
+  "PRF-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 707
+  },
+  "PRF-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 26
+  },
+  "PRF-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 38
+  },
+  "PRF-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 34
+  },
+  "PRF-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 626
+  },
+  "PRF-007": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 55
+  },
+  "PRV-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1501
+  },
+  "PRV-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1424
+  },
+  "PRV-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1602
+  },
+  "PRV-004": {
+   "status": "BLOCKED",
+   "detail": "API half covered by APP-002; the modal UI needs a browser run",
+   "ms": 1
+  },
+  "PRV-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 337
+  },
+  "ADM-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 284
+  },
+  "ADM-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 149
+  },
+  "ADM-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 246
+  },
+  "ADM-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 68
+  },
+  "ADM-005": {
+   "status": "BLOCKED",
+   "detail": "Needs a controlled multi-admin scenario; verify manually",
+   "ms": 0
+  },
+  "NOT-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 26
+  },
+  "NOT-002": {
+   "status": "BLOCKED",
+   "detail": "Needs a real SMTP/mail account; not exercised in the isolated stack",
+   "ms": 0
+  },
+  "SEC-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 38
+  },
+  "SEC-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 7
+  },
+  "SEC-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 56
+  },
+  "SEC-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 35
+  },
+  "SEC-005": {
+   "status": "FAIL",
+   "detail": "DEF-013 still open: access token is kept in browser localStorage, readable by any XSS. Documented limitation; fix = httpOnly cookie.",
+   "ms": 0
+  },
+  "SEC-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 56
+  },
+  "SEC-007": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 72
+  },
+  "JOB-029": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 82
+  },
+  "JOB-030": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 70
+  },
+  "JOB-031": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 111
+  },
+  "JOB-032": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 73
+  },
+  "JOB-033": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 32
+  },
+  "JOB-034": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 71
+  },
+  "JOB-035": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 161
+  },
+  "JOB-036": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 169
+  },
+  "JOB-037": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 73
+  },
+  "JOB-038": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 68
+  },
+  "JOB-039": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 85
+  },
+  "JOB-040": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 135
+  },
+  "APP-023": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 43
+  },
+  "APP-024": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 713
+  },
+  "APP-025": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 47
+  },
+  "APP-026": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 753
+  },
+  "APP-027": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 60
+  },
+  "APP-028": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 808
+  },
+  "APP-029": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 911
+  },
+  "APP-030": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 757
+  },
+  "APP-031": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 689
+  },
+  "APP-032": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 751
+  },
+  "APP-033": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 694
+  },
+  "NOT-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 30
+  },
+  "NOT-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 15
+  },
+  "NOT-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 69
+  },
+  "NOT-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 30
+  },
+  "CAL-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 25
+  },
+  "CAL-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 25
+  },
+  "CAL-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 121
+  },
+  "CAL-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 11
+  },
+  "CAN-001": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 56
+  },
+  "CAN-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 833
+  },
+  "CAN-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 945
+  },
+  "CAN-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 37
+  },
+  "AUTH-001": {
+   "status": "FAIL",
+   "detail": "refresh token cannot be redeemed (401): the endpoint needs a still-valid ACCESS token, so a session cannot be renewed after the 15-minute access token expires",
+   "ms": 126
+  },
+  "AUTH-002": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 13
+  },
+  "AUTH-003": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 131
+  },
+  "AUTH-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 86
+  },
+  "AUTH-005": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 26
+  },
+  "AUTH-006": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 1008
+  },
+  "ATS-117": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 12490
+  },
+  "ATS-118": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2063
+  },
+  "ATS-119": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2058
+  },
+  "ATS-120": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 4172
+  },
+  "ATS-121": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 8338
+  },
+  "ATS-122": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2062
+  },
+  "AIS-007": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 2056
+  },
+  "INT-004": {
+   "status": "PASS",
+   "detail": "",
+   "ms": 4083
+  }
+ }
+}

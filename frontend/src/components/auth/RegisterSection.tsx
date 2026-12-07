@@ -126,7 +126,7 @@ export default function RegisterFormSection() {
             <button 
               type="button"
               onClick={() => setRole('SEEKER')}
-              className={`w-full py-2 text-xs cursor-pointer font-medium rounded-full transition-all ${role === 'SEEKER' ? 'bg-gradient-to-r from-[#0F9DE4] to-[#0025B8] text-white shadow-md' : 'text-gray-500 hover:text-black'}`}
+              className={`w-full py-2 text-xs cursor-pointer font-medium rounded-full transition-all ${role === 'SEEKER' ? 'bg-gradient-to-r from-[#0F9DE4] to-[#0025B8] text-white shadow-md' : 'text-gray-700 hover:text-black'}`}
             >
               Job Seeker
             </button>
@@ -135,7 +135,7 @@ export default function RegisterFormSection() {
             <button 
               type="button"
               onClick={() => setRole('COMPANY')}
-              className={`w-full py-2 cursor-pointer text-xs font-medium rounded-full transition-all ${role === 'COMPANY' ? 'bg-gradient-to-r from-[#0F9DE4] to-[#0025B8] text-white shadow-md' : 'text-gray-500 hover:text-black'}`}
+              className={`w-full py-2 cursor-pointer text-xs font-medium rounded-full transition-all ${role === 'COMPANY' ? 'bg-gradient-to-r from-[#0F9DE4] to-[#0025B8] text-white shadow-md' : 'text-gray-700 hover:text-black'}`}
             >
               Company
             </button>
@@ -258,7 +258,7 @@ export default function RegisterFormSection() {
             <span className="w-full border-t border-black/20" />
           </div>
           <div className="relative flex justify-center text-xs">
-            <span className="bg-white px-2 text-black/50">or continue with Google</span>
+            <span className="bg-white px-2 text-black/60">or continue with Google</span>
           </div>
         </div>
 

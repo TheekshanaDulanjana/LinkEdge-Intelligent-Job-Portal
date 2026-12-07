@@ -72,6 +72,18 @@ class ATSEngine:
         "keyword":       0.10,
     }
 
+    @staticmethod
+    def _standard_refs(skills: list) -> dict:
+        """Standard reference (source, id, version) for each skill that has one."""
+        from src.taxonomy.standard_skills import get_standard_ref
+        refs = {}
+        for s in skills:
+            ref = get_standard_ref(s)
+            if ref:
+                refs[s] = {"source": ref["source"], "id": ref["standard_id"],
+                           "label": ref["standard_label"], "version": ref["version"]}
+        return refs
+
     def calculate(
         self,
         candidate: ParsedResume,
@@ -95,6 +107,14 @@ class ATSEngine:
             candidate.raw_text, job.full_text
         )
 
+        # Field relevance: experience, education and certification points only count in
+        # full when the candidate shows at least some of the job's required skills.
+        # Without this, an accountant got full marks for a developer job (thesis 6.5).
+        relevance = self._field_relevance(tech_score, job.required_skills)
+        exp_score  *= relevance
+        edu_score  *= relevance
+        cert_score *= relevance
+
         overall = (
             tech_score  * self.WEIGHTS["technical"]  +
             exp_score   * self.WEIGHTS["experience"] +
@@ -114,6 +134,8 @@ class ATSEngine:
             keyword_score       = round(kw_score,    1),
             matched_skills      = matched,
             missing_skills      = missing,
+            standard_refs       = self._standard_refs(matched + missing),
+            taxonomy_note       = "Skills referenced to ESCO (c) European Commission and O*NET (CC BY 4.0); skills without a reference are project-custom.",
             experience_gap      = round(exp_gap, 1),
             education_match     = edu_match,
             explanation = {
@@ -129,8 +151,15 @@ class ATSEngine:
                 "education":     f"Match type: {edu_match} | Score: {edu_score:.0f}%",
                 "certification": f"{cert_score:.0f}% certification coverage",
                 "keyword":       f"TF-IDF cosine similarity: {kw_score:.0f}%",
+                **({"field_relevance": (
+                    f"Few required skills matched, so experience, education and certification "
+                    f"points are counted at {relevance * 100:.0f}%"
+                )} if relevance < 1.0 else {}),
             },
         )
+
+        from src.matching.decision_audit import eligibility as _elig
+        breakdown.eligibility = _elig(breakdown.dict())
 
         return ATSResult(
             overall_score = overall,
@@ -170,6 +199,17 @@ class ATSEngine:
             base = min(base + (pref_hit / len(preferred_skills)) * 10, 100.0)
 
         return base, matched, missing
+
+    @staticmethod
+    def _field_relevance(tech_score: float, required_skills: list[str]) -> float:
+        """1.0 when at least 40% of the technical score is reached; falls to 0.4 at 0%.
+        Not applied when the job lists no required skills."""
+        if not required_skills:
+            return 1.0
+        ratio = max(0.0, min(tech_score / 100.0, 1.0))
+        if ratio >= 0.4:
+            return 1.0
+        return 0.4 + 0.6 * (ratio / 0.4)
 
     def _score_experience(
         self, candidate_years: float, required_years: float

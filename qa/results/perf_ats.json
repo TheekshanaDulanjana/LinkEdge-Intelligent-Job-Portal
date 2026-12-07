@@ -1,0 +1,54 @@
+{
+  "endpoint": "POST /api/v1/ats/analyze-candidate",
+  "seconds_per_level": 8.0,
+  "slo": {
+    "p95_ms": 500,
+    "error_pct": 1.0
+  },
+  "levels": [
+    {
+      "concurrency": 1,
+      "requests": 510,
+      "rps": 63.7,
+      "p50_ms": 11.4,
+      "p95_ms": 16.9,
+      "p99_ms": 22.1,
+      "max_ms": 2061.4,
+      "error_pct": 0.0,
+      "slo_met": true
+    },
+    {
+      "concurrency": 5,
+      "requests": 570,
+      "rps": 70.9,
+      "p50_ms": 52.5,
+      "p95_ms": 74.8,
+      "p99_ms": 97.1,
+      "max_ms": 2071.5,
+      "error_pct": 0.0,
+      "slo_met": true
+    },
+    {
+      "concurrency": 10,
+      "requests": 562,
+      "rps": 69.2,
+      "p50_ms": 103.1,
+      "p95_ms": 154.8,
+      "p99_ms": 2083.6,
+      "max_ms": 2159.3,
+      "error_pct": 0.0,
+      "slo_met": true
+    },
+    {
+      "concurrency": 25,
+      "requests": 572,
+      "rps": 69.3,
+      "p50_ms": 272.8,
+      "p95_ms": 401.1,
+      "p99_ms": 2326.1,
+      "max_ms": 2484.0,
+      "error_pct": 0.0,
+      "slo_met": true
+    }
+  ]
+}

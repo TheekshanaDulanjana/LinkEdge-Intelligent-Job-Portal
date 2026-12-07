@@ -1,0 +1,108 @@
+# Continuous integration: tests + dependency / secret / static security scans.
+# Maps to OWASP ASVS V15 (secure coding & architecture), OWASP LLM01 tests, NIST SSDF PW.7/PW.8.
+name: CI
+
+on:
+  push:
+    branches: [main, "feature/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        service: [ats-service, interview-service]
+    defaults:
+      run:
+        working-directory: backend/${{ matrix.service }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: backend/${{ matrix.service }}/requirements.txt
+      - run: pip install -r requirements.txt pytest pytest-cov
+      - name: Tests (Gemini is mocked; no real key needed)
+        env:
+          GEMINI_API_KEY: ci-dummy
+        run: python -m pytest tests -q --cov=src --cov-report=term-missing --cov-report=xml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage-${{ matrix.service }}
+          path: backend/${{ matrix.service }}/coverage.xml
+
+  node-build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        service: [auth-service, job-service, application-service, notification-service]
+    defaults:
+      run:
+        working-directory: backend/${{ matrix.service }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: backend/${{ matrix.service }}/package-lock.json
+      - run: npm ci
+      - run: npx prisma generate
+        if: ${{ hashFiles(format('backend/{0}/prisma/schema.prisma', matrix.service)) != '' }}
+      - run: npx tsc --noEmit
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npx tsc --noEmit
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Secret scan (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Python dependency audit (pip-audit)
+        run: |
+          pip install pip-audit
+          for s in ats-service ai-service interview-service; do
+            echo "== $s"; pip-audit -r backend/$s/requirements.txt
+          done
+      - name: Python static security scan (bandit, medium+)
+        run: |
+          pip install bandit
+          bandit -r backend/ats-service/src backend/ai-service/src backend/interview-service/src -ll -q
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # Fails on critical. Known, documented exception: transitive Firebase SDK advisories that need a
+      # major upgrade (see docs/security/SECURITY_ASSESSMENT.md); tighten to `high` once upgraded.
+      - name: Node dependency audit (production deps)
+        run: |
+          for d in backend/auth-service backend/job-service backend/application-service backend/notification-service frontend; do
+            echo "== $d"; (cd $d && npm audit --omit=dev --audit-level=critical)
+          done

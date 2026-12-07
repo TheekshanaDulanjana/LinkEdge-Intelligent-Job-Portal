@@ -42,3 +42,9 @@ deploy/tunnel.*
 deploy/LIVE_URL.txt
 deploy/secrets.env
 deploy/secrets-email.env
+
+# Raw standard taxonomy datasets (re-download from source; see backend/ats-service/data/taxonomy_provenance.json)
+backend/ats-service/data/esco/
+backend/ats-service/data/onet/
+backend/ats-service/data/lightcast/
+ESCO dataset*.zip

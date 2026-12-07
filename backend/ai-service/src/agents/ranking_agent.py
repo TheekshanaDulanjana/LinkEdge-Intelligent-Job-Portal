@@ -3,6 +3,7 @@ import json
 import re
 import requests
 import google.generativeai as genai
+from src.security.untrusted import scan as _scan, wrap as _wrap, UNTRUSTED_RULE
 from src.models.ranking_state import RankingState
 from src.tools.pdf_extractor import extract_text_from_file
 from pathlib import Path
@@ -109,7 +110,8 @@ Description  : {job_description[:600]}
 Requirements : {job_requirements[:600]}
 
 CANDIDATE CV:
-{cv_text[:2000]}
+{UNTRUSTED_RULE}
+{_wrap('cv', cv_text[:2000])}
 
 Score this candidate for the role above.
 Return ONLY a valid JSON object — no markdown, no code blocks.

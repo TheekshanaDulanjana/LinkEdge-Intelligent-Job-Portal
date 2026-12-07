@@ -1,13 +1,13 @@
 import { Response } from 'express';
-import { PrismaClient } from '@prisma/client';
 import axios from 'axios';
 import { scoreApplications, usableCvText } from '../services/scoring.service';
 import { overridePatch } from '../services/screening.service';
 import { APPLICATION_LIST_SELECT } from '../lib/select';
 
 import { ATS_URL } from '../config';
+import { recordDecision } from '../services/audit.service';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 const AI_URL    = process.env.AI_SERVICE_URL || 'http://localhost:8001';
 const NOTIF_URL = process.env.NOTIFICATION_SERVICE_URL || 'http://localhost:3004';
 const AUTH_URL  = process.env.AUTH_SERVICE_URL || 'http://localhost:3001';
@@ -133,6 +133,10 @@ export async function shortlistCandidate(req: any, res: Response) {
     const updated = await prisma.application.update({
       where: { id }, data: { status: 'SHORTLISTED', ...overridePatch(application) },
     });
+    await recordDecision({
+      applicationId: id, candidateId: application.seekerId, jobId: application.job.id, decision: 'shortlisted',
+      record: { screeningOutcome: (application as any).screeningOutcome ?? null, overrideOfNotEligible: (application as any).screeningOutcome === 'NOT_ELIGIBLE', decidedBy: req.user.userId },
+    });
 
     const contact = await getSeekerContact(application.seekerId);
     if (contact) {
@@ -216,68 +220,59 @@ export async function rejectCandidate(req: any, res: Response) {
 
     const contact = await getSeekerContact(application.seekerId);
 
-    let aiMessage = `Thank you for applying for ${application.job.title}. After comparing your profile with the role, we could not move forward mainly because of: ${String(reasonTitle).toLowerCase().replace(/\.$/, '')}. We encourage you to strengthen this area and apply again.`;
-
-    // Full CV text: the submitted CV first, then the parsed profile CV.
-    let cvText = usableCvText(application) || application.cvTextSnapshot || '';
-    if (cvText.length < 200) {
-      try {
-        const rows: Array<{ parsed_text: string | null }> = await prisma.$queryRaw`
-          SELECT parsed_text FROM candidate_resumes WHERE candidate_id = ${application.seekerId} LIMIT 1`;
-        cvText = rows[0]?.parsed_text || cvText;
-      } catch { /* optional */ }
+    // Evidence gate: the reason must be supported by this candidate's own ATS data.
+    let check: any;
+    try {
+      const r = await axios.post(
+        `${ATS_URL}/api/v1/ats/rejection-explanation`,
+        {
+          candidate_id:     application.seekerId,
+          job_id:           application.job.id,
+          job_title:        application.job.title,
+          job_description:  application.job.description,
+          job_requirements: application.job.requirements,
+          reason_title:     reasonTitle,
+          cv_text:          (application as any).cvTextSnapshot || undefined,
+        },
+        { timeout: 20000 },
+      );
+      check = r.data;
+    } catch (e: any) {
+      console.warn('[reject] ATS verification failed:', e.message);
+      res.status(503).json({ success: false, message: 'Could not verify the reason against the candidate data right now. Please try again.' });
+      return;
     }
-    const job: any = application.job;
-    const jobText = [
-      job.description,
-      `Requirements: ${job.requirements}`,
-      job.responsibilities?.length ? `Responsibilities: ${job.responsibilities.join('; ')}` : '',
-      job.skills?.length ? `Key skills: ${job.skills.join(', ')}` : '',
-    ].filter(Boolean).join('\n');
-
-    let generated = false;
-    if (cvText.length >= 100) {
-      try {
-        const aiRes = await axios.post(
-          `${AI_URL}/api/v1/ai/generate-rejection-message`,
-          {
-            reason_title:    String(reasonTitle).slice(0, 200),
-            candidate_name:  (contact?.name || 'Candidate').slice(0, 120),
-            job_title:       job.title.slice(0, 200),
-            company_name:    (company.companyName || '').slice(0, 200),
-            cv_text:         cvText.slice(0, 60000),
-            job_description: jobText.slice(0, 30000),
-          },
-          { timeout: 25000 }
-        );
-        if (aiRes.data?.generated && aiRes.data?.ai_message) { aiMessage = aiRes.data.ai_message; generated = true; }
-      } catch (e: any) {
-        console.warn('[reject] AI paragraph failed, trying ATS explanation:', e.message);
-      }
+    // No readable CV means no data to support any reason: refuse rather than reject on an unverifiable ground.
+    if (!check?.has_resume) {
+      res.status(422).json({
+        success: false,
+        code: 'NO_READABLE_CV',
+        message: 'There is no readable CV data to support a rejection reason. Review this application manually.',
+        supportedReasons: [],
+      });
+      return;
     }
-    if (!generated) {
-      try {
-        const atsRes = await axios.post(
-          `${ATS_URL}/api/v1/ats/rejection-explanation`,
-          {
-            candidate_id:     application.seekerId,
-            job_id:           application.job.id,
-            job_title:        application.job.title,
-            job_description:  application.job.description,
-            job_requirements: application.job.requirements,
-            reason_title:     reasonTitle,
-          },
-          { timeout: 20000 }
-        );
-        aiMessage = atsRes.data?.explanation ?? aiMessage;
-      } catch (e: any) {
-        console.warn('[reject] ATS explanation failed, using template:', e.message);
-      }
+    if (!check.reason_supported) {
+      res.status(422).json({
+        success: false,
+        code: 'REASON_NOT_SUPPORTED',
+        message: check.reason_note || 'This reason is not supported by the candidate data.',
+        supportedReasons: check.data_reasons ?? [],
+      });
+      return;
     }
+    // Deterministic text built from the same data; no generated (LLM) wording.
+    const aiMessage: string = check?.explanation ?? 'Thank you for applying. After reviewing your application, we have decided not to proceed at this time.';
 
     const updated = await prisma.application.update({
       where: { id },
-      data: { status: 'REJECTED', rejectionReason: reasonTitle, rejectionMessage: aiMessage, autoRejected: false },
+      data: { status: 'REJECTED', rejectionReason: reasonTitle, rejectionMessage: aiMessage, autoRejected: false, needsHumanReview: false, decisionAuditHash: check?.audit_hash ?? null } as any,
+    });
+
+    await recordDecision({
+      applicationId: id, candidateId: application.seekerId, jobId: application.job.id,
+      decision: 'rejected', reasonCode: check?.reason_code ?? null, recordHash: check?.audit_hash ?? null,
+      record: { reasonTitle, reasonSupported: check?.reason_supported ?? null, evidence: check?.data_reasons ?? [], score: check?.overall_score ?? null, decidedBy: req.user.userId },
     });
 
     if (contact) {

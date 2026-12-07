@@ -104,7 +104,7 @@ export default function LoginFormSection() {
           <div className="space-y-2">
             <div className="flex justify-between">
               <Label>Password</Label>
-              <Link href="/forgot-password" className="text-xs text-gray-400 hover:underline">
+              <Link href="/forgot-password" className="text-xs text-gray-600 hover:underline">
                 Forgot Password?
               </Link>
             </div>
@@ -125,7 +125,7 @@ export default function LoginFormSection() {
         <div className="relative">
           <div className="absolute inset-0 flex items-center"><span className="w-full border-t border-black/20" /></div>
           <div className="relative flex justify-center text-xs">
-            <span className="bg-white px-2 text-black/50">or continue with Google</span>
+            <span className="bg-white px-2 text-black/60">or continue with Google</span>
           </div>
         </div>
 

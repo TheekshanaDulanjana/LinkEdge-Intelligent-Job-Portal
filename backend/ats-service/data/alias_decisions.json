@@ -1,0 +1,24 @@
+﻿{
+    "note":  "Manual review of alias-only matches. Accepted = the standard concept is the same skill as the project canonical skill. Everything else stays custom. Reviewer: automated first pass (Claude) - pending confirmation by project author.",
+    "accept":  [
+                   "Cloud Computing",
+                   "Cybersecurity",
+                   "GIS",
+                   "HR Management",
+                   "Interaction Design",
+                   "IoT",
+                   "NLP",
+                   "Identity \u0026 Access Management",
+                   "GCP",
+                   "HuggingFace",
+                   "PLC",
+                   "REST API",
+                   "Redux",
+                   "SEO",
+                   "Social Media Marketing",
+                   "UML",
+                   "Vendor Management",
+                   "Change Management"
+               ],
+    "reject_reason":  "Rejected when the standard concept is broader/narrower/different (e.g. .NET-\u003eVisual Basic, Mocha-\u003eJavaScript, Compliance-\u003eGDPR, Scrum-\u003eICT project management methodologies)."
+}

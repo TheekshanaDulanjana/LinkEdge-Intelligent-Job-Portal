@@ -145,6 +145,11 @@ model Application {
   autoRejected      Boolean           @default(false)
   companyOverride   Boolean           @default(false)
   screenedAt        DateTime?
+  screeningOutcome   String?
+  needsHumanReview   Boolean           @default(false)
+  decisionAuditHash  String?
+  aiNoticeAcceptedAt DateTime?
+  reviewRequestedAt  DateTime?
   createdAt         DateTime          @default(now())
   updatedAt         DateTime          @updatedAt
   job               JobPosting        @relation(fields: [jobId], references: [id])
@@ -344,4 +349,20 @@ model AuditLog {
   @@index([createdAt])
   @@index([action])
   @@index([actorId])
+}
+
+// --- Decision audit (EU AI Act Art.12 record-keeping, GDPR Art.22 / PDPA s.18 review) ---
+model DecisionAudit {
+  id            String   @id @default(uuid())
+  applicationId String
+  candidateId   String
+  jobId         String
+  decision      String
+  reasonCode    String?
+  recordHash    String?
+  record        Json
+  createdAt     DateTime @default(now())
+
+  @@index([applicationId])
+  @@index([candidateId])
 }

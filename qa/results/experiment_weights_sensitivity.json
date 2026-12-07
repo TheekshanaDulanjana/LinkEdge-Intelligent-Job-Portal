@@ -1,0 +1,224 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "candidates_per_seed": 200,
+  "topk_fraction": 0.1,
+  "baseline_weights": {
+    "technical": 0.4,
+    "experience": 0.25,
+    "education": 0.15,
+    "certification": 0.1,
+    "keyword": 0.1
+  },
+  "schemes": {
+    "Baseline 40/25/15/10/10": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "technical +10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "technical -10%": {
+      "spearman": 0.9999982745788707,
+      "kendall": 0.9999291336588838,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "technical +25%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "technical -25%": {
+      "spearman": 0.9886351569571696,
+      "kendall": 0.9595881285628007,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "experience +10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "experience -10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "experience +25%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "experience -25%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "education +10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "education -10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "education +25%": {
+      "spearman": 0.9935572474113157,
+      "kendall": 0.9714842221155411,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "education -25%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "certification +10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "certification -10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "certification +25%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "certification -25%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "keyword +10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "keyword -10%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "keyword +25%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "keyword -25%": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "Ablation: without technical": {
+      "spearman": 0.959022495353984,
+      "kendall": 0.903440024697227,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "Ablation: without experience": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "Ablation: without education": {
+      "spearman": 0.8967101389032468,
+      "kendall": 0.8156256475831192,
+      "topk_overlap": 0.96,
+      "auc": 0.8589399999999999
+    },
+    "Ablation: without certification": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "Ablation: without keyword": {
+      "spearman": 0.9315729937938555,
+      "kendall": 0.8384926427562718,
+      "topk_overlap": 0.2,
+      "auc": 1.0
+    },
+    "Equal weights 20 each": {
+      "spearman": 0.9799024277539038,
+      "kendall": 0.946597874792603,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "Technical-heavy 60/15/10/5/10": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "Experience-heavy 30/40/10/10/10": {
+      "spearman": 1.0,
+      "kendall": 1.0,
+      "topk_overlap": 1.0,
+      "auc": 1.0
+    },
+    "Technical only": {
+      "spearman": 0.74601094618882,
+      "kendall": 0.6298846306416745,
+      "topk_overlap": 0.14,
+      "auc": 0.741
+    }
+  },
+  "monte_carlo_dirichlet": {
+    "spearman": {
+      "mean": 0.9964101424435408,
+      "min": 0.9627335063134752,
+      "p5": 0.9860475687888617
+    },
+    "kendall": {
+      "mean": 0.9875126925457147,
+      "min": 0.9223458038422649,
+      "p5": 0.9522750252780586
+    },
+    "topk_overlap": {
+      "mean": 1.0,
+      "min": 1.0,
+      "p5": 1.0
+    },
+    "auc": {
+      "mean": 0.9999938500000001,
+      "min": 0.9976,
+      "p5": 1.0
+    },
+    "draws": 2000
+  },
+  "baseline_auc": 1.0
+}

@@ -8,6 +8,7 @@ import { applyLimiter, heavyActionLimiter } from '../middleware/security';
 import { validateBody, validateParams, applySchema } from '../lib/validation';
 import { UPLOAD_DIR, MAX_CV_BYTES } from '../config';
 import notificationRoutes from './notification.routes';
+import { requestHumanReview, exportMyData } from '../controllers/privacy.controller';
 
 const router = Router();
 
@@ -19,7 +20,7 @@ const upload = multer({
     // Random name; the extension comes from a whitelist, never from user input.
     filename: (_req, file, cb) => cb(null, `${crypto.randomUUID()}${path.extname(file.originalname).toLowerCase()}`),
   }),
-  limits: { fileSize: MAX_CV_BYTES, files: 1, fields: 5 },
+  limits: { fileSize: MAX_CV_BYTES, files: 1, fields: 6 },
   fileFilter: (_req, file, cb) => {
     const ext = path.extname(file.originalname).toLowerCase();
     if (ALLOWED_EXT.includes(ext)) cb(null, true);
@@ -30,6 +31,8 @@ const upload = multer({
 // Seeker routes
 router.post('/', authenticate, requireSeeker, applyLimiter, upload.single('cv'), validateBody(applySchema), applicationController.apply);
 router.get('/my-applications', authenticate, requireSeeker, applicationController.getMyApplications);
+router.get('/me/data-export', authenticate, requireSeeker, exportMyData);
+router.post('/:id/request-review', authenticate, requireSeeker, validateParams('id'), requestHumanReview);
 
 // Company routes
 router.get('/rejection-reasons', authenticate, requireCompany, applicationController.getRejectionReasons);

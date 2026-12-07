@@ -6,5 +6,5 @@ export const dynamic = 'force-dynamic';
 
 export default async function Page() {
   const c = await getSiteContent();
-  return <BenefitsPage content={c.pageCompanies} />;
+  return <BenefitsPage content={c.pageCompanies} images={['/illustrations/screening.svg', '/illustrations/dashboard.svg', '/illustrations/matching.svg', '/illustrations/profiles.svg']} />;
 }

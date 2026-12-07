@@ -90,6 +90,7 @@ function CombinedProfileContent() {
   });
 
   const [applications, setApplications] = useState<Application[]>([]);
+  const [reviewAsked, setReviewAsked] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [imageFile, setImageFile] = useState<File | null>(null);
@@ -767,6 +768,22 @@ function handleImageChange(e: React.ChangeEvent<HTMLInputElement>) {
                               )}
                               {app.rejectionMessage && (
                                 <p className="text-xs text-slate-500 leading-relaxed font-medium">{app.rejectionMessage}</p>
+                              )}
+                              {reviewAsked.includes(app.id) || (app as any).reviewRequestedAt ? (
+                                <p className="mt-2 text-[11px] font-semibold text-emerald-700">Human review requested.</p>
+                              ) : (
+                                <button
+                                  type="button"
+                                  onClick={async () => {
+                                    try {
+                                      await applicationApi.post(`/applications/${app.id}/request-review`);
+                                      setReviewAsked(prev => [...prev, app.id]);
+                                    } catch { /* ignore */ }
+                                  }}
+                                  className="mt-2 text-[11px] font-bold text-slate-600 underline cursor-pointer"
+                                >
+                                  Ask a person to review this decision
+                                </button>
                               )}
                             </div>
                           )}

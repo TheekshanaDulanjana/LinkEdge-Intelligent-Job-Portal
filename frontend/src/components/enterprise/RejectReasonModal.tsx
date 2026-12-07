@@ -8,11 +8,9 @@ const REASONS = [
   'Qualifications do not match the role',
   'Insufficient experience',
   'Missing required technical skills',
-  'Position requirements changed',
-  'Profile better suited for another role',
-  'Salary expectations do not align',
-  'Selected another candidate',
 ];
+// Only reasons that can be verified against the candidate's own data are offered.
+// The server re-checks the chosen reason and refuses one the data does not support.
 
 export default function RejectReasonModal({
   applicationId, candidateName, onClose, onRejected,

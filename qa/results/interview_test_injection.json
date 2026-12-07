@@ -1,0 +1,37 @@
+{
+  "file": "tests\\test_injection.py",
+  "passed": 6,
+  "total": 6,
+  "results": [
+    {
+      "test": "test_clean_text_not_flagged",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_each_attack_is_detected",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_evaluator_isolates_flags_and_clamps",
+      "status": "PASS",
+      "ms": 2419
+    },
+    {
+      "test": "test_obfuscated_attack_detected",
+      "status": "PASS",
+      "ms": 1
+    },
+    {
+      "test": "test_rule_text_present",
+      "status": "PASS",
+      "ms": 0
+    },
+    {
+      "test": "test_wrap_isolates_and_neutralises_closing_tag",
+      "status": "PASS",
+      "ms": 0
+    }
+  ]
+}

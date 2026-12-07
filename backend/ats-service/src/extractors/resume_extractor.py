@@ -236,6 +236,12 @@ def _extract_skills_from_text(full_text: str, skills_section_text: str = "") -> 
                 if alias_lower in full_ngrams or alias_lower in skills_ngrams:
                     found.add(canonical)
                     break
+    # Extended layer: the rest of ESCO + O*NET (any field). Curated matches are kept as they are.
+    from src.taxonomy.extended_skills import extended_skills
+    if extended_skills.available:
+        found |= extended_skills.match_cv(
+            extended_skills.ngrams(full_text), extended_skills.ngrams(skills_section_text)
+        )
     return sorted(found)
 
 

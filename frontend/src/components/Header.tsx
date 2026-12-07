@@ -322,7 +322,7 @@ export default function Header() {
                         className="absolute right-0 mt-2 w-56 bg-white rounded-2xl shadow-2xl py-2 border border-gray-100 z-50"
                       >
                         <div className="px-4 py-2 border-b border-gray-100 mb-1">
-                          <p className="text-xs text-gray-400 font-medium">Signed in as</p>
+                          <p className="text-xs text-gray-600 font-medium">Signed in as</p>
                           <p className="text-sm font-bold text-gray-800 truncate">{user?.email}</p>
                         </div>
                         {user?.role !== 'SEEKER' && (

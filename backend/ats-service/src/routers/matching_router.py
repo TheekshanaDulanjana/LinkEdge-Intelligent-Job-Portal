@@ -15,6 +15,7 @@ from src.extractors.job_extractor import extract_job_requirements
 from src.extractors.resume_extractor import extract_resume_data
 from src.matching.ai_match import calculate_ai_match
 from src.matching.ats_engine      import ats_engine
+from src.matching.decision_audit import validate_reason, derive_reasons, build_decision_record, seal, verify_decision_record
 from src.matching.rejection_templates import generate_rejection_explanation
 from src.models.schemas           import ParsedResume, BatchJob
 
@@ -230,6 +231,9 @@ async def score_candidate(request: ScoreRequest):
         "score_color":   result.score_color,
         "matched_skills": result.breakdown.matched_skills,
         "missing_skills": result.breakdown.missing_skills,
+        "standard_refs": result.breakdown.standard_refs,
+        "taxonomy_note": result.breakdown.taxonomy_note,
+        "eligibility": result.breakdown.eligibility,
         "breakdown":     result.breakdown.dict(),
     }
 
@@ -382,6 +386,9 @@ class RejectionExplanationRequest(BaseModel):
     job_description:    str = Field(max_length=30000)
     job_requirements:   str = Field(max_length=30000)
     reason_title:       str = Field(max_length=200)
+    # CV text submitted with the application. When present the decision is checked against
+    # exactly this CV (the one that was scored), not whatever is on the profile.
+    cv_text:            Optional[str] = Field(default=None, max_length=150000)
 
 
 @router.post("/rejection-explanation")
@@ -392,7 +399,10 @@ async def rejection_explanation(request: RejectionExplanationRequest):
     match score, so the explanation is always consistent with the score the
     candidate was given. No LLM is called.
     """
-    resume_id, parsed_resume = _get_parsed_resume(request.candidate_id)
+    if request.cv_text:
+        resume_id, parsed_resume = None, _parsed_from_text(request.cv_text)
+    else:
+        resume_id, parsed_resume = _get_parsed_resume(request.candidate_id)
 
     if not parsed_resume:
         fallback = (
@@ -402,7 +412,7 @@ async def rejection_explanation(request: RejectionExplanationRequest):
         )
         return {"has_resume": False, "overall_score": None, "explanation": fallback}
 
-    cached = _get_cached_score(resume_id, request.job_id)
+    cached = _get_cached_score(resume_id, request.job_id) if resume_id else None
     if cached:
         breakdown      = cached["breakdown"]
         overall_score = cached["overall_score"]
@@ -411,20 +421,65 @@ async def rejection_explanation(request: RejectionExplanationRequest):
             request.job_title, request.job_description, request.job_requirements
         )
         result = ats_engine.calculate(parsed_resume, job_reqs)
-        _cache_score(resume_id, request.job_id, result)
+        if resume_id:
+            _cache_score(resume_id, request.job_id, result)
         breakdown      = result.breakdown.dict()
         overall_score = result.overall_score
 
+    supported, code, evidence, msg = validate_reason(request.reason_title, breakdown)
     explanation = generate_rejection_explanation(
-        request.reason_title, breakdown, request.job_title
+        request.reason_title if supported else "", breakdown, request.job_title
     )
+    record = build_decision_record(
+        candidate_id=request.candidate_id, job_id=request.job_id,
+        job_title=request.job_title, overall_score=overall_score,
+        breakdown=breakdown, weights=ats_engine.WEIGHTS,
+        decision="rejected" if supported else "rejection_blocked",
+        reason_title=request.reason_title, reason_code=code, evidence=evidence,
+    )
+    record["reason_supported"] = supported
+    seal(record)
+    _append_audit(record)
 
     return {
-        "has_resume":    True,
-        "overall_score": overall_score,
-        "explanation":   explanation,
-        "breakdown":     breakdown,
+        "has_resume":       True,
+        "overall_score":    overall_score,
+        "explanation":      explanation,
+        "breakdown":        breakdown,
+        "reason_supported": supported,
+        "reason_code":      code,
+        "reason_note":      msg,
+        "data_reasons":     derive_reasons(breakdown),
+        "audit_hash":       record["sha256"],
     }
+
+
+def _append_audit(record: dict):
+    """Append-only JSONL audit log (one decision per line)."""
+    import json, os
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))),
+                        "data", "decision_audit.jsonl")
+    try:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(json.dumps(record, default=str) + "\n")
+    except OSError:
+        pass
+
+
+@router.get("/decision-audit/verify")
+async def verify_audit(audit_hash: str):
+    """Find a logged decision by hash and confirm it has not been altered."""
+    import json, os
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))),
+                        "data", "decision_audit.jsonl")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                rec = json.loads(line)
+                if rec.get("sha256") == audit_hash:
+                    ok = verify_decision_record(rec)
+                    return {"found": True, "intact": ok, "record": rec}
+    return {"found": False}
 
 
 # ─────────────────────────────────────────────────────────────────────────────

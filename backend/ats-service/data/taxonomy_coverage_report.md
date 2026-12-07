@@ -1,0 +1,237 @@
+# Skill taxonomy coverage against published standards
+
+Generated: 2026-12-04
+Sources: ESCO v1.2.1, O*NET 31.0
+Standard entries loaded: 22713
+
+- Project canonical skills: **415**
+- Mapped to a standard entry (exact preferred-label match on canonical name): **195** (47.0%)
+- Custom / unmapped: **220**
+
+By source: ESCO 78, O*NET 117
+Alias-only matches awaiting manual review (not counted as mapped): 39
+
+Matching is exact on normalised preferred labels (canonical name only; alias-only hits go to needs_review_alias_only); no fuzzy matching, so each mapping is reviewable in skill_standard_map.json.
+
+## Unmapped (custom) skills
+
+- .NET
+- A/B Testing
+- API Testing
+- AR/VR
+- AWS CloudFront
+- AWS DynamoDB
+- AWS EC2
+- AWS ECS
+- AWS EKS
+- AWS Lambda
+- AWS RDS
+- AWS S3
+- AWS SNS
+- Accessibility
+- Actix
+- Adobe Lightroom
+- Agile
+- Alpine.js
+- Amazon SQS
+- Ant Design
+- Apache
+- Apache Flink
+- Apache Pulsar
+- Application Security
+- ArgoCD
+- Astro
+- Azure Functions
+- Azure Service Bus
+- Babel
+- Brand Management
+- Bug Tracking
+- BullMQ
+- CI/CD
+- CQRS
+- Celery
+- Chakra UI
+- CircleCI
+- Circuit Design
+- ClickHouse
+- Clojure
+- Cloudflare
+- CockroachDB
+- CodeIgniter
+- Compensation & Benefits
+- Compliance
+- Content Marketing
+- Cryptography
+- Cucumber
+- Cypress
+- D3.js
+- Dart
+- Datadog
+- Design Systems
+- Digital Marketing
+- DigitalOcean
+- Django REST
+- Domain Driven
+- ELK Stack
+- Electron
+- Elixir
+- Email Marketing
+- Entity Framework
+- Ethical Hacking
+- Event Driven
+- Expo
+- Express
+- F#
+- FastAPI
+- Feature Engineering
+- Fiber
+- Final Cut Pro
+- Firebase
+- Firebase Auth
+- Firebase Cloud Messaging
+- Flutter
+- Framer
+- Functional Programming
+- Game Development
+- Gatsby
+- Generative AI
+- Gin
+- GitHub Actions
+- GitLab CI
+- Google Cloud Run
+- Grafana
+- HTML
+- HTMX
+- Healthcare
+- Helm
+- Heroku
+- Hibernate
+- Hono
+- Incident Response
+- InfluxDB
+- Infrastructure as Code
+- Insomnia
+- Ionic
+- Istio
+- JWT
+- Jetpack Compose
+- Kanban
+- LangGraph
+- Laravel
+- Load Balancing
+- Looker
+- MLOps
+- Magento
+- Manual Testing
+- Material UI
+- Matplotlib
+- Mechanical Design
+- Microservices
+- Miro
+- Mobile App Development
+- Mocha
+- Monorepo
+- Motion Design
+- Negotiation
+- NestJS
+- Netlify
+- Network Security
+- Networking
+- New Relic
+- Next.js
+- Nginx
+- Notion
+- Nuxt.js
+- OAuth
+- OKRs
+- OOP
+- OWASP
+- Odoo
+- OpenAI API
+- OpenAPI
+- OpenCV
+- OpenTelemetry
+- Oracle DB
+- PWA
+- Pair Programming
+- Performance Testing
+- Personas
+- Prisma
+- Process Improvement
+- Product Design
+- Product Management
+- Prompt Engineering
+- Prototyping
+- Pulumi
+- Pytest
+- Quality Assurance
+- Quality Management
+- RAG
+- REST Design
+- React Query
+- React Testing Library
+- Recruitment
+- Redis Streams
+- Reinforcement Learning
+- Remix
+- Responsive Design
+- Rust
+- SAFe
+- SDLC
+- SEM
+- SOLID
+- SPSS
+- SQLAlchemy
+- SSL/TLS
+- Scrum
+- Seaborn
+- Sentry
+- Sequelize
+- Serverless
+- Shell
+- Site Reliability
+- Sketch
+- Software Architecture
+- Stakeholder Management
+- Storybook
+- Strapi
+- Styled Components
+- Supabase
+- Supply Chain
+- Svelte
+- Swagger
+- SwiftUI
+- Symfony
+- Tailwind CSS
+- Taxation
+- Teaching
+- Technical Documentation
+- Technical Writing
+- Test Planning
+- Three.js
+- Time Series
+- Training & Development
+- Translation
+- Trello
+- TypeORM
+- UI Design
+- UX Design
+- User Research
+- VBA
+- Vault
+- Vercel
+- Visual Studio Code
+- Vite
+- Vitest
+- Vulnerability Assessment
+- WebAssembly
+- WebSocket
+- Webflow
+- Wireframing
+- Xamarin
+- Zapier
+- Zeplin
+- dbt
+- gRPC
+- shadcn/ui
+- tRPC

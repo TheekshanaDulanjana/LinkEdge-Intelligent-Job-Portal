@@ -36,6 +36,10 @@ class ScoreBreakdown(BaseModel):
     experience_gap:      float
     education_match:     str
     explanation:         Dict[str, str]
+    # Published-standard reference (ESCO / O*NET / Lightcast) per skill; absent = custom skill
+    standard_refs:       Dict[str, Dict[str, Any]] = {}
+    taxonomy_note:       str = ""
+    eligibility:         Dict[str, Any] = {}
 
 
 class ATSResult(BaseModel):

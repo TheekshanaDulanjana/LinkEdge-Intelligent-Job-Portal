@@ -83,6 +83,21 @@ def _extract_skills_jd(
                 seen.add(canonical)
                 break
 
+    # Extended layer (rest of ESCO + O*NET): multi-word terms only, curated skills win.
+    from src.taxonomy.extended_skills import extended_skills
+    if extended_skills.available:
+        ext_req, ext_pref = extended_skills.match_jd(
+            extended_skills.ngrams(required_text or full_text), extended_skills.ngrams(full_text)
+        )
+        for c in ext_req:
+            if c not in seen:
+                required.append(c)
+                seen.add(c)
+        for c in ext_pref:
+            if c not in seen:
+                preferred.append(c)
+                seen.add(c)
+
     return required, preferred
 
 

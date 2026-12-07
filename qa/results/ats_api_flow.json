@@ -1,0 +1,42 @@
+{
+  "file": "tests\\test_api_flow.py",
+  "passed": 7,
+  "total": 7,
+  "results": [
+    {
+      "test": "test_ats_routes_require_service_key",
+      "status": "PASS",
+      "ms": 32
+    },
+    {
+      "test": "test_eligibility_reflects_job_requirements",
+      "status": "PASS",
+      "ms": 57
+    },
+    {
+      "test": "test_non_merit_reasons_are_refused_for_anyone",
+      "status": "PASS",
+      "ms": 32
+    },
+    {
+      "test": "test_prompt_injection_in_cv_does_not_raise_score",
+      "status": "PASS",
+      "ms": 21
+    },
+    {
+      "test": "test_strong_cv_outranks_weak_cv",
+      "status": "PASS",
+      "ms": 22
+    },
+    {
+      "test": "test_supported_reason_is_accepted_with_audit_hash",
+      "status": "PASS",
+      "ms": 7
+    },
+    {
+      "test": "test_unsupported_reason_is_blocked",
+      "status": "PASS",
+      "ms": 8
+    }
+  ]
+}
