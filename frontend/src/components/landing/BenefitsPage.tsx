@@ -8,7 +8,13 @@ import CTASection from '@/components/landing/Cta';
 import type { BenefitPageContent } from '@/lib/siteContent';
 
 /** Shared layout of the "For Job Seekers" and "For Companies" pages. All text comes from the admin-edited content. */
-export default function BenefitsPage({ content }: { content: BenefitPageContent }) {
+export default function BenefitsPage({
+  content,
+  images = ["/illustrations/matching.svg", "/illustrations/dashboard.svg", "/illustrations/profiles.svg"],
+}: {
+  content: BenefitPageContent;
+  images?: string[];
+}) {
   return (
     <div className="min-h-screen bg-slate-50/50 text-slate-800 font-sans">
       <div className="relative w-full bg-gradient-to-br from-[#0025B8] to-[#0F9DE4] px-4 py-24 md:py-32 text-center text-white overflow-hidden shadow-xl">
@@ -61,8 +67,7 @@ export default function BenefitsPage({ content }: { content: BenefitPageContent 
           return (
             <div key={idx} className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center [&>*]:min-w-0">
               <div className={`relative h-80 sm:h-96 rounded-[32px] overflow-hidden shadow-2xl border-4 border-white ${imageFirst ? 'order-2 lg:order-1' : 'order-2'}`}>
-                <Image src="/test.png" alt={sec.title} fill className="object-cover" priority={idx === 0} />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 to-transparent" />
+                <Image src={images[idx % images.length]} alt={sec.title} fill unoptimized className="object-cover" priority={idx === 0} />
               </div>
 
               <motion.div

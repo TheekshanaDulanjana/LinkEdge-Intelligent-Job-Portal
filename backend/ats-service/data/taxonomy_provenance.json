@@ -33,5 +33,16 @@
     }
   ],
   "method": "Each canonical skill in SKILL_TAXONOMY is mapped by exact normalised match of its canonical name to a preferred label in ESCO, then O*NET, then Lightcast (first match wins). Alias-only matches are not accepted automatically (listed under needs_review_alias_only). Skills with no match are reported as custom. See scripts/taxonomy_coverage.py.",
-  "custom_layer": "SKILL_TAXONOMY in src/taxonomy/skill_taxonomy.py provides aliases and matching rules; it does not replace the standards. Unmapped skills are custom and documented in data/taxonomy_coverage_report.md."
+  "custom_layer": "SKILL_TAXONOMY in src/taxonomy/skill_taxonomy.py provides aliases and matching rules; it does not replace the standards. Unmapped skills are custom and documented in data/taxonomy_coverage_report.md.",
+  "extended_layer": {
+    "description": "ESCO v1.2.1, O*NET 31.0, GitHub Linguist languages and Stack Overflow tags added as an extension layer on top of the curated taxonomy (data/extended_skills.json, built by scripts/build_extended_taxonomy.py). Lightcast Open Skills loads automatically when an export is placed in data/lightcast/ (needs a free account).",
+    "entries": 23528,
+    "esco": 13161,
+    "onet": 8320,
+    "rules": "Curated skills win; ESCO language and transversal skills excluded; degree-field names excluded; one-word aliases count only inside a CV skills section; ambiguous alt labels dropped",
+    "built_on": "2026-12-06",
+    "github_linguist": 546,
+    "stackoverflow_tags": 1501,
+    "lightcast": 0
+  }
 }

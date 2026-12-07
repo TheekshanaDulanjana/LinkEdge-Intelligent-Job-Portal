@@ -107,6 +107,14 @@ class ATSEngine:
             candidate.raw_text, job.full_text
         )
 
+        # Field relevance: experience, education and certification points only count in
+        # full when the candidate shows at least some of the job's required skills.
+        # Without this, an accountant got full marks for a developer job (thesis 6.5).
+        relevance = self._field_relevance(tech_score, job.required_skills)
+        exp_score  *= relevance
+        edu_score  *= relevance
+        cert_score *= relevance
+
         overall = (
             tech_score  * self.WEIGHTS["technical"]  +
             exp_score   * self.WEIGHTS["experience"] +
@@ -143,6 +151,10 @@ class ATSEngine:
                 "education":     f"Match type: {edu_match} | Score: {edu_score:.0f}%",
                 "certification": f"{cert_score:.0f}% certification coverage",
                 "keyword":       f"TF-IDF cosine similarity: {kw_score:.0f}%",
+                **({"field_relevance": (
+                    f"Few required skills matched, so experience, education and certification "
+                    f"points are counted at {relevance * 100:.0f}%"
+                )} if relevance < 1.0 else {}),
             },
         )
 
@@ -187,6 +199,17 @@ class ATSEngine:
             base = min(base + (pref_hit / len(preferred_skills)) * 10, 100.0)
 
         return base, matched, missing
+
+    @staticmethod
+    def _field_relevance(tech_score: float, required_skills: list[str]) -> float:
+        """1.0 when at least 40% of the technical score is reached; falls to 0.4 at 0%.
+        Not applied when the job lists no required skills."""
+        if not required_skills:
+            return 1.0
+        ratio = max(0.0, min(tech_score / 100.0, 1.0))
+        if ratio >= 0.4:
+            return 1.0
+        return 0.4 + 0.6 * (ratio / 0.4)
 
     def _score_experience(
         self, candidate_years: float, required_years: float

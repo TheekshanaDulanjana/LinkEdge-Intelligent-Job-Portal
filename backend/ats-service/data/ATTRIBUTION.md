@@ -13,3 +13,7 @@ For the thesis / reports, use:
 Modification notice: the project maps its own canonical skill names and aliases to ESCO and
 O*NET entries. ESCO and O*NET content is not modified; the alias layer and the mapping are
 project-specific and are not part of either standard.
+
+GitHub Linguist (https://github.com/github-linguist/linguist) language list, MIT licence. Used for programming/markup/data language names.
+Stack Overflow tag names and counts via the Stack Exchange API (https://api.stackexchange.com), content licensed CC BY-SA 4.0, attribution required. Only tag names are used; tags with fewer than 3,000 questions and generic programming words are excluded.
+Lightcast Open Skills: not included yet (free account needed). Place the export in data/lightcast/ and rebuild.

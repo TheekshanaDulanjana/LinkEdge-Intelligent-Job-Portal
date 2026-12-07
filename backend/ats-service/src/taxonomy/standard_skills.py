@@ -246,4 +246,8 @@ def get_standard_ref(canonical: str) -> dict | None:
             _CACHE = json.loads(mapped_file.read_text(encoding="utf-8")).get("mapping", {})
         else:
             _CACHE = map_taxonomy(SKILL_TAXONOMY).get("mapping", {})
-    return _CACHE.get(canonical)
+    ref = _CACHE.get(canonical)
+    if ref:
+        return ref
+    from src.taxonomy.extended_skills import extended_skills   # full ESCO / O*NET layer
+    return extended_skills.ref(canonical)

@@ -30,6 +30,16 @@ import {
 import CTASection from '@/components/landing/Cta';
 import type { OverviewContent } from '@/lib/siteContent';
 
+/** Original vector illustrations of the product (public/illustrations, made by scripts/gen_illustrations.py). */
+const CAPABILITY_IMAGES = [
+  "/illustrations/matching.svg",
+  "/illustrations/interview.svg",
+  "/illustrations/screening.svg",
+  "/illustrations/skill-gap.svg",
+  "/illustrations/dashboard.svg",
+  "/illustrations/profiles.svg",
+];
+
 export default function OverviewClient({ content }: { content: OverviewContent }) {
   const [activeTab, setActiveTab] = useState<'talent' | 'enterprise'>('talent');
 
@@ -150,7 +160,7 @@ export default function OverviewClient({ content }: { content: OverviewContent }
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {content.capabilities.items.map((it) => ({ title: it.title, desc: it.description, tag: it.tag, image: "/test.png" })).map((cat, i) => (
+            {content.capabilities.items.map((it, n) => ({ title: it.title, desc: it.description, tag: it.tag, image: CAPABILITY_IMAGES[n % CAPABILITY_IMAGES.length] })).map((cat, i) => (
               <motion.div 
                 key={i}
                 initial={{ opacity: 0, y: 20 }}
@@ -161,9 +171,8 @@ export default function OverviewClient({ content }: { content: OverviewContent }
                 className="bg-white rounded-[32px] border border-slate-100 overflow-hidden shadow-xl shadow-sky-500/5 group flex flex-col justify-between"
               >
                 <div className="relative h-56 w-full overflow-hidden bg-slate-100">
-                  <Image src={cat.image} alt={cat.title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
-                  <span className="absolute top-4 left-4 text-[10px] font-bold text-white uppercase bg-white/20 backdrop-blur-md px-3 py-1 rounded-full border border-white/30">
+                  <Image src={cat.image} alt={cat.title} fill unoptimized className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <span className="absolute top-4 left-4 text-[10px] font-bold text-[#0025B8] uppercase bg-white/90 px-3 py-1 rounded-full border border-sky-100 shadow-sm">
                     {cat.tag}
                   </span>
                 </div>
@@ -200,8 +209,7 @@ export default function OverviewClient({ content }: { content: OverviewContent }
             </div>
 
             <div className="relative flex-1 min-h-[420px] rounded-[32px] overflow-hidden shadow-2xl border-4 border-slate-100 hidden lg:block">
-              <Image src="/test.png" alt="Workflow Portrait" fill className="object-cover" priority />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-transparent" />
+              <Image src="/illustrations/workflow.svg" alt="The five steps from profile to interview" fill unoptimized className="object-cover" priority />
               
             </div>
           </motion.div>
@@ -211,33 +219,33 @@ export default function OverviewClient({ content }: { content: OverviewContent }
             {[
               {
                 icon: Headphones,
-                step: "Phase 01",
-                title: "Initial Consultation & Intake",
-                desc: "We analyze your hiring requisitions or professional career targets to establish exact benchmarks."
+                step: "Step 01",
+                title: "Create your profile",
+                desc: "Job seekers upload a CV and add links; companies set up a hiring profile. Both start free."
               },
               {
                 icon: Search,
-                step: "Phase 02",
-                title: "Algorithmic Sourcing & Vetting",
-                desc: "Our neural engine parses repositories and candidate databases to extract top-tier matches."
+                step: "Step 02",
+                title: "Post or find a job",
+                desc: "Companies publish openings with the skills they need. Seekers browse and apply in a few clicks."
               },
               {
                 icon: Briefcase,
-                step: "Phase 03",
-                title: "Evaluation & Interview Simulation",
-                desc: "Candidates undergo structured AI evaluations and mock practice sessions for role readiness."
+                step: "Step 03",
+                title: "Match and score with reasons",
+                desc: "Skills in the CV are compared with the job using a transparent scoring model, and every score shows why."
               },
               {
                 icon: FileCheck,
-                step: "Phase 04",
-                title: "Credential & Compliance Check",
-                desc: "Thorough validation of portfolios, work history, references, and technical credentials."
+                step: "Step 04",
+                title: "Practise and review",
+                desc: "Seekers practise interviews and see skill gaps with course suggestions. Recruiters review a ranked applicant list."
               },
               {
                 icon: ShieldCheck,
-                step: "Phase 05",
-                title: "Onboarding & Transaction Support",
-                desc: "End-to-end support in finalizing offers, contract execution, and team integration."
+                step: "Step 05",
+                title: "Interview and decide",
+                desc: "Schedule interviews in the hiring pipeline. People make every hiring decision; the score only helps order the list."
               },
             ].map((step, i) => (
               <motion.div 
@@ -331,7 +339,7 @@ export default function OverviewClient({ content }: { content: OverviewContent }
                 {[
                   { title: "Automated Applicant Ranking", desc: "Save hours by letting our ATS sort incoming talent by exact relevance score." },
                   { title: "Centralized HR Hub", desc: "Manage postings, interview venues, application statuses, and notes in one place." },
-                  { title: "Verified Portfolios", desc: "Review genuine GitHub, Behance, and verified project records prior to interviews." },
+                  { title: "Human-in-the-loop Decisions", desc: "Scores explain themselves and never reject anyone automatically. A recruiter makes each final call." },
                 ].map((item, idx) => (
                   <div key={idx} className="bg-white p-8 rounded-[28px] border border-sky-100 shadow-xl space-y-3">
                     <ShieldCheck className="w-8 h-8 text-[#0F9DE4]" />
@@ -352,9 +360,9 @@ export default function OverviewClient({ content }: { content: OverviewContent }
             <Terminal className="w-6 h-6" />
           </div>
           <h3 className="text-2xl sm:text-3xl font-semibold text-slate-900 tracking-tight">
-            &ldquo;Building the intelligent bridge where exceptional careers and elite companies meet.&rdquo;
+            &ldquo;Hiring that is faster for companies, clearer for candidates, and always decided by people.&rdquo;
           </h3>
-          <p className="text-xs font-bold text-slate-400 uppercase tracking-widest">— The SkillSync Engineering & Product Team</p>
+          <p className="text-xs font-bold text-slate-400 uppercase tracking-widest">SkillSync</p>
         </div>
 
       </div>

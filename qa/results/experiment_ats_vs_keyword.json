@@ -9,13 +9,13 @@
   ],
   "naive_keyword": {
     "tp": 150,
-    "fp": 124,
+    "fp": 128,
     "fn": 0,
-    "tn": 26,
-    "precision": 0.547,
+    "tn": 22,
+    "precision": 0.54,
     "recall": 1.0,
-    "f1": 0.708,
-    "accuracy": 0.587
+    "f1": 0.701,
+    "accuracy": 0.573
   },
   "skillsync_ats": {
     "tp": 150,
