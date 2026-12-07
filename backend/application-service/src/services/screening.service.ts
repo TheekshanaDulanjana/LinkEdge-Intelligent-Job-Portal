@@ -1,7 +1,6 @@
-import { PrismaClient } from '@prisma/client';
 import { scoreApplicationsDetailed } from './scoring.service';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 /** Weight of the AI match in the screening decision; the rest is the ATS keyword score. */
 const AI_WEIGHT = 0.6;

@@ -1,8 +1,7 @@
 import { Response } from 'express';
-import { PrismaClient } from '@prisma/client';
 import { recordDecision } from '../services/audit.service';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 /** POST /applications/:id/request-review - candidate asks for a human to review the decision (GDPR Art.22(3), PDPA s.18). */
 export async function requestHumanReview(req: any, res: Response) {

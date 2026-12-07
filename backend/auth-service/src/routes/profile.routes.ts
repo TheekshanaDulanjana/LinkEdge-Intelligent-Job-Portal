@@ -6,7 +6,7 @@ import jwt from 'jsonwebtoken';
 import { PrismaClient } from '@prisma/client';
 
 const router = Router();
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 function auth(req: any, res: Response, next: NextFunction): void {
   const token = req.headers.authorization?.split(' ')[1];

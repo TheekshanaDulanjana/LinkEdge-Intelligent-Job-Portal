@@ -9,7 +9,7 @@ import crypto from 'crypto';
 import { uploadLimiter } from '../../../shared/security/rateLimiter';
 
 const router = Router();
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 const ATS_URL = process.env.ATS_SERVICE_URL || 'http://localhost:8003';
 
 // ── Inline JWT middleware ──────────────────────────────────────────────────

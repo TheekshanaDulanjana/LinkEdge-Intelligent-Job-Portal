@@ -1,5 +1,4 @@
 import { Response } from 'express';
-import { PrismaClient } from '@prisma/client';
 import axios from 'axios';
 import { scoreApplications, usableCvText } from '../services/scoring.service';
 import { overridePatch } from '../services/screening.service';
@@ -8,7 +7,7 @@ import { APPLICATION_LIST_SELECT } from '../lib/select';
 import { ATS_URL } from '../config';
 import { recordDecision } from '../services/audit.service';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 const AI_URL    = process.env.AI_SERVICE_URL || 'http://localhost:8001';
 const NOTIF_URL = process.env.NOTIFICATION_SERVICE_URL || 'http://localhost:3004';
 const AUTH_URL  = process.env.AUTH_SERVICE_URL || 'http://localhost:3001';

@@ -14,7 +14,7 @@ import { loginLimiter } from '../../../shared/security/rateLimiter';
 import { saveImage, deleteImage, MAX_IMAGE_BYTES } from '../services/storage.service';
 
 const router = Router();
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 // -- Image upload: kept in memory, validated by content, then stored by storage.service --
 const profileUpload = multer({

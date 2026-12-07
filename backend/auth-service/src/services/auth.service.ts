@@ -7,7 +7,7 @@ import { AppError } from '../../../shared/middleware/errorHandler';
 import { createLogger } from '../../../shared/logger/logger';
 import { purgeUser } from './accountPurge';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 const logger = createLogger('auth-service');
 const BCRYPT_ROUNDS = parseInt(process.env.BCRYPT_ROUNDS || '12');
 const NOTIFICATION_URL = process.env.NOTIFICATION_SERVICE_URL || 'http://localhost:3004';
@@ -186,9 +186,10 @@ export const authService = {
       include: { seeker: true, company: true },
     });
 
-    if (!user) throw new AppError('Email not found.', 404, 'NOT_FOUND');
-    if (user.isEmailVerified) {
-      throw new AppError('Email already verified.', 400, 'ALREADY_VERIFIED');
+    // Same answer whether or not the account exists / is already verified, so this
+    // endpoint cannot be used to find out which e-mail addresses are registered.
+    if (!user || user.isEmailVerified) {
+      return { message: 'If this account needs verification, a new code has been sent.' };
     }
 
     const code = generateCode(6);

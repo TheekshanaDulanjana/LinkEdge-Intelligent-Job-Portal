@@ -1,7 +1,6 @@
-import { PrismaClient } from '@prisma/client';
 import axios from 'axios';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 const NOTIFICATION_URL = process.env.NOTIFICATION_SERVICE_URL || 'http://localhost:3004';
 const SERVICE_KEY = process.env.INTERNAL_SERVICE_KEY || '';
 

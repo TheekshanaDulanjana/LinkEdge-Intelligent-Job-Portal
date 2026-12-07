@@ -1,6 +1,5 @@
 import { Request, Response } from 'express';
 import { applicationService } from '../services/application.service';
-import { PrismaClient } from '@prisma/client';
 import { notificationHelper } from '../services/notification.helper';
 import pdfParse = require('pdf-parse');
 import fs from 'fs';
@@ -11,7 +10,7 @@ import { UPLOAD_DIR, ATS_URL } from '../config';
 import { statusSchema } from '../lib/validation';
 import { APPLICATION_LIST_SELECT } from '../lib/select';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 // Only reasons that can be verified against the candidate's ATS data (see ats-service decision_audit.py).
 const REJECTION_REASONS = [
@@ -55,6 +54,13 @@ export const applicationController = {
 
       // Body is validated by the route (applySchema); jobId is a uuid here.
       const { jobId, coverLetter, aiNoticeAccepted } = req.body;
+
+      // Server-side enforcement of the AI-use notice (the UI modal alone is bypassable).
+      if (aiNoticeAccepted !== true) {
+        discard(filePath);
+        res.status(400).json({ success: false, code: 'AI_NOTICE_REQUIRED', message: 'You must accept the AI-use notice before applying.' });
+        return;
+      }
 
       // Check the real content, not just the file extension.
       const head = Buffer.alloc(8);

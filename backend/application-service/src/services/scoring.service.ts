@@ -1,8 +1,7 @@
-import { PrismaClient } from '@prisma/client';
 import axios from 'axios';
 import { ATS_URL } from '../config';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 export interface ScorableApplication {
   id: string;

@@ -1,5 +1,4 @@
 import { Response } from 'express';
-import { PrismaClient } from '@prisma/client';
 import axios from 'axios';
 import { scoreApplications, usableCvText } from '../services/scoring.service';
 import { overridePatch } from '../services/screening.service';
@@ -8,7 +7,7 @@ import { statusSchema, isUuid } from '../lib/validation';
 
 import { ATS_URL } from '../config';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 async function getCompanyId(req: any): Promise<string | null> {
   const company = await prisma.company.findFirst({

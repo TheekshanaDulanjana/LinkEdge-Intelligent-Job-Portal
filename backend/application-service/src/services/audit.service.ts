@@ -1,6 +1,5 @@
-import { PrismaClient } from '@prisma/client';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 /** Append one decision to the audit table. Never throws: auditing must not break the request. */
 export async function recordDecision(d: {

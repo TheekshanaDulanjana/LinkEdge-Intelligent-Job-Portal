@@ -23,6 +23,7 @@ Quality objectives: (1) no applicant is rejected without human action and a data
 | Accessibility | WCAG 2.2 AA automated audit of public pages | axe-core + Playwright | `frontend/scripts/a11y-audit.cjs` |
 | Structured data | JobPosting JSON-LD validity | script | `frontend/scripts/check-jobposting.cjs` |
 | System / regression (manual + earlier automation) | 233 functional test cases | see `SkillSync_QA_Test_Report.xlsx` | project root |
+| Service re-verification, 7 Dec 2026 (API/service, isolated QA stack) | 233 cases (209 automated, 24 manual/UI not run) | 196 pass / 5 fail / 8 blocked; see `Reference Documents/QA/SkillSync_Full_QA_Report.docx` and `.xlsx` | `qa/full_qa/`, `qa/results/full_qa_run.json` |
 | Usability | task-based test with 5-10 users + SUS | human | see section 7 |
 
 Entry criteria: build compiles, services start. Exit criteria: all critical/high requirements have at least one passing test; no open Critical defects; known limitations documented.
@@ -46,7 +47,7 @@ Status legend: PASS = executed, result recorded; PENDING = test exists/planned, 
 | R-07 | No applicant is auto-rejected; low score only flags for human review | `flow_test.py` + `screening.service.ts` | `flow_test.py`: no applicant rejected after apply | PASS (flag check SKIPPED: needs AI service, DEF-040) |
 | R-08 | Recruiter reject action blocked with 422 when reason unsupported; 503 if ATS down | `flow_test.py`: 422 for unsupported reason, status route 400, 200 + audit hash for supported reason | `qa/results/e2e_flow.json` | PASS (found and fixed DEF-041) |
 | R-09 | Applicant can request human review and export own data | `flow_test.py`: request review, export own data only, cross-user review refused (404) | `qa/results/e2e_flow.json` | PASS |
-| R-10 | AI-use notice must be accepted before applying | `ApplicationModal.tsx`, `aiNoticeAccepted` validation | needs UI/DB run | PENDING |
+| R-10 | AI-use notice must be accepted before applying | `ApplicationModal.tsx`, `aiNoticeAccepted` validation; server check added 7 Dec 2026 | `full_qa` APP-002 (API) | PASS (API); modal UI still manual |
 | R-11 | Candidate protected attributes do not influence scores (name counterfactual, selection-rate impact ratio) | `scripts/bias_check.py` | `data/bias_check_report.md` | PASS (synthetic) |
 | R-12 | CV parsing accuracy above floor on labelled synthetic CVs | `test_parsing_accuracy_floor`; `parsing_benchmark.py` | `ats_test_parsing_benchmark.json`, `data/parsing_benchmark_report.md` | PASS (synthetic) |
 | R-13 | Skills reference published standards (ESCO v1.2.1, O*NET 31.0) | 6 taxonomy tests | unittest run: 6/6 OK | PASS |

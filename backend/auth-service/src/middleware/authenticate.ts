@@ -3,7 +3,7 @@ import { authService } from '../services/auth.service';
 import { JwtPayload } from '../types';
 import { PrismaClient } from '@prisma/client';
 
-const prisma = new PrismaClient();
+import { prisma } from '../lib/prisma';
 
 // Extend Express Request so TypeScript knows about req.user
 declare global {
