@@ -1,8 +1,7 @@
 import { Router, Response } from 'express';
 import { PrismaClient } from '@prisma/client';
 import jwt from 'jsonwebtoken';
-import path from 'path';
-import fs from 'fs';
+import { readDocument } from '../services/storage.service';
 
 const router = Router();
 import { prisma } from '../lib/prisma';
@@ -162,15 +161,17 @@ router.get('/:seekerId/resume/file', auth, companyOnly, async (req: any, res: Re
       return;
     }
 
-    const absolutePath = path.resolve(resume.filePath);
-    if (!fs.existsSync(absolutePath)) {
-      res.status(404).json({ success: false, message: 'File does not exist on server storage' });
+    let data: Buffer;
+    try {
+      data = await readDocument(resume.filePath);
+    } catch {
+      res.status(404).json({ success: false, message: 'File does not exist in storage' });
       return;
     }
 
     res.setHeader('Content-Type', resume.mimeType || 'application/pdf');
-    res.setHeader('Content-Disposition', `inline; filename="${resume.originalName}"`);
-    fs.createReadStream(absolutePath).pipe(res);
+    res.setHeader('Content-Disposition', `inline; filename="${encodeURIComponent(resume.originalName || 'resume')}"`);
+    res.send(data);
   } catch (e) {
     console.error('[candidate/resume/file]', e);
     res.status(500).json({ success: false, message: 'Failed to retrieve resume file' });

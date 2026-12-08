@@ -5,6 +5,8 @@
 .env.*.local
 **/.env
 **/.env.*
+!.env.example
+!**/.env.example
 
 # Dependencies
 node_modules/
@@ -48,3 +50,10 @@ backend/ats-service/data/esco/
 backend/ats-service/data/onet/
 backend/ats-service/data/lightcast/
 ESCO dataset*.zip
+
+# Test output
+frontend/test-results/
+frontend/playwright-report/
+**/*.pid
+qa/full_qa/logs/
+testing/results/

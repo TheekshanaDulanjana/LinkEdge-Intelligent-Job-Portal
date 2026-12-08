@@ -15,6 +15,7 @@ import candidatesRoutes from './routes/candidates.routes';
 import analyticsRoutes from './routes/analytics.routes';
 import calendarRoutes from './routes/calendar.routes';
 import jobApplicantsRoutes from './routes/jobApplicants.routes';
+import { isRemoteStorage, assertStorageConfig } from './storage';
 
 const app = express();
 const PORT = process.env.PORT || 3003;
@@ -40,7 +41,7 @@ app.get('/health', (_req, res) => {
 });
 
 // Uploaded CVs (opened by companies from the applicants list)
-app.use('/uploads', express.static(UPLOAD_DIR, { index: false, dotfiles: 'deny' }));
+if (!isRemoteStorage) app.use('/uploads', express.static(UPLOAD_DIR, { index: false, dotfiles: 'deny' }));
 
 // Route registrations
 app.use('/api/v1/applications', applicationRoutes);
@@ -60,6 +61,7 @@ app.use((_req, res) => {
 
 app.use(errorHandler);
 
+assertStorageConfig();
 app.listen(PORT, (err?: Error) => {
   if (err) {
     console.error(`Application service could not start on port ${PORT}: ${err.message}. Is another copy already running? Stop it and try again.`);

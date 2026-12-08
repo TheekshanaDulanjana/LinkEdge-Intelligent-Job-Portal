@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { Search, Bell, ChevronDown, Settings, Briefcase, Users, CornerDownLeft, CheckCheck, UserPlus, Info } from 'lucide-react';
 import { applicationApi } from '@/lib/api';
 import { cx, relTime } from '@/components/enterprise/dashboard/primitives';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface Props {
   userName: string;
@@ -193,10 +194,7 @@ export default function TopHeader({ userName, userAvatar }: Props) {
         <div className="relative">
           <button onClick={() => { setMenuOpen(v => !v); setBellOpen(false); }}
             className="flex items-center gap-2 h-9 pl-1.5 pr-2.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 transition-colors cursor-pointer">
-            {userAvatar
-              // eslint-disable-next-line @next/next/no-img-element
-              ? <img src={userAvatar} alt={userName} className="w-6 h-6 rounded-md object-cover" />
-              : <span className="w-6 h-6 rounded-md bg-gradient-to-br from-[#0063CE] to-[#0084DA] text-white text-xs font-semibold flex items-center justify-center">{userName?.[0]?.toUpperCase()}</span>}
+            <UserAvatar src={userAvatar} alt={userName} className="w-6 h-6 rounded-md" />
             <span className="text-xs font-semibold text-slate-700 hidden sm:block truncate max-w-[130px]">{userName}</span>
             <ChevronDown className={cx('w-3.5 h-3.5 text-slate-500 transition-transform', menuOpen && 'rotate-180')} />
           </button>

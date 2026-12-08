@@ -7,6 +7,7 @@ import Link from 'next/link';
 import api from '@/lib/api';
 import { ArrowLeft, Briefcase, Building2, CalendarDays, ChevronRight, Globe, MapPin, Phone, Wallet, Share2, CheckCircle2 } from 'lucide-react';
 import Header from '@/components/Header';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface CompanyJob {
   id: string;
@@ -123,13 +124,7 @@ export default function PublicCompanyProfilePage() {
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
               {/* Avatar Logo */}
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-[28px] border-4 border-white bg-white shadow-xl overflow-hidden shrink-0 -mt-14 sm:-mt-16 relative">
-                {company.logoUrl ? (
-                  <img src={assetUrl(company.logoUrl)} alt={company.companyName} className="w-full h-full object-cover" />
-                ) : (
-                  <div className="w-full h-full bg-gradient-to-br from-sky-50 to-blue-100 flex items-center justify-center text-[#0025B8] font-black text-4xl">
-                    {company.companyName[0]?.toUpperCase()}
-                  </div>
-                )}
+                <UserAvatar src={company.logoUrl ? assetUrl(company.logoUrl) : null} alt={company.companyName} className="w-full h-full rounded-none" />
               </div>
 
               {/* Title & Meta */}

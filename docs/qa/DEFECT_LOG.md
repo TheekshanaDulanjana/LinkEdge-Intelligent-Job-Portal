@@ -49,3 +49,21 @@ Statuses below are the author's reading of the code after this phase; each must 
 ## D. Defect metrics (this phase)
 
 14 defects fixed (3 Critical, 4 High, 5 Medium, 2 Low); 5 open (4 Medium, 1 Low) plus 1 environment issue resolved. The two most serious (DEF-041 gate bypass, DEF-042) were found only by the database-backed end-to-end run, not by unit tests: the unit tests passed while the integrated flow was wrong. No defect was found by end users because user testing has not been done yet.
+
+## E. December 2026 round (full QA suite, 9 December)
+
+Found by the 209-case API suite, the Jest unit tests and the Playwright/axe frontend tests, and fixed in the same round.
+
+| ID | Title | Sev | Fix | Verification |
+|---|---|---|---|---|
+| QD-01 | Logout did not invalidate tokens (LOG-012) | High | Token-id (jti) deny-list; `POST /auth/logout`; refresh tokens rotate once | API LOG-012 pass; 8 unit tests |
+| QD-02 | Changing the password did not end old sessions (PWD-006) | High | `passwordChangedAt` compared with token `iat`; `POST /auth/change-password` | API PWD-006 pass; unit tests |
+| QD-03 | Refresh token was not verified separately (AUTH-001) | Medium | `/refresh-token` accepts the refresh token and rotates it | API AUTH-001 pass |
+| QD-04 | Wrong-length service key crashed the request (`timingSafeEqual`) | Medium | Lengths compared first; wrong key returns 403 | UT-SHR-005 |
+| QD-05 | Colour contrast failures on Landing, Jobs, For Job Seekers, For Companies (axe `color-contrast`) | Medium | Header, labels and secondary text darkened; light-top pages use the dark-on-white header | Playwright/axe pass on all 9 public pages |
+| QD-06 | Horizontal scroll on phones (375 px) on Login and Register (slide-in animation) | Low | `overflow-x-clip` on the page container | Playwright pass |
+| QD-07 | CVs stored on the local disk and readable by file name | High (production) | Private R2 bucket, signed links; ATS parses file bytes; local files only in development | Unit tests UT-STO-001..005; manual R2 check pending real keys |
+| QD-08 | E-mail depended on an SMTP account | Medium | Brevo transactional API; production refuses to start without a key | UT-NOT-006..010 |
+| QD-09 | Missing profile photo showed initials or a broken image | Low | `UserAvatar` default user icon | tsc; visual check |
+
+Still open after this round: DEF-035 / ATS-116 (skill hierarchy), DEF-013 / SEC-005 (token in `localStorage`; the front end does not call `/auth/logout` yet), ESLint (68 React-hooks and `any` findings).

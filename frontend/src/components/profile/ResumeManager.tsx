@@ -460,7 +460,7 @@ export default function ResumeManager() {
                     <div className="rounded-lg border border-slate-100 p-3 text-center"><p className="text-sm font-bold text-slate-900 truncate">{resume.jobTitle || '—'}</p><p className="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Title</p></div>
                   </div>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    {resume.parseError ? 'Some data may be limited. You can still apply to jobs.' : 'Your CV is ready for ATS matching.'} You can see these details any time under "Extracted details".
+                    {resume.parseError ? 'Some data may be limited. You can still apply to jobs.' : 'Your CV is ready for ATS matching.'} You can see these details any time under &quot;Extracted details&quot;.
                   </p>
                 </div>
               )}

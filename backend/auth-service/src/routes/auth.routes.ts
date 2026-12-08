@@ -183,10 +183,39 @@ router.get('/me', authenticate, async (req, res, next) => {
   } catch (e) { next(e); }
 });
 
-router.post('/refresh-token', authenticate, async (req: any, res, next) => {
+// Renew a session. Send the refresh token in the body (preferred); a still-valid access token also works (older clients).
+router.post('/refresh-token', async (req: any, res, next) => {
   try {
-    const data = await authService.refreshSession(req.user.userId);
-    res.json({ success: true, data });
+    const refreshToken = req.body?.refreshToken;
+    if (typeof refreshToken === 'string' && refreshToken) {
+      const data = await authService.refreshWithToken(refreshToken);
+      res.json({ success: true, data });
+      return;
+    }
+    authenticate(req, res, async (err?: any) => {
+      if (err) return next(err);
+      try {
+        const data = await authService.refreshSession(req.user.userId);
+        res.json({ success: true, data });
+      } catch (e) { next(e); }
+    });
+  } catch (e) { next(e); }
+});
+
+router.post('/logout', authenticate, async (req: any, res, next) => {
+  try {
+    res.json({ success: true, ...authService.logout(req.user, req.body?.refreshToken) });
+  } catch (e) { next(e); }
+});
+
+const changePasswordSchema = z.object({
+  currentPassword: z.string().min(1, 'Current password is required').max(128),
+  newPassword: V.newPassword,
+});
+router.post('/change-password', authenticate, validate(changePasswordSchema), async (req: any, res, next) => {
+  try {
+    const data = await authService.changePassword(req.user.userId, req.body.currentPassword, req.body.newPassword);
+    res.json({ success: true, message: 'Password changed.', data });
   } catch (e) { next(e); }
 });
 

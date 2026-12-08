@@ -1,4 +1,4 @@
-from src.security.paths import safe_upload_path
+from src.security.paths import safe_upload_path, local_document
 import os
 import json
 import uuid
@@ -17,7 +17,9 @@ router = APIRouter()
 class ParseResumeRequest(BaseModel):
     candidate_id: str = Field(max_length=64)
     resume_id:    str = Field(max_length=64)
-    file_path:    str = Field(max_length=1000)
+    file_path:    Optional[str] = Field(default=None, max_length=1000)
+    content_b64:  Optional[str] = Field(default=None, max_length=15_000_000)
+    filename:     Optional[str] = Field(default=None, max_length=255)
 
 
 # DB helpers
@@ -121,7 +123,8 @@ async def parse_resume(
     No external API calls.
     """
     try:
-        raw_text     = document_parser.parse(str(safe_upload_path(request.file_path)))
+        with local_document(request.file_path, request.content_b64, request.filename) as doc_path:
+            raw_text = document_parser.parse(str(doc_path))
         cleaned_text = skill_normalizer.clean_text(raw_text)
         parsed       = extract_resume_data(cleaned_text)
 

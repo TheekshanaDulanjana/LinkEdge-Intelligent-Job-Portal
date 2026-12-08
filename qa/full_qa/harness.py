@@ -117,13 +117,24 @@ def tok(email, pwd=PWD):
     return t
 
 
+def _run_ps(script, label):
+    """Run a restart script. Output goes to a temp file, not a pipe: the restarted service keeps the
+    pipe handle open, so a pipe would never reach end-of-file and the call would time out."""
+    import subprocess, tempfile
+    with tempfile.TemporaryFile(mode="w+", encoding="utf-8", errors="replace") as out:
+        try:
+            subprocess.run(["powershell", "-ExecutionPolicy", "Bypass", "-File", os.path.join(HERE, script)],
+                           stdout=out, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, timeout=150)
+        except subprocess.TimeoutExpired:
+            print(f"  [{label}] timed out")
+            return
+        out.seek(0)
+        print(f"  [{label}]", out.read().strip()[-40:])
+
+
 def restart_job():
-    import subprocess
-    p = subprocess.run(["powershell", "-ExecutionPolicy", "Bypass", "-File", os.path.join(HERE, "restart_job.ps1")], capture_output=True, text=True, timeout=120)
-    print("  [restart job]", p.stdout.strip()[-40:])
+    _run_ps("restart_job.ps1", "restart job")
 
 
 def restart_auth():
-    import subprocess
-    p = subprocess.run(["powershell", "-ExecutionPolicy", "Bypass", "-File", os.path.join(HERE, "restart_auth.ps1")], capture_output=True, text=True, timeout=120)
-    print("  [restart auth]", p.stdout.strip()[-40:])
+    _run_ps("restart_auth.ps1", "restart auth")

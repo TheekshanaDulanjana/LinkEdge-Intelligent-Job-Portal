@@ -1,4 +1,4 @@
-from src.security.paths import safe_upload_path
+from src.security.paths import safe_upload_path, local_document
 import os
 import json
 import uuid
@@ -601,22 +601,25 @@ MAX_EXTRACT_BYTES = 10 * 1024 * 1024
 
 
 class ExtractTextRequest(BaseModel):
-    file_path: str = Field(max_length=1000)
+    file_path: Optional[str] = Field(default=None, max_length=1000)
+    content_b64: Optional[str] = Field(default=None, max_length=15_000_000)
+    filename: Optional[str] = Field(default=None, max_length=255)
 
 
 @router.post("/extract-text")
 async def extract_text(request: ExtractTextRequest):
-    """Readable text of a stored CV file (PDF / DOCX / TXT). Empty text means unreadable (e.g. scanned)."""
-    path = safe_upload_path(request.file_path)
-    if path.suffix.lower() not in ALLOWED_EXTRACT_SUFFIXES:
-        raise HTTPException(status_code=400, detail="Unsupported file type")
-    if not path.is_file():
-        raise HTTPException(status_code=404, detail="File not found")
-    if path.stat().st_size > MAX_EXTRACT_BYTES:
-        raise HTTPException(status_code=413, detail="File too large")
-    try:
-        text = skill_normalizer.clean_text(document_parser.parse(str(path)))
-    except Exception as exc:
-        return {"success": True, "text": "", "readable": False, "error": str(exc)[:200]}
+    """Readable text of a CV (PDF / DOCX / TXT), from a stored file or from bytes sent in the request.
+    Empty text means unreadable (e.g. scanned)."""
+    with local_document(request.file_path, request.content_b64, request.filename) as path:
+        if path.suffix.lower() not in ALLOWED_EXTRACT_SUFFIXES:
+            raise HTTPException(status_code=400, detail="Unsupported file type")
+        if not path.is_file():
+            raise HTTPException(status_code=404, detail="File not found")
+        if path.stat().st_size > MAX_EXTRACT_BYTES:
+            raise HTTPException(status_code=413, detail="File too large")
+        try:
+            text = skill_normalizer.clean_text(document_parser.parse(str(path)))
+        except Exception as exc:
+            return {"success": True, "text": "", "readable": False, "error": str(exc)[:200]}
     text = text[:150000]
     return {"success": True, "text": text, "readable": len(text.strip()) >= MIN_READABLE_CHARS}

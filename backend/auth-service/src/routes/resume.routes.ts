@@ -1,11 +1,10 @@
 import { Router, Response, NextFunction } from 'express';
 import multer from 'multer';
 import path from 'path';
-import fs from 'fs';
 import jwt from 'jsonwebtoken';
 import { PrismaClient } from '@prisma/client';
 import axios from 'axios';
-import crypto from 'crypto';
+import { saveDocument, readDocument, deleteDocument, isRemoteRef } from '../services/storage.service';
 import { uploadLimiter } from '../../../shared/security/rateLimiter';
 
 const router = Router();
@@ -38,21 +37,9 @@ function seekerOnly(req: any, res: Response, next: NextFunction): void {
   next();
 }
 
-// ── Multer storage ───────────────────────────────────────────────────────────
-const storage = multer.diskStorage({
-  destination: (req, file, cb) => {
-    const dir = path.join(process.cwd(), 'uploads', 'resumes');
-    fs.mkdirSync(dir, { recursive: true });
-    cb(null, dir);
-  },
-  filename: (req: any, file, cb) => {
-    // Random, unguessable name; extension is whitelisted by fileFilter below.
-    cb(null, `resume-${crypto.randomUUID()}${path.extname(file.originalname).toLowerCase()}`);
-  },
-});
-
+// ── Multer: keep the upload in memory, validate it, then hand it to storage ─────
 const upload = multer({
-  storage,
+  storage: multer.memoryStorage(),
   limits: { fileSize: 10 * 1024 * 1024 },
   fileFilter: (req, file, cb) => {
     const allowed = ['.pdf', '.doc', '.docx', '.txt'];
@@ -80,32 +67,27 @@ router.post(
       }
 
       // Check the real content, not just the extension.
-      const fd = fs.openSync(req.file.path, 'r');
-      const head = Buffer.alloc(8);
-      const read = fs.readSync(fd, head, 0, 8, 0);
-      fs.closeSync(fd);
+      const buf: Buffer = req.file.buffer;
+      const head = buf.subarray(0, 8);
       const ext = path.extname(req.file.originalname).toLowerCase();
-      const okPdf = ext === '.pdf' && head.slice(0, 5).toString('latin1') === '%PDF-';
+      const okPdf = ext === '.pdf' && head.subarray(0, 5).toString('latin1') === '%PDF-';
       const okDocx = ext === '.docx' && head[0] === 0x50 && head[1] === 0x4b && head[2] === 0x03 && head[3] === 0x04;
-      const okDoc = ext === '.doc' && head.slice(0, 4).equals(Buffer.from([0xd0, 0xcf, 0x11, 0xe0]));
-      const okTxt = ext === '.txt' && read > 0 && !head.slice(0, read).includes(0);
+      const okDoc = ext === '.doc' && head.subarray(0, 4).equals(Buffer.from([0xd0, 0xcf, 0x11, 0xe0]));
+      const okTxt = ext === '.txt' && head.length > 0 && !head.includes(0);
       if (!okPdf && !okDocx && !okDoc && !okTxt) {
-        try { fs.unlinkSync(req.file.path); } catch { /* ignore */ }
         res.status(400).json({ success: false, message: 'The file content does not match its type. Upload a real PDF, Word or TXT file.' });
         return;
       }
 
       const { userId } = req.user;
-      const filePath = req.file.path;
+      const filePath = await saveDocument(buf, ext, req.file.mimetype);
 
-      // Remove old file from disk if replacing
+      // Remove the old file if replacing
       const existing = await prisma.candidateResume.findUnique({
         where: { candidateId: userId },
         select: { filePath: true },
       });
-      if (existing?.filePath && existing.filePath !== filePath) {
-        try { fs.unlinkSync(existing.filePath); } catch { /* already gone */ }
-      }
+      if (existing?.filePath && existing.filePath !== filePath) await deleteDocument(existing.filePath);
 
       // Upsert — one resume per candidate, always
       const resume = await prisma.candidateResume.upsert({
@@ -142,7 +124,9 @@ router.post(
             {
               candidate_id: userId,
               resume_id:    resume.id,
-              file_path:    path.resolve(filePath),
+              ...(isRemoteRef(filePath)
+                ? { content_b64: buf.toString('base64'), filename: req.file.originalname }
+                : { file_path: path.resolve(filePath) }),
             },
             { timeout: 120_000 }
           );
@@ -226,18 +210,17 @@ router.get('/me/file', auth, seekerOnly, async (req: any, res: Response) => {
       return;
     }
 
-    const absolutePath = path.resolve(resume.filePath);
-
-    if (!fs.existsSync(absolutePath)) {
-      res.status(404).json({ success: false, message: 'File does not exist on server storage' });
+    let data: Buffer;
+    try {
+      data = await readDocument(resume.filePath);
+    } catch {
+      res.status(404).json({ success: false, message: 'File does not exist in storage' });
       return;
     }
 
     res.setHeader('Content-Type', resume.mimeType || 'application/pdf');
-    res.setHeader('Content-Disposition', `inline; filename="${resume.originalName}"`);
-
-    const fileStream = fs.createReadStream(absolutePath);
-    fileStream.pipe(res);
+    res.setHeader('Content-Disposition', `inline; filename="${encodeURIComponent(resume.originalName || 'resume')}"`);
+    res.send(data);
   } catch (e: any) {
     console.error('[resume/me/file GET]', e?.message ?? e);
     res.status(500).json({ success: false, message: 'Failed to retrieve resume file' });
@@ -257,9 +240,7 @@ router.delete('/me', auth, seekerOnly, async (req: any, res: Response) => {
       return;
     }
 
-    if (resume.filePath) {
-      try { fs.unlinkSync(resume.filePath); } catch { /* already gone */ }
-    }
+    await deleteDocument(resume.filePath);
 
     await prisma.candidateResume.delete({ where: { candidateId: req.user.userId } });
 
