@@ -7,6 +7,7 @@ import { ArrowLeft, Ban, CheckCircle2, ExternalLink, Trash2 } from 'lucide-react
 import { actionLabel, adminGet, adminSend, AuditRow, errMsg, fmtDate } from '@/lib/admin';
 import { assetUrl } from '@/lib/assetUrl';
 import { Btn, Card, CardHeader, ErrorBox, Pill, ReasonDialog, RolePill, Spinner, UserStatusPill, useToast } from '@/components/admin/ui';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface Detail {
   id: string; email: string; role: 'SEEKER' | 'COMPANY'; status: 'ACTIVE' | 'DISABLED'; statusReason: string | null;
@@ -54,10 +55,7 @@ export default function UserDetailPage() {
 
       <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
         <div className="flex items-center gap-4 min-w-0">
-          {image
-            // eslint-disable-next-line @next/next/no-img-element
-            ? <img src={image} alt="" className="w-16 h-16 rounded-xl object-cover border border-slate-200" />
-            : <span className="w-16 h-16 rounded-xl bg-brand-50 text-brand-700 text-2xl font-semibold flex items-center justify-center">{(name ?? '?').charAt(0).toUpperCase()}</span>}
+          <UserAvatar src={image} alt={name ?? ''} className="w-16 h-16 rounded-xl border border-slate-200" />
           <div className="min-w-0">
             <h1 className="text-xl font-semibold text-slate-900 truncate">{name}</h1>
             <p className="text-sm text-slate-600 truncate">{d.email}</p>

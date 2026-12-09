@@ -4,7 +4,7 @@ import { getDashboardStats, getRecentActivity } from '../controllers/dashboard.c
 
 const router = Router();
 
-// Routes mounted relative to /api/v1/applications/company
+// Routes mounted  to /api/v1/applications/company
 router.get('/dashboard-stats', authenticate, requireCompany, getDashboardStats);
 router.get('/recent-activity', authenticate, requireCompany, getRecentActivity);
 

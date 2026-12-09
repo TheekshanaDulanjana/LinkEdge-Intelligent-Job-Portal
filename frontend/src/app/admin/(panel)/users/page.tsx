@@ -8,16 +8,13 @@ import { adminGet, AdminUserRow, errMsg, fmtDate, timeAgo } from '@/lib/admin';
 import { Card, Empty, ErrorBox, Pagination, RolePill, Spinner, UserStatusPill, inputCls, td, th, useDebounced } from '@/components/admin/ui';
 import { cn } from '@/lib/utils';
 import { assetUrl } from '@/lib/assetUrl';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface Resp { users: AdminUserRow[]; total: number; page: number; totalPages: number }
 const TABS = [{ v: '', l: 'All' }, { v: 'SEEKER', l: 'Job seekers' }, { v: 'COMPANY', l: 'Companies' }];
 
 function Avatar({ u }: { u: AdminUserRow }) {
-  const src = u.image ? assetUrl(u.image) : '';
-  return src
-    // eslint-disable-next-line @next/next/no-img-element
-    ? <img src={src} alt="" className="w-8 h-8 rounded-lg object-cover border border-slate-200" />
-    : <span className="w-8 h-8 rounded-lg bg-brand-50 text-brand-700 text-xs font-semibold flex items-center justify-center">{u.name.charAt(0).toUpperCase()}</span>;
+  return <UserAvatar src={u.image ? assetUrl(u.image) : null} alt={u.name} className="w-8 h-8 rounded-lg border border-slate-200" />;
 }
 
 function UsersList() {

@@ -6,6 +6,7 @@ import { PrismaClient } from '@prisma/client';
 import { AppError } from '../../../shared/middleware/errorHandler';
 import { createLogger } from '../../../shared/logger/logger';
 import { purgeUser } from './accountPurge';
+import { revokeToken, isRevoked } from '../lib/tokenRevocation';
 
 import { prisma } from '../lib/prisma';
 const logger = createLogger('auth-service');
@@ -23,7 +24,7 @@ function generateTokens(payload: { userId: string; email: string; role: string }
   const refreshToken = jwt.sign(
     { userId: payload.userId },
     process.env.JWT_REFRESH_SECRET as string,
-    { expiresIn: '7d', issuer: 'intelligent-job-portal' }
+    { expiresIn: '7d', issuer: 'intelligent-job-portal', jwtid: crypto.randomUUID() }
   );
   return { accessToken, refreshToken };
 }
@@ -384,11 +385,66 @@ export const authService = {
     return { message: 'Password updated successfully. You can now log in.' };
   },
 
+  // ── Logout and refresh-token rotation ─────────────────────────
+  /** Revoke the access token (and the refresh token, if sent) so neither can be used again. */
+  logout(accessPayload: { jti?: string; exp?: number }, refreshToken?: string) {
+    revokeToken(accessPayload.jti, accessPayload.exp);
+    if (refreshToken) {
+      try {
+        const r = jwt.verify(refreshToken, process.env.JWT_REFRESH_SECRET as string, { issuer: 'intelligent-job-portal' }) as { jti?: string; exp?: number };
+        revokeToken(r.jti, r.exp);
+      } catch { /* an invalid refresh token needs no revoking */ }
+    }
+    return { message: 'Logged out.' };
+  },
+
+  /** Exchange a valid refresh token for a new access + refresh pair. The old refresh token stops working. */
+  async refreshWithToken(refreshToken: string) {
+    let payload: { userId: string; jti?: string; exp?: number; iat?: number };
+    try {
+      payload = jwt.verify(refreshToken, process.env.JWT_REFRESH_SECRET as string, { issuer: 'intelligent-job-portal' }) as typeof payload;
+    } catch {
+      throw new AppError('Session expired. Please log in again.', 401, 'INVALID_REFRESH_TOKEN');
+    }
+    if (isRevoked(payload.jti)) throw new AppError('Session expired. Please log in again.', 401, 'INVALID_REFRESH_TOKEN');
+    const user = await prisma.user.findUnique({ where: { id: payload.userId } });
+    if (!user) throw new AppError('Session expired. Please log in again.', 401, 'INVALID_REFRESH_TOKEN');
+    if (user.status === 'DISABLED') throw new AppError('Your account has been disabled.', 403, 'ACCOUNT_DISABLED');
+    if (user.passwordChangedAt && (payload.iat ?? 0) < Math.floor(user.passwordChangedAt.getTime() / 1000)) {
+      throw new AppError('Password was changed. Please log in again.', 401, 'INVALID_REFRESH_TOKEN');
+    }
+    revokeToken(payload.jti, payload.exp); // rotation: one use only
+    return generateTokens({ userId: user.id, email: user.email, role: user.role });
+  },
+
+  // ── Change password (logged-in seeker or company) ─────────────
+  async changePassword(userId: string, currentPassword: string, newPassword: string) {
+    const user = await prisma.user.findUnique({ where: { id: userId } });
+    if (!user) throw new AppError('User not found.', 404, 'NOT_FOUND');
+    if (!user.passwordHash) {
+      throw new AppError('This account signs in with Google and has no password to change.', 400, 'NO_PASSWORD');
+    }
+    if (!(await bcrypt.compare(currentPassword, user.passwordHash))) {
+      logger.security('Password change refused: wrong current password', { userId });
+      throw new AppError('Current password is incorrect.', 400, 'INVALID_PASSWORD');
+    }
+    if (await bcrypt.compare(newPassword, user.passwordHash)) {
+      throw new AppError('New password must be different from the current one.', 400, 'SAME_PASSWORD');
+    }
+    await prisma.user.update({
+      where: { id: userId },
+      data: { passwordHash: await bcrypt.hash(newPassword, BCRYPT_ROUNDS), passwordChangedAt: new Date(), mustChangePassword: false },
+    });
+    logger.security('Password changed', { userId });
+    // Tokens issued before this moment stop working (checked in authenticate); this session gets a fresh pair.
+    return generateTokens({ userId: user.id, email: user.email, role: user.role });
+  },
+
   verifyAccessToken(token: string) {
     return jwt.verify(token, process.env.JWT_SECRET as string, {
       issuer: 'intelligent-job-portal',
       audience: 'job-portal-client',
-    }) as { userId: string; email: string; role: string };
+    }) as { userId: string; email: string; role: string; jti?: string; iat?: number; exp?: number };
   },
 
   // ── Account Deletion ─────────────────────────────────────────────

@@ -22,7 +22,7 @@ from src.extractors.section_detector import section_detector
 
 _NOW = datetime.now()
 _CURRENT_YEAR = _NOW.year
-_CURRENT_MONTH_INDEX = _NOW.year * 12 + (_NOW.month - 1)
+_CURRENT_MONTH_INDEX = _NOW.year * 12 + (_NOW.month - 1)  # refreshed by _refresh_now()
 
 _MONTHS: dict[str, int] = {
     "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
@@ -97,7 +97,17 @@ _END = rf"(?:{_DT}|present|current|currently|now|today|ongoing|to\s+date|till\s+
 _PRESENT = {"present", "current", "currently", "now", "today", "ongoing", "to date", "till date"}
 
 _RANGE_RE = re.compile(
-    rf"(?P<a>{_DT})\s*(?:-|–|—|‑|to|until|till|through)\s*(?P<b>{_END})(?![\w])",
+    rf"(?P<a>{_DT})\s*(?:-|–|—|‑|\||to|until|till|through)\s*(?P<b>{_END})(?![\w])",
+    re.IGNORECASE,
+)
+
+# Open-ended ranges: a start date with no end ("Jan 2024 -", "2024 –", "Since 2024",
+# "From March 2023 onwards"). The end is taken as the current date (treated as Present).
+_OPEN_RE = re.compile(
+    rf"(?:(?:since|from|starting|started)\s+(?P<a1>{_DT})(?![\w])(?!\s*(?:-|–|—|‑|to|until|till|through)\s*{_DT})"
+    rf"|(?P<a2>{_DT})\s*(?:-|–|—|‑|to)?\s*(?:onwards?|and\s+(?:continuing|ongoing)|\+)"
+    rf"|(?P<a3>{_DT})\s*(?:-{{1,2}}|–|—|‑)\s*[)\]|,;:]*\s*$"
+    rf"|(?P<a4>{_DT})\s*(?:-{{1,2}}|–|—|‑)\s*[)\]|,;:]*\s*(?=[|•·(\[]|\s{{2,}}))",
     re.IGNORECASE,
 )
 
@@ -132,22 +142,42 @@ def _fmt_dt(ym: tuple[int, int], year_only: bool = False) -> str:
     return str(ym[0]) if year_only else f"{_MONTH_NAMES[ym[1] - 1]} {ym[0]}"
 
 
+def _refresh_now() -> None:
+    """Re-read the clock so 'Present' follows today's date even in a long-running service."""
+    global _NOW, _CURRENT_YEAR, _CURRENT_MONTH_INDEX
+    _NOW = datetime.now()
+    _CURRENT_YEAR = _NOW.year
+    _CURRENT_MONTH_INDEX = _NOW.year * 12 + (_NOW.month - 1)
+
+
 def _parse_range(line: str) -> Optional[dict]:
+    _refresh_now()
     m = _RANGE_RE.search(line)
-    if not m:
-        return None
-    a_raw, b_raw = m.group("a"), m.group("b")
+    if m:
+        a_raw, b_raw = m.group("a"), m.group("b")
+    else:
+        m = _OPEN_RE.search(line.rstrip())
+        if not m:
+            return None
+        a_raw = m.group("a1") or m.group("a2") or m.group("a3") or m.group("a4")
+        b_raw = "present"  # no end date: count up to the current date
     start = _parse_dt(a_raw, False)
     end = _parse_dt(b_raw, True)
     if not start or not end:
         return None
     current = re.sub(r"\s+", " ", b_raw.strip().lower()) in _PRESENT
+    a_year_only = bool(re.fullmatch(r"(?:19|20)\d{2}", a_raw.strip()))
+    b_year_only = bool(re.fullmatch(r"(?:19|20)\d{2}", b_raw.strip()))
+    # A year with no month is not a full year of work. Counting January to December made
+    # "2022 - 2023" two full years. Use mid-year (July start, June end) so it counts as one.
+    if a_year_only:
+        start = (start[0], 7)
+    if b_year_only:
+        end = (end[0], 12 if (a_year_only and end[0] == start[0]) else 6)
     s_idx = start[0] * 12 + start[1] - 1
     e_idx = min(end[0] * 12 + end[1] - 1, _CURRENT_MONTH_INDEX)
     if e_idx < s_idx or start[0] < 1970 or (e_idx - s_idx) > 50 * 12:
         return None
-    a_year_only = bool(re.fullmatch(r"(?:19|20)\d{2}", a_raw.strip()))
-    b_year_only = bool(re.fullmatch(r"(?:19|20)\d{2}", b_raw.strip()))
     return {
         "start_idx": s_idx,
         "end_idx": e_idx,
@@ -683,12 +713,13 @@ def _union_months(intervals: list[tuple[int, int]]) -> int:
     return total + (ce - cs + 1)
 
 
-def _extract_experience_years(text: str, entries: Optional[list[dict]] = None) -> float:
+def _extract_experience_years(text: str, entries: Optional[list[dict]] = None, claim_text: str = "") -> float:
     """
+    Years of experience come only from the EXPERIENCE section, never from the whole CV.
     1. Union of the date ranges of parsed jobs (overlaps counted once).
-    2. Date ranges found anywhere in the supplied text (same union logic).
-    3. An explicit "N years of experience" claim.
-    4. Earliest year mentioned (last resort).
+    2. Date ranges found in the experience-section text (same union logic).
+    3. An explicit "N years of experience" claim (also looked for in claim_text, e.g. the summary).
+    Education, project and certificate dates are never used.
     """
     ivs: list[tuple[int, int]] = []
     if entries:
@@ -701,15 +732,9 @@ def _extract_experience_years(text: str, entries: Optional[list[dict]] = None) -
     if ivs:
         return round(min(_union_months(ivs) / 12, 50.0), 1)
 
-    explicit = _EXPLICIT_YEARS_RE.findall(text)
+    explicit = _EXPLICIT_YEARS_RE.findall(text + "\n" + claim_text)
     if explicit:
         return float(max(float(x) for x in explicit))
-
-    years = [int(y) for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b", text)]
-    if years:
-        oldest = min(years)
-        if 1990 <= oldest <= _CURRENT_YEAR:
-            return min(float(_CURRENT_YEAR - oldest), 40.0)
     return 0.0
 
 
@@ -977,6 +1002,7 @@ def analyze_resume(cleaned_text: str) -> dict:
     if not edu_s.strip():
         edu_s = "\n".join(l for l in cleaned_text.splitlines() if l.strip() and _edu_like(l))
 
+    exp_section_text = exp_s
     if not exp_s.strip():
         skip = {"EDUCATION", "CERTIFICATIONS", "PROJECTS", "LANGUAGES", "REFERENCES", "SKILLS", "INTERESTS", "SUMMARY"}
         body = "\n".join(s.text for s in sections if s.name not in skip)
@@ -989,7 +1015,10 @@ def analyze_resume(cleaned_text: str) -> dict:
     title = _extract_job_title(head_text)
 
     entries = _extract_experience_entries(exp_s)
-    years = _extract_experience_years(exp_s or cleaned_text, entries)
+    # Only an explicit EXPERIENCE section counts towards years. If the CV has none, the text
+    # used above for display is a guess and must not feed the number of years.
+    years = _extract_experience_years(exp_section_text, entries if exp_section_text.strip() else None,
+                                      claim_text=summary_s or "")
     education = _extract_education(edu_s)
 
     skills = _extract_skills_from_text(cleaned_text, skills_s)

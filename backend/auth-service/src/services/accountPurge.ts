@@ -1,5 +1,5 @@
 import { PrismaClient } from '@prisma/client';
-import { deleteImage } from './storage.service';
+import { deleteImage, deleteDocument } from './storage.service';
 
 /**
  * Permanently remove a user and everything that depends on it, bottom-up, in one transaction.
@@ -14,6 +14,8 @@ export async function purgeUser(prisma: PrismaClient, userId: string): Promise<v
   if (!user) return;
 
   const images = [user.seeker?.profileImageUrl, user.company?.logoUrl, user.company?.coverImageUrl];
+
+  const resume = await prisma.candidateResume.findUnique({ where: { candidateId: userId }, select: { filePath: true } }).catch(() => null);
 
   await prisma.$transaction(async (tx) => {
     if (user.company) {
@@ -30,5 +32,6 @@ export async function purgeUser(prisma: PrismaClient, userId: string): Promise<v
     await tx.user.delete({ where: { id: userId } }); // profile, resume and scores cascade
   });
 
+  if (resume?.filePath) await deleteDocument(resume.filePath);
   await Promise.all(images.filter(Boolean).map((u) => deleteImage(u as string).catch(() => undefined)));
 }

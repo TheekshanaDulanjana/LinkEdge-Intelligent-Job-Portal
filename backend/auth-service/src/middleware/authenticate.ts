@@ -4,6 +4,7 @@ import { JwtPayload } from '../types';
 import { PrismaClient } from '@prisma/client';
 
 import { prisma } from '../lib/prisma';
+import { isRevoked } from '../lib/tokenRevocation';
 
 // Extend Express Request so TypeScript knows about req.user
 declare global {
@@ -39,11 +40,16 @@ export async function authenticate(req: Request, res: Response, next: NextFuncti
     return;
   }
 
+  if (isRevoked((payload as any).jti)) {
+    res.status(401).json({ success: false, message: 'Invalid or expired token' });
+    return;
+  }
+
   try {
     // The database decides whether the account may still use the system (deleted / disabled by an admin).
     const account = await prisma.user.findUnique({
       where: { id: payload.userId },
-      select: { status: true, statusReason: true, role: true },
+      select: { status: true, statusReason: true, role: true, passwordChangedAt: true },
     });
     if (!account) {
       res.status(401).json({ success: false, message: 'Invalid or expired token' });
@@ -55,6 +61,12 @@ export async function authenticate(req: Request, res: Response, next: NextFuncti
         code: 'ACCOUNT_DISABLED',
         message: `Your account has been disabled by an administrator.${account.statusReason ? ` Reason: ${account.statusReason}` : ''}`,
       });
+      return;
+    }
+    // A password change ends every older session.
+    const iat = (payload as any).iat as number | undefined;
+    if (account.passwordChangedAt && iat !== undefined && iat < Math.floor(account.passwordChangedAt.getTime() / 1000)) {
+      res.status(401).json({ success: false, message: 'Invalid or expired token' });
       return;
     }
     req.user = { ...payload, role: account.role as JwtPayload['role'] };

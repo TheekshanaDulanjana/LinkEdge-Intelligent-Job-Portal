@@ -77,7 +77,7 @@ export default function BenefitsPage({
                 transition={{ duration: 0.6 }}
                 className={`min-w-0 space-y-6 ${imageFirst ? 'order-1 lg:order-2' : 'order-1'}`}
               >
-                <span className="text-xs font-bold tracking-wider text-[#0F9DE4] uppercase bg-sky-50 px-3.5 py-1 rounded-full border border-sky-100 shadow-xs">
+                <span className="text-xs font-bold tracking-wider text-[#0A6EA8] uppercase bg-sky-50 px-3.5 py-1 rounded-full border border-sky-100 shadow-xs">
                   {sec.tag}
                 </span>
                 <h2 className="text-3xl font-bold text-slate-900 tracking-tight">{sec.title}</h2>

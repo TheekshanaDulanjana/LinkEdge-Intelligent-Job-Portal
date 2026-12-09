@@ -18,7 +18,7 @@
       "req": "R-07",
       "check": "no applicant was auto-rejected",
       "status": "PASS",
-      "detail": "{'252ee4e8-948b-49fc-995b-44a913eec6c1': 'PENDING', '85723011-75f2-4807-b2f2-7969a6f4e996': 'PENDING'}"
+      "detail": "{'a8b45ada-678b-4a2e-aa46-d3a2656f6b96': 'PENDING', '9e2f99bb-302a-4230-94e3-836f2cf80ab6': 'PENDING'}"
     },
     {
       "req": "R-07",
@@ -48,13 +48,13 @@
       "req": "R-08",
       "check": "weak candidate rejection with supported reason accepted (200)",
       "status": "PASS",
-      "detail": "200 {\"success\":true,\"data\":{\"id\":\"85723011-75f2-4807-b2f2-7969a6f4e996\",\"jobId\":\"91664192-4166-4398-b5fb-54bf18be10a1\",\"seekerId\":\"e20b9707-3568-421b-ad2e-f90a50fe3"
+      "detail": "200 {\"success\":true,\"data\":{\"id\":\"9e2f99bb-302a-4230-94e3-836f2cf80ab6\",\"jobId\":\"91664192-4166-4398-b5fb-54bf18be10a1\",\"seekerId\":\"e20b9707-3568-421b-ad2e-f90a50fe3"
     },
     {
       "req": "R-06",
       "check": "audit hash returned",
       "status": "PASS",
-      "detail": "6b9f738cac912e6256359754ba0151a62590acea0677dd35add45aedf0b95c76"
+      "detail": "e647c3b05cf43d9f663e4e6266e6bc2845284131b6f5d2cfdf1fb99148723264"
     },
     {
       "req": "R-06",

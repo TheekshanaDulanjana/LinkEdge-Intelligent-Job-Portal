@@ -7,6 +7,7 @@ import path from 'path';
 import axios from 'axios';
 import { screenApplication, overridePatch } from '../services/screening.service';
 import { UPLOAD_DIR, ATS_URL } from '../config';
+import { saveCv, cvLink, isRemoteStorage } from '../storage';
 import { statusSchema } from '../lib/validation';
 import { APPLICATION_LIST_SELECT } from '../lib/select';
 
@@ -20,9 +21,11 @@ const REJECTION_REASONS = [
 ];
 
 /** Readable text of the submitted CV: ATS parser first (PDF/DOCX), pdf-parse as a fallback. */
-async function extractCvText(filePath: string, mimetype: string): Promise<string> {
+async function extractCvText(filePath: string, mimetype: string, originalName: string): Promise<string> {
   try {
-    const r = await axios.post(`${ATS_URL}/api/v1/ats/extract-text`, { file_path: filePath }, { timeout: 25000 });
+    // Send the bytes so this works when ATS runs on another machine (object storage / separate containers).
+    const content_b64 = fs.readFileSync(filePath).toString('base64');
+    const r = await axios.post(`${ATS_URL}/api/v1/ats/extract-text`, { content_b64, filename: originalName }, { timeout: 25000 });
     if (typeof r.data?.text === 'string' && r.data.text.trim().length > 0) return r.data.text.slice(0, 60000);
   } catch (e: any) {
     console.warn('[apply] ATS text extraction failed:', e.message);
@@ -87,13 +90,20 @@ export const applicationController = {
       const existing = await prisma.application.findFirst({ where: { jobId, seekerId: req.user.userId } });
       if (existing) { discard(filePath); res.status(409).json({ success: false, message: 'You have already applied for this job' }); return; }
 
-      const cvTextSnapshot = await extractCvText(req.file.path, req.file.mimetype);
+      const cvTextSnapshot = await extractCvText(req.file.path, req.file.mimetype, req.file.originalname);
+
+      // Production: move the CV to the private R2 bucket. Development: keep it in ./uploads.
+      let cvRef = `/uploads/${req.file.filename}`;
+      if (isRemoteStorage) {
+        cvRef = await saveCv(fs.readFileSync(req.file.path), path.extname(req.file.originalname).toLowerCase(), req.file.mimetype);
+        discard(filePath);
+      }
 
       const created = await prisma.application.create({
         data: {
           jobId,
           seekerId: req.user.userId,
-          cvUrl: `/uploads/${req.file.filename}`,
+          cvUrl: cvRef,
           coverLetter: coverLetter ?? null,
           status: 'PENDING',
           cvTextSnapshot,
@@ -213,7 +223,7 @@ export const applicationController = {
         res.status(403).json({ success: false, message: 'Access denied' });
         return;
       }
-      res.json({ success: true, data: { cvUrl: application.cvUrl } });
+      res.json({ success: true, data: { cvUrl: await cvLink(application.cvUrl) } });
     } catch (e) {
       res.status(500).json({ success: false, message: 'Server error' });
     }

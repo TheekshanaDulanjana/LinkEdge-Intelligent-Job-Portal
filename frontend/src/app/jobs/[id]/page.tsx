@@ -20,6 +20,7 @@ import {
   Sparkles,
   ArrowLeft
 } from 'lucide-react';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface Company {
   id: string;
@@ -194,17 +195,7 @@ export default function JobDetailPage() {
           <div className="p-6 md:p-8 border-b border-sky-100 bg-gradient-to-r from-[#0025B8] to-[#0F9DE4] text-white">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div className="flex items-center gap-4">
-                {job.company?.logoUrl ? (
-                  <img
-                    src={assetUrl(job.company.logoUrl)}
-                    alt={job.company.companyName}
-                    className="w-16 h-16 rounded-2xl object-cover border-2 border-white/30 bg-white shadow-md"
-                  />
-                ) : (
-                  <div className="w-16 h-16 rounded-2xl bg-white/10 backdrop-blur-md flex items-center justify-center text-white font-bold text-2xl border-2 border-white/30 shadow-md">
-                    {job.company?.companyName?.[0]?.toUpperCase() || 'C'}
-                  </div>
-                )}
+                <UserAvatar src={job.company?.logoUrl ? assetUrl(job.company.logoUrl) : null} alt={job.company?.companyName} className="w-16 h-16 rounded-2xl border-2 border-white/30 shadow-md" />
                 <div>
                   <span className="text-[10px] font-bold uppercase tracking-widest text-cyan-200 block mb-1">
                     WE ARE HIRING

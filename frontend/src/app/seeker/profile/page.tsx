@@ -33,6 +33,7 @@ import {
   CheckCircle2,
   ChevronDown
 } from 'lucide-react';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface Application {
   id: string;
@@ -429,13 +430,7 @@ function handleImageChange(e: React.ChangeEvent<HTMLInputElement>) {
                 <div className="flex flex-col items-center text-center">
                   <div className="relative shrink-0">
                     <div className="w-28 h-28 rounded-3xl overflow-hidden bg-sky-100 border-4 border-white shadow-md">
-                      {imagePreview ? (
-                        <img src={imagePreview} alt="Profile" className="w-full h-full object-cover" />
-                      ) : (
-                        <div className="w-full h-full flex items-center justify-center text-[#0025B8] text-4xl font-bold bg-sky-50">
-                          {profile.fullName?.[0]?.toUpperCase() || 'U'}
-                        </div>
-                      )}
+                      <UserAvatar src={imagePreview} alt="Profile" className="w-full h-full rounded-none" />
                     </div>
                     <label
                       htmlFor="profile-img"

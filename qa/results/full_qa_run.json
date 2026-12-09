@@ -1,6 +1,6 @@
 {
- "ran_at": "2026-12-07 21:09:50",
- "seconds": 265,
+ "ran_at": "2026-12-09 01:39:13",
+ "seconds": 292,
  "cases": [
   {
    "id": "REG-001",
@@ -2306,32 +2306,32 @@
   "REG-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 384
+   "ms": 715
   },
   "REG-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 317
+   "ms": 486
   },
   "REG-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 317
+   "ms": 422
   },
   "REG-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 346
+   "ms": 399
   },
   "REG-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 17
+   "ms": 32
   },
   "REG-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 17
+   "ms": 16
   },
   "REG-007": {
    "status": "PASS",
@@ -2341,7 +2341,7 @@
   "REG-008": {
    "status": "PASS",
    "detail": "",
-   "ms": 14
+   "ms": 16
   },
   "REG-009": {
    "status": "PASS",
@@ -2356,27 +2356,27 @@
   "REG-011": {
    "status": "PASS",
    "detail": "",
-   "ms": 19
+   "ms": 17
   },
   "REG-012": {
    "status": "PASS",
    "detail": "",
-   "ms": 10
+   "ms": 6
   },
   "REG-013": {
    "status": "PASS",
    "detail": "",
-   "ms": 373
+   "ms": 522
   },
   "REG-014": {
    "status": "PASS",
    "detail": "",
-   "ms": 29
+   "ms": 10
   },
   "REG-015": {
    "status": "PASS",
    "detail": "",
-   "ms": 15
+   "ms": 28
   },
   "REG-016": {
    "status": "PASS",
@@ -2386,122 +2386,122 @@
   "REG-017": {
    "status": "PASS",
    "detail": "",
-   "ms": 17
+   "ms": 7
   },
   "REG-018": {
    "status": "PASS",
    "detail": "",
-   "ms": 16
+   "ms": 8
   },
   "REG-019": {
    "status": "PASS",
    "detail": "",
-   "ms": 288
+   "ms": 457
   },
   "REG-020": {
    "status": "PASS",
    "detail": "",
-   "ms": 48
+   "ms": 43
   },
   "REG-021": {
    "status": "PASS",
    "detail": "",
-   "ms": 14
+   "ms": 32
   },
   "REG-022": {
    "status": "PASS",
    "detail": "",
-   "ms": 339
+   "ms": 449
   },
   "REG-023": {
    "status": "PASS",
    "detail": "",
-   "ms": 12
+   "ms": 35
   },
   "REG-024": {
    "status": "PASS",
    "detail": "",
-   "ms": 316
+   "ms": 460
   },
   "VER-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 673
+   "ms": 1094
   },
   "VER-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 657
+   "ms": 1028
   },
   "VER-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 318
+   "ms": 468
   },
   "VER-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 15
+   "ms": 19
   },
   "VER-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 381
+   "ms": 485
   },
   "VER-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 381
+   "ms": 486
   },
   "LOG-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 133
+   "ms": 223
   },
   "LOG-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 113
+   "ms": 155
   },
   "LOG-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 82
+   "ms": 118
   },
   "LOG-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 376
+   "ms": 552
   },
   "LOG-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 34
+   "ms": 23
   },
   "LOG-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 100
+   "ms": 109
   },
   "LOG-007": {
    "status": "PASS",
    "detail": "",
-   "ms": 1900
+   "ms": 2586
   },
   "LOG-008": {
    "status": "PASS",
    "detail": "",
-   "ms": 113
+   "ms": 157
   },
   "LOG-009": {
    "status": "PASS",
    "detail": "",
-   "ms": 21
+   "ms": 20
   },
   "LOG-010": {
    "status": "PASS",
    "detail": "",
-   "ms": 151
+   "ms": 154
   },
   "LOG-011": {
    "status": "BLOCKED",
@@ -2509,19 +2509,19 @@
    "ms": 0
   },
   "LOG-012": {
-   "status": "FAIL",
-   "detail": "no server-side logout for seekers/companies (HTTP 404): logout only clears the browser copy; token stays valid until it expires (15 min access / 7 d refresh)",
-   "ms": 93
+   "status": "PASS",
+   "detail": "",
+   "ms": 152
   },
   "LOG-013": {
    "status": "PASS",
    "detail": "",
-   "ms": 634
+   "ms": 814
   },
   "LOG-014": {
    "status": "PASS",
    "detail": "",
-   "ms": 115
+   "ms": 143
   },
   "LOG-015": {
    "status": "BLOCKED",
@@ -2531,107 +2531,107 @@
   "PWD-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 100
+   "ms": 105
   },
   "PWD-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 1283
+   "ms": 1221
   },
   "PWD-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 699
+   "ms": 616
   },
   "PWD-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 400
+   "ms": 441
   },
   "PWD-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 18
+   "ms": 17
   },
   "PWD-006": {
-   "status": "FAIL",
-   "detail": "change-password is not implemented for seekers/companies (only the admin portal has it); the only way is the e-mail reset flow",
-   "ms": 667
+   "status": "PASS",
+   "detail": "",
+   "ms": 858
   },
   "LOG-016": {
    "status": "PASS",
    "detail": "",
-   "ms": 103
+   "ms": 101
   },
   "JOB-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 200
+   "ms": 158
   },
   "JOB-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 42
+   "ms": 22
   },
   "JOB-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 2
+   "ms": 26
   },
   "JOB-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 16
+   "ms": 26
   },
   "JOB-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 17
+   "ms": 11
   },
   "JOB-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 16
+   "ms": 23
   },
   "JOB-007": {
    "status": "PASS",
    "detail": "",
-   "ms": 44
+   "ms": 34
   },
   "JOB-008": {
    "status": "PASS",
    "detail": "",
-   "ms": 15
+   "ms": 31
   },
   "JOB-009": {
    "status": "PASS",
    "detail": "",
-   "ms": 25
+   "ms": 36
   },
   "JOB-010": {
    "status": "PASS",
    "detail": "",
-   "ms": 19
+   "ms": 33
   },
   "JOB-011": {
    "status": "PASS",
    "detail": "",
-   "ms": 29
+   "ms": 32
   },
   "JOB-012": {
    "status": "PASS",
    "detail": "",
-   "ms": 16
+   "ms": 35
   },
   "JOB-013": {
    "status": "PASS",
    "detail": "",
-   "ms": 17
+   "ms": 33
   },
   "JOB-014": {
    "status": "PASS",
    "detail": "",
-   "ms": 43
+   "ms": 33
   },
   "JOB-015": {
    "status": "PASS",
@@ -2641,287 +2641,287 @@
   "JOB-016": {
    "status": "PASS",
    "detail": "",
-   "ms": 32
+   "ms": 34
   },
   "JOB-017": {
    "status": "PASS",
    "detail": "",
-   "ms": 30
+   "ms": 33
   },
   "JOB-018": {
    "status": "PASS",
    "detail": "",
-   "ms": 77
+   "ms": 93
   },
   "JOB-019": {
    "status": "PASS",
    "detail": "",
-   "ms": 51
+   "ms": 63
   },
   "JOB-020": {
    "status": "PASS",
    "detail": "",
-   "ms": 17
+   "ms": 28
   },
   "JOB-021": {
    "status": "PASS",
    "detail": "",
-   "ms": 89
+   "ms": 80
   },
   "JOB-022": {
    "status": "PASS",
    "detail": "",
-   "ms": 92
+   "ms": 139
   },
   "JOB-023": {
    "status": "PASS",
    "detail": "",
-   "ms": 75
+   "ms": 71
   },
   "JOB-024": {
    "status": "PASS",
    "detail": "",
-   "ms": 166
+   "ms": 192
   },
   "JOB-025": {
    "status": "PASS",
    "detail": "",
-   "ms": 96
+   "ms": 99
   },
   "JOB-026": {
    "status": "PASS",
    "detail": "",
-   "ms": 33
+   "ms": 9
   },
   "JOB-027": {
    "status": "PASS",
    "detail": "",
-   "ms": 16
+   "ms": 7
   },
   "JOB-028": {
    "status": "PASS",
    "detail": "",
-   "ms": 18
+   "ms": 31
   },
   "APP-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 766
+   "ms": 947
   },
   "APP-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 700
+   "ms": 759
   },
   "APP-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 781
+   "ms": 942
   },
   "APP-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 26
+   "ms": 16
   },
   "APP-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 5
+   "ms": 4
   },
   "APP-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 698
+   "ms": 700
   },
   "APP-007": {
    "status": "PASS",
    "detail": "",
-   "ms": 914
+   "ms": 745
   },
   "APP-008": {
    "status": "PASS",
    "detail": "",
-   "ms": 766
+   "ms": 759
   },
   "APP-009": {
    "status": "PASS",
    "detail": "",
-   "ms": 783
+   "ms": 926
   },
   "APP-010": {
    "status": "PASS",
    "detail": "",
-   "ms": 1576
+   "ms": 1725
   },
   "APP-011": {
    "status": "PASS",
    "detail": "",
-   "ms": 16
+   "ms": 26
   },
   "APP-012": {
    "status": "PASS",
    "detail": "",
-   "ms": 756
+   "ms": 824
   },
   "APP-013": {
    "status": "PASS",
    "detail": "",
-   "ms": 1410
+   "ms": 1485
   },
   "APP-014": {
    "status": "PASS",
    "detail": "",
-   "ms": 774
+   "ms": 878
   },
   "APP-015": {
    "status": "PASS",
    "detail": "",
-   "ms": 900
+   "ms": 956
   },
   "APP-016": {
    "status": "PASS",
    "detail": "",
-   "ms": 822
+   "ms": 828
   },
   "APP-017": {
    "status": "PASS",
    "detail": "",
-   "ms": 20
+   "ms": 17
   },
   "APP-018": {
    "status": "PASS",
    "detail": "",
-   "ms": 771
+   "ms": 807
   },
   "APP-019": {
    "status": "PASS",
    "detail": "",
-   "ms": 133
+   "ms": 179
   },
   "APP-020": {
    "status": "PASS",
    "detail": "",
-   "ms": 183
+   "ms": 218
   },
   "APP-021": {
    "status": "PASS",
    "detail": "",
-   "ms": 80
+   "ms": 115
   },
   "APP-022": {
    "status": "PASS",
    "detail": "",
-   "ms": 1295
+   "ms": 166
   },
   "ATS-101": {
    "status": "PASS",
    "detail": "",
-   "ms": 4088
+   "ms": 4110
   },
   "ATS-102": {
    "status": "PASS",
    "detail": "",
-   "ms": 4102
+   "ms": 4140
   },
   "ATS-103": {
    "status": "PASS",
    "detail": "",
-   "ms": 6151
+   "ms": 6236
   },
   "ATS-104": {
    "status": "PASS",
    "detail": "",
-   "ms": 8230
+   "ms": 8244
   },
   "ATS-105": {
    "status": "PASS",
    "detail": "",
-   "ms": 8200
+   "ms": 8261
   },
   "ATS-106": {
    "status": "PASS",
    "detail": "",
-   "ms": 2068
+   "ms": 2062
   },
   "ATS-107": {
    "status": "PASS",
    "detail": "",
-   "ms": 2067
+   "ms": 2092
   },
   "ATS-108": {
    "status": "PASS",
    "detail": "",
-   "ms": 4097
+   "ms": 4155
   },
   "ATS-109": {
    "status": "PASS",
    "detail": "",
-   "ms": 4092
+   "ms": 4124
   },
   "ATS-110": {
    "status": "PASS",
    "detail": "",
-   "ms": 4089
+   "ms": 4128
   },
   "ATS-111": {
    "status": "PASS",
    "detail": "",
-   "ms": 2032
+   "ms": 2048
   },
   "ATS-112": {
    "status": "PASS",
    "detail": "",
-   "ms": 4127
+   "ms": 4136
   },
   "ATS-113": {
    "status": "PASS",
    "detail": "",
-   "ms": 2086
+   "ms": 2074
   },
   "ATS-114": {
    "status": "PASS",
    "detail": "",
-   "ms": 8313
+   "ms": 8202
   },
   "ATS-115": {
    "status": "PASS",
    "detail": "",
-   "ms": 2074
+   "ms": 2042
   },
   "ATS-116": {
    "status": "FAIL",
    "detail": "DEF-035 confirmed: NOT_ELIGIBLE - PostgreSQL/MySQL are not accepted as SQL",
-   "ms": 2080
+   "ms": 2050
   },
   "REJ-101": {
    "status": "PASS",
    "detail": "",
-   "ms": 2829
+   "ms": 3129
   },
   "REJ-102": {
    "status": "PASS",
    "detail": "",
-   "ms": 703
+   "ms": 803
   },
   "REJ-103": {
    "status": "PASS",
    "detail": "",
-   "ms": 821
+   "ms": 1181
   },
   "REJ-104": {
    "status": "PASS",
    "detail": "",
-   "ms": 717
+   "ms": 1557
   },
   "REJ-105": {
    "status": "PASS",
    "detail": "",
-   "ms": 28
+   "ms": 46
   },
   "REJ-106": {
    "status": "PASS",
    "detail": "",
-   "ms": 2062
+   "ms": 2069
   },
   "REJ-107": {
    "status": "BLOCKED",
@@ -2931,27 +2931,27 @@
   "AIS-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 2066
+   "ms": 2054
   },
   "AIS-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 2056
+   "ms": 2062
   },
   "AIS-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 2467
+   "ms": 2668
   },
   "AIS-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 2078
+   "ms": 2064
   },
   "AIS-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 2078
+   "ms": 2070
   },
   "AIS-006": {
    "status": "BLOCKED",
@@ -2961,7 +2961,7 @@
   "INT-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 10389
+   "ms": 10310
   },
   "INT-002": {
    "status": "BLOCKED",
@@ -2971,87 +2971,87 @@
   "INT-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 2058
+   "ms": 2091
   },
   "PRF-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 670
+   "ms": 1052
   },
   "PRF-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 707
+   "ms": 1038
   },
   "PRF-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 26
+   "ms": 34
   },
   "PRF-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 38
+   "ms": 23
   },
   "PRF-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 34
+   "ms": 43
   },
   "PRF-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 626
+   "ms": 921
   },
   "PRF-007": {
    "status": "PASS",
    "detail": "",
-   "ms": 55
+   "ms": 28
   },
   "PRV-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 1501
+   "ms": 2193
   },
   "PRV-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 1424
+   "ms": 2176
   },
   "PRV-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 1602
+   "ms": 2153
   },
   "PRV-004": {
    "status": "BLOCKED",
    "detail": "API half covered by APP-002; the modal UI needs a browser run",
-   "ms": 1
+   "ms": 0
   },
   "PRV-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 337
+   "ms": 227
   },
   "ADM-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 284
+   "ms": 287
   },
   "ADM-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 149
+   "ms": 220
   },
   "ADM-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 246
+   "ms": 272
   },
   "ADM-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 68
+   "ms": 24
   },
   "ADM-005": {
    "status": "BLOCKED",
@@ -3061,7 +3061,7 @@
   "NOT-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 26
+   "ms": 5
   },
   "NOT-002": {
    "status": "BLOCKED",
@@ -3071,22 +3071,22 @@
   "SEC-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 38
+   "ms": 16
   },
   "SEC-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 7
+   "ms": 8
   },
   "SEC-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 56
+   "ms": 71
   },
   "SEC-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 35
+   "ms": 39
   },
   "SEC-005": {
    "status": "FAIL",
@@ -3096,257 +3096,257 @@
   "SEC-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 56
+   "ms": 93
   },
   "SEC-007": {
    "status": "PASS",
    "detail": "",
-   "ms": 72
+   "ms": 52
   },
   "JOB-029": {
    "status": "PASS",
    "detail": "",
-   "ms": 82
+   "ms": 91
   },
   "JOB-030": {
    "status": "PASS",
    "detail": "",
-   "ms": 70
+   "ms": 150
   },
   "JOB-031": {
    "status": "PASS",
    "detail": "",
-   "ms": 111
+   "ms": 233
   },
   "JOB-032": {
    "status": "PASS",
    "detail": "",
-   "ms": 73
+   "ms": 68
   },
   "JOB-033": {
    "status": "PASS",
    "detail": "",
-   "ms": 32
+   "ms": 24
   },
   "JOB-034": {
    "status": "PASS",
    "detail": "",
-   "ms": 71
+   "ms": 157
   },
   "JOB-035": {
    "status": "PASS",
    "detail": "",
-   "ms": 161
+   "ms": 212
   },
   "JOB-036": {
    "status": "PASS",
    "detail": "",
-   "ms": 169
+   "ms": 162
   },
   "JOB-037": {
    "status": "PASS",
    "detail": "",
-   "ms": 73
+   "ms": 101
   },
   "JOB-038": {
    "status": "PASS",
    "detail": "",
-   "ms": 68
+   "ms": 122
   },
   "JOB-039": {
    "status": "PASS",
    "detail": "",
-   "ms": 85
+   "ms": 61
   },
   "JOB-040": {
    "status": "PASS",
    "detail": "",
-   "ms": 135
+   "ms": 187
   },
   "APP-023": {
    "status": "PASS",
    "detail": "",
-   "ms": 43
+   "ms": 36
   },
   "APP-024": {
    "status": "PASS",
    "detail": "",
-   "ms": 713
+   "ms": 1106
   },
   "APP-025": {
    "status": "PASS",
    "detail": "",
-   "ms": 47
+   "ms": 51
   },
   "APP-026": {
    "status": "PASS",
    "detail": "",
-   "ms": 753
+   "ms": 1165
   },
   "APP-027": {
    "status": "PASS",
    "detail": "",
-   "ms": 60
+   "ms": 42
   },
   "APP-028": {
    "status": "PASS",
    "detail": "",
-   "ms": 808
+   "ms": 1263
   },
   "APP-029": {
    "status": "PASS",
    "detail": "",
-   "ms": 911
+   "ms": 1538
   },
   "APP-030": {
    "status": "PASS",
    "detail": "",
-   "ms": 757
+   "ms": 1358
   },
   "APP-031": {
    "status": "PASS",
    "detail": "",
-   "ms": 689
+   "ms": 963
   },
   "APP-032": {
    "status": "PASS",
    "detail": "",
-   "ms": 751
+   "ms": 895
   },
   "APP-033": {
    "status": "PASS",
    "detail": "",
-   "ms": 694
+   "ms": 906
   },
   "NOT-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 30
+   "ms": 25
   },
   "NOT-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 15
+   "ms": 41
   },
   "NOT-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 69
+   "ms": 43
   },
   "NOT-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 30
+   "ms": 22
   },
   "CAL-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 25
+   "ms": 17
   },
   "CAL-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 25
+   "ms": 24
   },
   "CAL-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 121
+   "ms": 115
   },
   "CAL-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 11
+   "ms": 17
   },
   "CAN-001": {
    "status": "PASS",
    "detail": "",
-   "ms": 56
+   "ms": 95
   },
   "CAN-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 833
+   "ms": 1173
   },
   "CAN-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 945
+   "ms": 1116
   },
   "CAN-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 37
+   "ms": 45
   },
   "AUTH-001": {
-   "status": "FAIL",
-   "detail": "refresh token cannot be redeemed (401): the endpoint needs a still-valid ACCESS token, so a session cannot be renewed after the 15-minute access token expires",
-   "ms": 126
+   "status": "PASS",
+   "detail": "",
+   "ms": 170
   },
   "AUTH-002": {
    "status": "PASS",
    "detail": "",
-   "ms": 13
+   "ms": 7
   },
   "AUTH-003": {
    "status": "PASS",
    "detail": "",
-   "ms": 131
+   "ms": 193
   },
   "AUTH-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 86
+   "ms": 157
   },
   "AUTH-005": {
    "status": "PASS",
    "detail": "",
-   "ms": 26
+   "ms": 14
   },
   "AUTH-006": {
    "status": "PASS",
    "detail": "",
-   "ms": 1008
+   "ms": 1647
   },
   "ATS-117": {
    "status": "PASS",
    "detail": "",
-   "ms": 12490
+   "ms": 12342
   },
   "ATS-118": {
    "status": "PASS",
    "detail": "",
-   "ms": 2063
+   "ms": 2068
   },
   "ATS-119": {
    "status": "PASS",
    "detail": "",
-   "ms": 2058
+   "ms": 2038
   },
   "ATS-120": {
    "status": "PASS",
    "detail": "",
-   "ms": 4172
+   "ms": 4137
   },
   "ATS-121": {
    "status": "PASS",
    "detail": "",
-   "ms": 8338
+   "ms": 8202
   },
   "ATS-122": {
    "status": "PASS",
    "detail": "",
-   "ms": 2062
+   "ms": 2051
   },
   "AIS-007": {
    "status": "PASS",
    "detail": "",
-   "ms": 2056
+   "ms": 2055
   },
   "INT-004": {
    "status": "PASS",
    "detail": "",
-   "ms": 4083
+   "ms": 4088
   }
  }
 }

@@ -24,10 +24,10 @@ export function requireServiceKey(
   }
 
   // Use timing-safe comparison to prevent timing attacks
-  const isValid = crypto.timingSafeEqual(
-    Buffer.from(serviceKey as string),
-    Buffer.from(expectedKey)
-  );
+  // timingSafeEqual throws when the lengths differ, so a wrong-length key must be refused first.
+  const given = Buffer.from(String(serviceKey));
+  const expected = Buffer.from(expectedKey);
+  const isValid = given.length === expected.length && crypto.timingSafeEqual(given, expected);
 
   if (!isValid) {
     return res.status(403).json({

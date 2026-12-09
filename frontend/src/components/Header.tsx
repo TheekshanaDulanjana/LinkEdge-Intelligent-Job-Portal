@@ -9,6 +9,7 @@ import api, { applicationApi } from '@/lib/api';
 import { Button } from '@/components/ui/button';
 import { motion, AnimatePresence } from 'framer-motion';
 import LogoutConfirmModal from '@/components/LogoutConfirmModal';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface Notification {
   id: string;
@@ -165,14 +166,16 @@ export default function Header() {
     { name: 'For Companies', href: '/companies' },
   ];
 
-  const useColoredTheme = isMobile || isScrolled;
+  // Pages whose top section is light need the dark-on-white header for WCAG contrast
+  const lightTopPage = pathname === '/seeker' || pathname === '/companies';
+  const useColoredTheme = isMobile || isScrolled || lightTopPage;
 
   // Apply sm:pt-12 only on Home page when NOT scrolled, otherwise sm:pt-4
   const isHomePage = pathname === '/';
   const topPaddingClass = (isHomePage && !isScrolled) ? 'pt-2 sm:pt-12' : 'pt-2 sm:pt-4';
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 ${topPaddingClass} transition-all duration-300 ${useColoredTheme ? 'bg-white shadow-md py-2' : 'bg-transparent'}`}>
+    <header className={`fixed top-0 left-0 right-0 z-50 ${topPaddingClass} transition-all duration-300 ${useColoredTheme ? 'bg-white shadow-md py-2' : 'bg-gradient-to-b from-[#001452]/80 to-transparent'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 sm:h-20">
 
@@ -195,7 +198,7 @@ export default function Header() {
                   href={link.href}
                   className={`text-xs uppercase tracking-widest transition-all ${
                     isActive
-                      ? (useColoredTheme ? 'text-[#0F9DE4] font-bold underline underline-offset-4 decoration-2' : 'text-cyan-300 font-bold underline underline-offset-4 decoration-2')
+                      ? (useColoredTheme ? 'text-[#0A6EA8] font-bold underline underline-offset-4 decoration-2' : 'text-cyan-300 font-bold underline underline-offset-4 decoration-2')
                       : (useColoredTheme ? 'text-gray-700 font-medium hover:text-[#0F9DE4]' : 'text-white/90 font-medium hover:text-cyan-300')
                   }`}
                 >
@@ -302,15 +305,7 @@ export default function Header() {
                     onClick={() => setShowUserMenu(!showUserMenu)}
                     className={`flex items-center p-0.5 rounded-full border-2 transition-all shadow-sm ${useColoredTheme ? 'border-[#0025B8]/40 hover:border-[#0F9DE4]' : 'border-white/40 hover:border-cyan-300'}`}
                   >
-                    <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden bg-gradient-to-tr from-[#0025B8] to-[#0F9DE4]">
-                      {profileImageUrl ? (
-                        <img src={profileImageUrl} className="w-full h-full object-cover" alt="Profile" />
-                      ) : (
-                        <div className="flex items-center justify-center h-full text-white font-semibold text-sm">
-                          {user?.email?.[0]?.toUpperCase() || 'U'}
-                        </div>
-                      )}
-                    </div>
+                    <UserAvatar src={profileImageUrl} alt="Profile" className="w-8 h-8 sm:w-9 sm:h-9 rounded-full" />
                   </button>
 
                   <AnimatePresence>

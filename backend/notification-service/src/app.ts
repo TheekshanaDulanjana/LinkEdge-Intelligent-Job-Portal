@@ -4,7 +4,7 @@ import helmet from 'helmet';
 import dotenv from 'dotenv';
 dotenv.config();
 
-import { emailService } from './emailService';
+import { emailService, assertEmailConfig } from './emailService';
 
 const app = express();
 const PORT = process.env.PORT || 3004;
@@ -161,6 +161,7 @@ app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
   res.status(500).json({ success: false, message: 'Server error' });
 });
 
+assertEmailConfig();
 app.listen(PORT, (err?: Error) => {
   if (err) {
     console.error(`Notification service could not start on port ${PORT}: ${err.message}. Is another copy already running? Stop it and try again.`);

@@ -44,6 +44,10 @@ function fileTypeLabel(mimeType: string, name: string): string {
 // ── Component ────────────────────────────────────────────────────────────────
 export default function ResumeManager() {
   const [resume,            setResume]            = useState<ResumeData | null>(null);
+  const [previewFailed,      setPreviewFailed]      = useState(false);
+  const [docxBuffer,         setDocxBuffer]         = useState<ArrayBuffer | null>(null);
+  const docxRef = useRef<HTMLDivElement | null>(null);
+  const [scanWarning,        setScanWarning]        = useState('');
   const [pageLoading,       setPageLoading]       = useState(true);
   const [uploading,         setUploading]         = useState(false);
   const [uploadProgress,    setUploadProgress]    = useState(0);
@@ -82,6 +86,16 @@ export default function ResumeManager() {
   // On mount: load resume profile data
   useEffect(() => { fetchResume(); }, [fetchResume]);
 
+  // Word (.docx) CV: draw it in the preview box (browsers cannot open Word files themselves).
+  useEffect(() => {
+    if (!docxBuffer || loadingPreview || !docxRef.current) return;
+    let cancelled = false;
+    import('docx-preview')
+      .then((m) => (cancelled || !docxRef.current ? undefined : m.renderAsync(docxBuffer, docxRef.current, undefined, { inWrapper: true, ignoreWidth: false })))
+      .catch(() => { if (!cancelled) setDocxBuffer(null); });
+    return () => { cancelled = true; };
+  }, [docxBuffer, loadingPreview]);
+
   // While the CV is still being parsed, check again every 3 s (max ~3 min) so the status
   // flips to "done" by itself, without a page refresh.
   const isParsing = !!resume && !resume.isParsed && !resume.parseError;
@@ -115,17 +129,19 @@ export default function ResumeManager() {
     setUploadProgress(0);
     setError('');
     setSuccess('');
+    setScanWarning('');
 
     const form = new FormData();
     form.append('resume', file);
 
     try {
-      await api.post('/auth/resume/upload', form, {
+      const up = await api.post('/auth/resume/upload', form, {
         headers: { 'Content-Type': 'multipart/form-data' },
         onUploadProgress: (e) => {
           setUploadProgress(Math.round((e.loaded / (e.total ?? e.loaded)) * 100));
         },
       });
+      if (up?.data?.warning) setScanWarning(String(up.data.warning));
       await fetchResume();
       setShowAnalysis(true);
       flash('ok', 'Resume uploaded successfully. Skills are being extracted.');
@@ -145,6 +161,7 @@ export default function ResumeManager() {
       setResume(null);
       setShowDeleteConfirm(false);
       handleClosePreview();
+      setScanWarning('');
       flash('ok', 'Resume deleted.');
     } catch (e: any) {
       flash('err', e?.message ?? 'Delete failed. Please try again.');
@@ -157,6 +174,8 @@ export default function ResumeManager() {
   const handleOpenPreview = async () => {
     setShowPreview(true);
     setLoadingPreview(true);
+    setPreviewFailed(false);
+    setDocxBuffer(null);
     try {
       const response = await api.get('/auth/resume/me/file', {
         responseType: 'arraybuffer',
@@ -168,10 +187,18 @@ export default function ResumeManager() {
         });
         const url = URL.createObjectURL(blob);
         setPreviewBlobUrl(url);
+        const name = (resume?.originalName || '').toLowerCase();
+        if (name.endsWith('.docx') || (resume?.mimeType || '').includes('wordprocessingml')) {
+          setDocxBuffer(response.data as ArrayBuffer);
+        }
       }
     } catch (e: any) {
-      console.error('Failed to load PDF preview:', e);
-      flash('err', e?.message ?? 'Could not fetch your profile CV file.');
+      setPreviewFailed(true);
+      const missing = e?.statusCode === 404 || e?.response?.status === 404;
+      if (!missing) console.error('Failed to load PDF preview:', e);
+      flash('err', missing
+        ? 'Your CV file is no longer available. Please upload it again.'
+        : (e?.message ?? 'Could not fetch your profile CV file.'));
     } finally {
       setLoadingPreview(false);
     }
@@ -180,6 +207,7 @@ export default function ResumeManager() {
   // ── Close Preview & Revoke URL ───────────────────────────────────────────
   const handleClosePreview = () => {
     setShowPreview(false);
+    setDocxBuffer(null);
     if (previewBlobUrl) {
       URL.revokeObjectURL(previewBlobUrl);
       setPreviewBlobUrl(null);
@@ -208,7 +236,7 @@ export default function ResumeManager() {
   );
 
   // ── Toast bar ────────────────────────────────────────────────────────────
-  const toast = (success || error) && (
+  const toastBar = (success || error) && (
     <div className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm border shadow-sm mb-4 transition-all ${
       success
         ? 'bg-emerald-50 border-emerald-200/80 text-emerald-800'
@@ -225,6 +253,20 @@ export default function ResumeManager() {
       )}
       <span className="font-medium text-xs sm:text-sm">{success || error}</span>
     </div>
+  );
+
+  const toast = (
+    <>
+      {toastBar}
+      {scanWarning && (
+        <div className="flex items-start gap-3 px-4 py-3 rounded-xl text-sm border shadow-sm mb-4 bg-amber-50 border-amber-200/80 text-amber-900">
+          <svg className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+          </svg>
+          <span className="font-medium text-xs sm:text-sm">{scanWarning}</span>
+        </div>
+      )}
+    </>
   );
 
   // ── LOADING skeleton ─────────────────────────────────────────────────────
@@ -460,7 +502,7 @@ export default function ResumeManager() {
                     <div className="rounded-lg border border-slate-100 p-3 text-center"><p className="text-sm font-bold text-slate-900 truncate">{resume.jobTitle || '—'}</p><p className="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Title</p></div>
                   </div>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    {resume.parseError ? 'Some data may be limited. You can still apply to jobs.' : 'Your CV is ready for ATS matching.'} You can see these details any time under "Extracted details".
+                    {resume.parseError ? 'Some data may be limited. You can still apply to jobs.' : 'Your CV is ready for ATS matching.'} You can see these details any time under &quot;Extracted details&quot;.
                   </p>
                 </div>
               )}
@@ -534,6 +576,15 @@ export default function ResumeManager() {
                     className="w-full h-full rounded-xl border border-slate-200/80 bg-white shadow-inner"
                     title="Resume Preview"
                   />
+                ) : docxBuffer ? (
+                  <div ref={docxRef} className="w-full h-full overflow-auto rounded-xl border border-slate-200 bg-white" />
+                ) : previewFailed ? (
+                  <div className="w-full h-full rounded-xl border border-slate-200 bg-white p-8 flex flex-col items-center justify-center text-center">
+                    <h4 className="text-sm font-semibold text-slate-900 mb-1">Your CV file is not available</h4>
+                    <p className="text-xs text-slate-500 max-w-sm">
+                      The file could not be loaded from storage. Please delete it and upload your CV again.
+                    </p>
+                  </div>
                 ) : (
                   <div className="w-full h-full rounded-xl border border-slate-200 bg-white p-8 flex flex-col items-center justify-center text-center">
                     <div className="w-16 h-16 bg-[#0084FF]/10 rounded-2xl flex items-center justify-center mb-4">
@@ -541,9 +592,9 @@ export default function ResumeManager() {
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                       </svg>
                     </div>
-                    <h4 className="text-sm font-semibold text-slate-900 mb-1">Direct preview not supported for Word files</h4>
+                    <h4 className="text-sm font-semibold text-slate-900 mb-1">Preview not available for this Word file</h4>
                     <p className="text-xs text-slate-500 max-w-sm mb-5">
-                      Word documents (.doc, .docx) cannot be rendered directly in the browser preview. You can download the file directly.
+                      Older .doc files cannot be shown in the browser, and this file could not be drawn. You can download it instead.
                     </p>
                     {previewBlobUrl && (
                       <a

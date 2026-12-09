@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import LogoutConfirmModal from '@/components/LogoutConfirmModal';
 import { cx } from '@/components/enterprise/dashboard/primitives';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 const GROUPS = [
   {
@@ -112,10 +113,7 @@ export default function Sidebar({
 
       <div className="border-t border-slate-100 p-3 space-y-2">
         <div className={cx('flex items-center gap-2.5 rounded-lg bg-slate-50 border border-slate-100', compact ? 'justify-center p-2' : 'p-2.5')}>
-          {logoUrl
-            // eslint-disable-next-line @next/next/no-img-element
-            ? <img src={logoUrl} alt="" className="w-8 h-8 rounded-md object-cover shrink-0" />
-            : <span className="w-8 h-8 rounded-md bg-gradient-to-br from-[#0063CE] to-[#0084DA] text-white text-xs font-semibold flex items-center justify-center shrink-0">{companyName?.[0]?.toUpperCase() ?? 'C'}</span>}
+          <UserAvatar src={logoUrl} alt={companyName} className="w-8 h-8 rounded-md" />
           {!compact && (
             <div className="min-w-0 flex-1">
               <p className="text-xs font-semibold text-slate-800 truncate">{companyName}</p>

@@ -14,6 +14,7 @@ import { Panel, PanelSkeleton, cx } from '@/components/enterprise/dashboard/prim
 import {
   PageHead, Field, Toast, useHideFooter, inputCls, selectCls, textareaCls, btnPrimary, btnSecondary,
 } from '@/components/enterprise/dashboard/kit';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 const INDUSTRIES = [
   'Information Technology', 'Finance & Banking', 'Healthcare', 'Education', 'Manufacturing', 'Retail & E-commerce',
@@ -153,10 +154,7 @@ function CompanyProfileContent() {
             <div className="px-6 pb-5 -mt-10 flex items-end gap-4">
               <div className="relative shrink-0">
                 <div className="w-20 h-20 rounded-2xl overflow-hidden border-4 border-white bg-white shadow-md">
-                  {logoPreview
-                    // eslint-disable-next-line @next/next/no-img-element
-                    ? <img src={logoPreview} alt="Logo" className="w-full h-full object-cover" />
-                    : <div className="w-full h-full bg-slate-100 flex items-center justify-center text-[#0063CE] font-semibold text-2xl">{profile.companyName?.[0]?.toUpperCase() || 'C'}</div>}
+                  <UserAvatar src={logoPreview} alt="Logo" className="w-full h-full rounded-none" />
                 </div>
                 <label htmlFor="logo-img" className="absolute -bottom-1.5 -right-1.5 w-7 h-7 rounded-lg bg-[#0063CE] text-white flex items-center justify-center cursor-pointer border-2 border-white hover:bg-[#0052AB] transition-colors" title="Change logo">
                   <ImageIcon className="w-3.5 h-3.5" />
@@ -221,10 +219,7 @@ function CompanyProfileContent() {
 
           <Panel title="Listing preview" subtitle="How candidates see you" icon={<Eye className="w-3.5 h-3.5" />}>
             <div className="rounded-lg border border-slate-200 p-3.5 flex items-center gap-3">
-              {logoPreview
-                // eslint-disable-next-line @next/next/no-img-element
-                ? <img src={logoPreview} alt="" className="w-10 h-10 rounded-lg object-cover" />
-                : <span className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#0063CE] to-[#0084DA] text-white font-semibold flex items-center justify-center">{profile.companyName?.[0]?.toUpperCase() || 'C'}</span>}
+              <UserAvatar src={logoPreview} alt="" className="w-10 h-10 rounded-lg" />
               <div className="min-w-0"><p className="text-[13px] font-semibold text-slate-900 truncate">{profile.companyName || 'Company name'}</p><p className="text-xs text-slate-500 truncate">{profile.location || 'Location'} · {profile.industry || 'Industry'}</p></div>
             </div>
           </Panel>

@@ -18,9 +18,9 @@ export default function CTAAccount() {
       <div className="p-3">
         <div className="overflow-hidden rounded-[16px] shadow-sm">
           <img
-            src="/illustrations/cta.svg"
-            alt="A job card showing a 92% skill match"
-            className="h-48 w-full object-cover transform hover:scale-105 transition-transform duration-500"
+            src="/illustrations/get-started-today.jpg"
+            alt="A robotic hand and a human hand reaching toward each other, symbolising AI-powered job matching"
+            className="h-56 w-full object-cover object-[center_47%] transform hover:scale-105 transition-transform duration-500"
           />
         </div>
       </div>

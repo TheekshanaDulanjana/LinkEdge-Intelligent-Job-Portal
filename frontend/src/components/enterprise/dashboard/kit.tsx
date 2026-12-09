@@ -4,6 +4,7 @@ import { ReactNode, useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { AlertTriangle, CheckCircle2, ChevronLeft, ChevronRight, X, AlertCircle } from 'lucide-react';
 import { cx, Pill } from './primitives';
+import UserAvatar from '@/components/ui/UserAvatar';
 export { cx };
 
 /* The public footer is hidden inside the company workspace. */
@@ -78,15 +79,9 @@ export function Segmented<T extends string>({
 
 /* ---------- Avatar ---------- */
 export function Avatar({ name, src, size = 32 }: { name?: string | null; src?: string | null; size?: number }) {
-  const initials = (name ?? '?').trim().split(/\s+/).slice(0, 2).map(p => p[0]?.toUpperCase()).join('') || '?';
-  if (src) {
-    // eslint-disable-next-line @next/next/no-img-element
-    return <img src={src} alt={name ?? ''} width={size} height={size} className="rounded-lg object-cover shrink-0" style={{ width: size, height: size }} />;
-  }
   return (
-    <span className="rounded-lg bg-gradient-to-br from-[#0063CE] to-[#0084DA] text-white font-semibold flex items-center justify-center shrink-0"
-      style={{ width: size, height: size, fontSize: Math.max(10, size * 0.36) }}>
-      {initials}
+    <span className="inline-flex shrink-0" style={{ width: size, height: size }}>
+      <UserAvatar src={src} alt={name ?? ''} className="w-full h-full rounded-lg" />
     </span>
   );
 }

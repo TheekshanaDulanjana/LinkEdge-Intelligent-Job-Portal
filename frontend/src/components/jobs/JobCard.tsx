@@ -3,6 +3,7 @@
 import { assetUrl } from '@/lib/assetUrl';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface JobCardProps {
   id: string;
@@ -73,20 +74,10 @@ export default function JobCard({
         {/* Header (Save icon removed completely) */}
         <div className="flex items-start justify-between mb-4">
           <div className="flex items-center gap-3.5 min-w-0">
-            {company?.logoUrl ? (
-              <img
-                src={assetUrl(company.logoUrl)}
-                alt={company.companyName}
-                className="w-12 h-12 rounded-2xl object-cover bg-sky-50 border border-sky-100 flex-shrink-0 shadow-sm"
-              />
-            ) : (
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#0025B8] to-[#0F9DE4] flex items-center justify-center flex-shrink-0 text-white font-bold text-base shadow-md">
-                {company?.companyName?.[0]?.toUpperCase() || 'C'}
-              </div>
-            )}
+            <UserAvatar src={company?.logoUrl ? assetUrl(company.logoUrl) : null} alt={company?.companyName} className="w-12 h-12 rounded-2xl border border-sky-100 shadow-sm" />
 
             <div className="min-w-0">
-              <span className="text-[10px] uppercase tracking-wider text-[#0F9DE4] font-bold block">
+              <span className="text-[10px] uppercase tracking-wider text-[#0A6EA8] font-bold block">
                 WE ARE HIRING
               </span>
 
@@ -99,7 +90,7 @@ export default function JobCard({
                 </Link>
               )}
 
-              <span className="text-xs text-slate-400 block mt-0.5 font-medium">
+              <span className="text-xs text-slate-600 block mt-0.5 font-medium">
                 {location}
               </span>
             </div>
@@ -148,7 +139,7 @@ export default function JobCard({
                   </span>
                 ))}
                 {matchedSkills.length > 4 && (
-                  <span className="text-slate-400 text-[11px] font-medium self-center pl-1">
+                  <span className="text-slate-600 text-[11px] font-medium self-center pl-1">
                     +{matchedSkills.length - 4} more
                   </span>
                 )}

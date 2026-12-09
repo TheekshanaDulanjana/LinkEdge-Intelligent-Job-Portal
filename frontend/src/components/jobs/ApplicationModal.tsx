@@ -7,6 +7,7 @@ import { X, Upload, Mail, Phone, User, FileText, CheckCircle2 } from 'lucide-rea
 import { Button } from '@/components/ui/button';
 import { useAuthStore } from '@/store/authStore';
 import api from '@/lib/api';
+import UserAvatar from '@/components/ui/UserAvatar';
 
 interface Company {
   id: string;
@@ -182,17 +183,7 @@ export default function ApplicationModal({
 
           {/* Company Header */}
           <div className="flex items-center gap-4 mb-6 pr-8">
-            {job.company?.logoUrl ? (
-              <img
-                src={assetUrl(job.company.logoUrl)}
-                alt={job.company.companyName}
-                className="w-14 h-14 rounded-2xl object-cover border border-sky-100 shadow-sm"
-              />
-            ) : (
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#0025B8] to-[#0F9DE4] flex items-center justify-center text-white font-bold text-xl shadow-md">
-                {job.company?.companyName?.[0]?.toUpperCase() || 'C'}
-              </div>
-            )}
+            <UserAvatar src={job.company?.logoUrl ? assetUrl(job.company.logoUrl) : null} alt={job.company?.companyName} className="w-14 h-14 rounded-2xl border border-sky-100 shadow-sm" />
             <div>
               <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
                 {job.company?.companyName || 'Company Name'}

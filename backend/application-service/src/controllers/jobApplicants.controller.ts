@@ -5,6 +5,7 @@ import { overridePatch } from '../services/screening.service';
 import { APPLICATION_LIST_SELECT } from '../lib/select';
 
 import { ATS_URL } from '../config';
+import { cvLink } from '../storage';
 import { recordDecision } from '../services/audit.service';
 
 import { prisma } from '../lib/prisma';
@@ -67,7 +68,7 @@ export async function getJobApplicants(req: any, res: Response) {
       success: true,
       data: {
         job: { id: job.id, title: job.title, description: job.description, requirements: job.requirements },
-        applicants: applications,
+        applicants: await Promise.all(applications.map(async (a) => ({ ...a, cvUrl: (await cvLink(a.cvUrl)) ?? '' }))),
       },
     });
   } catch (e) {
@@ -107,7 +108,8 @@ export async function smartRankApplicants(req: any, res: Response) {
       take: 1000,
     });
 
-    res.json({ success: true, data: { ranked: scored, applicants: updated } });
+    const applicants = await Promise.all(updated.map(async (a) => ({ ...a, cvUrl: (await cvLink(a.cvUrl)) ?? '' })));
+    res.json({ success: true, data: { ranked: scored, applicants } });
   } catch (e: any) {
     if (e.response?.data) {
       console.error('[smart-rank] ATS service error:', JSON.stringify(e.response.data));

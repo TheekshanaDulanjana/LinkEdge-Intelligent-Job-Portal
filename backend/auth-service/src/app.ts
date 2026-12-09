@@ -21,7 +21,7 @@ import { seedContent } from './admin/content';
 import { ensureOwnerAccount } from './admin/bootstrap';
 import rateLimit from 'express-rate-limit';
 import { PrismaClient } from '@prisma/client';
-import { absolutizeStoredUrls } from './services/storage.service';
+import { absolutizeStoredUrls, assertStorageConfig } from './services/storage.service';
 
 const env = validateEnv(authEnvSchema);
 const app = express();
@@ -106,6 +106,8 @@ app.use((req, res) => {
 
 // -- Global error handler --
 app.use(globalErrorHandler('auth-service'));
+
+assertStorageConfig();
 
 const PORT = parseInt(env.PORT);
 app.listen(PORT, (err?: Error) => {

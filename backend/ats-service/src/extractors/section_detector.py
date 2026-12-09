@@ -57,8 +57,12 @@ _SECTION_DEFINITIONS: list[tuple[str, list[str]]] = [
         r"(?:professional|work|employment|industry)\s+(?:experience|history)(?:\s*(?:&|and)\s*\w+)?",
         r"experience\s*(?:&|and)\s*\w+(?:\s+\w+)?",
         r"relevant\s+work\s+experience",
-        r"volunteer(?:ing)?(?:\s+experience)?",
         r"training\s+(?:&|and)\s+experience",
+    ]),
+    # Volunteering is kept apart so unpaid society/volunteer roles do not inflate years of experience.
+    ("VOLUNTEER", [
+        r"volunteer(?:ing)?(?:\s+(?:experience|work))?",
+        r"community\s+(?:service|involvement)",
     ]),
     ("EDUCATION", [
         r"education(?:al\s+(?:background|qualifications?))?",
