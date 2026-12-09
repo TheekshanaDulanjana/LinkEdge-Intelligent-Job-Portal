@@ -79,6 +79,24 @@ router.post(
         return;
       }
 
+      // Warn early if a PDF has no readable text (a scanned image). Reading scanned CVs (OCR) is future work.
+      let warning: string | null = null;
+      if (ext === '.pdf') {
+        try {
+          const chk = await axios.post(
+            `${ATS_URL}/api/v1/ats/extract-text`,
+            { content_b64: buf.toString('base64'), filename: req.file.originalname },
+            { timeout: 15_000 }
+          );
+          if (chk.data && chk.data.readable === false) {
+            warning =
+              'Your CV looks like a scanned image, so its text cannot be read. Please upload a text-based PDF (you can select and copy its text) or a Word file. Reading scanned CVs is planned for a future version.';
+          }
+        } catch {
+          /* ATS service not reachable: skip the warning, parsing will report any problem later */
+        }
+      }
+
       const { userId } = req.user;
       const filePath = await saveDocument(buf, ext, req.file.mimetype);
 
@@ -137,6 +155,7 @@ router.post(
 
       res.status(201).json({
         success: true,
+        ...(warning ? { warning } : {}),
         message: 'Resume uploaded successfully. Parsing in progress…',
         data: {
           id:           resume.id,

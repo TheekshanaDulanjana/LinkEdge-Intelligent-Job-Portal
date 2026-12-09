@@ -189,7 +189,15 @@ export async function readDocument(ref: string): Promise<Buffer> {
     for await (const c of out.Body as AsyncIterable<Buffer>) chunks.push(Buffer.from(c));
     return Buffer.concat(chunks);
   }
-  return fs.readFile(path.resolve(ref));
+  try {
+    return await fs.readFile(path.resolve(ref));
+  } catch (err) {
+    // The stored absolute path may be stale (project moved, or saved on another OS such as Windows vs WSL).
+    // Look for the same file name inside this service's own uploads/resumes folder.
+    const base = ref.split(/[\\/]/).pop() || '';
+    if (!base) throw err;
+    return fs.readFile(path.join(UPLOAD_ROOT, 'resumes', base));
+  }
 }
 
 export async function deleteDocument(ref?: string | null): Promise<void> {

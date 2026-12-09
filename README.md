@@ -865,6 +865,7 @@ Limits of the scoring engine:
 - Experience and education are not checked against the field, so a CV from another field can still get a Fair label.
 - Skills that are implied but not written (for example HTML and CSS for a senior developer) are not found.
 - Image-only CVs cannot be read (there is no OCR step).
+- Years of experience are read only from the Experience section (unpaid Volunteering is kept separate). A range with no end date ("2024 -", "Since 2023") counts up to today; a year with no month counts as mid-year. A seeker is warned at upload when a PDF has no text layer.
 - The skill taxonomy has about 415 skills. IT is covered best; other fields (finance, marketing, HR, engineering) have a core set that should keep growing.
 
 ---
